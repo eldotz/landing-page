@@ -39,7 +39,7 @@ Deploy `dist/` to an HTTPS static host. Build command: `npm run build`. Output: 
 - Generated `robots.txt` and a sitemap covering the homepage, notes index, and five field guides. Section fragments are deliberately excluded.
 - Connected Organization, WebSite, WebPage, Service, and FAQPage JSON-LD. FAQ markup and visible answers share one data source. No invented addresses, clients, ratings, or social profiles. FAQ markup does not guarantee search rich results.
 - Self-hosted variable WOFF2 fonts with preload and `font-display: swap`; no external font requests. Original font licenses are in `public/fonts/`.
-- SVG favicon, 180px touch icon, 512px organization mark, and a 1200×630 social preview.
+- SVG favicon, 96px PNG search icon, multi-size root `/favicon.ico`, 180px touch icon, 512px organization mark, and a 1200×630 social preview. Search-result icons are cached by search engines; deployment and homepage re-crawling do not guarantee an immediate icon update.
 - Hydrated React interactions, reduced-motion support, and genuine 404 responses in Vite preview rather than landing-page fallbacks for unknown URLs.
 
 ### Deployment checklist

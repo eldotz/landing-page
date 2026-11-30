@@ -160,10 +160,49 @@ test("fonts and brand images are self-hosted and available", async ({
     "/fonts/dm-sans-latin-variable.woff2",
     "/brand/apple-touch-icon.png",
     "/brand/logo-mark.png",
+    "/brand/favicon-96x96.png",
+    "/favicon.ico",
     "/images/og-image.png",
   ]) {
     expect((await request.get(path)).status()).toBe(200);
   }
+});
+
+test("search favicons are declared and valid raster assets are served", async ({
+  page,
+  request,
+}) => {
+  await page.goto("/");
+  await expect(
+    page.locator('link[rel="icon"][type="image/png"]'),
+  ).toHaveAttribute("href", "/brand/favicon-96x96.png");
+  await expect(
+    page.locator('link[rel="icon"][type="image/png"]'),
+  ).toHaveAttribute("sizes", "96x96");
+  await expect(
+    page.locator('link[rel="icon"][type="image/x-icon"]'),
+  ).toHaveAttribute("href", "/favicon.ico");
+  const dimensions = await page.evaluate(async () => {
+    const image = new Image();
+    image.src = "/brand/favicon-96x96.png";
+    await image.decode();
+    return [image.naturalWidth, image.naturalHeight];
+  });
+  expect(dimensions).toEqual([96, 96]);
+  const response = await request.get("/favicon.ico");
+  expect(response.status()).toBe(200);
+  const ico = await response.body();
+  expect(ico.readUInt16LE(0)).toBe(0);
+  expect(ico.readUInt16LE(2)).toBe(1);
+  expect(ico.readUInt16LE(4)).toBe(3);
+  expect([ico[6], ico[22], ico[38]]).toEqual([16, 32, 48]);
+  const decodedIco = await page.evaluate(async () => {
+    const image = new Image();
+    image.src = "/favicon.ico";
+    await image.decode();
+    return image.naturalWidth === image.naturalHeight && image.naturalWidth > 0;
+  });
+  expect(decodedIco).toBe(true);
 });
 
 test("hydration preserves interactions without runtime or console errors", async ({

@@ -78,6 +78,23 @@ async function checkPage(url) {
 console.log(`Live technical SEO audit: ${origin}\n`);
 try {
   await checkPage(`${origin}/`);
+  const favicon = await get(`${origin}/favicon.ico`);
+  check(
+    favicon.ok && /image\//i.test(favicon.headers.get("content-type") || ""),
+    "root favicon.ico is available as an image",
+  );
+  const pngResponse = await get(`${origin}/brand/favicon-96x96.png`);
+  const png = Buffer.from(await pngResponse.arrayBuffer());
+  check(
+    pngResponse.ok &&
+      png.length >= 24 &&
+      png
+        .subarray(0, 8)
+        .equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])) &&
+      png.readUInt32BE(16) === 96 &&
+      png.readUInt32BE(20) === 96,
+    "96×96 PNG search favicon is available",
+  );
   const robots = await get(`${origin}/robots.txt`);
   const robotsText = await robots.text();
   check(robots.status === 200, "robots.txt is available");
