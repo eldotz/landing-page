@@ -1,0 +1,58 @@
+﻿How to Build a SaaS Product from Scratch
+Imagine two customers finishing your SaaS demo. A week later, one returns. The other goes back to a spreadsheet. They needed a colleague to approve the work. In the spreadsheet, a name in a column was enough. In the prototype, there was nowhere for that decision to go.
+	  
+
+	What counts as a finished job?
+To build a SaaS product, identify a task customers repeat, find out who would pay to improve it, and build the smallest version that lets someone finish it under real conditions. Run the pilot until the next time the work comes around. That second use tells you something a guided demo cannot reveal.
+A founder’s first scoping question
+Ask the person doing the work to finish this sentence: “I know this job is done when ___.” Ask the buyer the same question. If one says “when I submit it” and the other says “when I can approve it,” you have just found a handoff that belongs in your first prototype.
+Start with the work people repeat
+Ask a prospective customer to show you the last completed request, report or handover. Where did the work start? Who touched it? How did they know it was finished? Then ask to see one that went differently. The second walkthrough reveals the judgment the customer supplies.
+	  
+
+	Trace the exception before you automate
+  
+
+Use the branch in this flowchart as an interview prompt. Who notices the exception? Who has authority to resolve it? What record lets the next person carry on? Take the answers to a second customer and check whether the same workflow fits.
+What the first SaaS release should prove
+A minimum viable product (MVP) gives one customer group a usable outcome and lets you test a business assumption. Remove a proposed feature on paper. Can the customer still finish the job? A dashboard may be optional. A way to correct a mistake may be essential.
+	  
+
+	
+
+Decision
+	Evidence to seek
+	Demand
+	A buyer agrees on a pilot price, participant and start date.
+	Scope
+	A user can complete a real case and recognise success.
+	Limitations
+	Someone owns the fallback when data, access or an integration is unavailable.
+	Repeat use
+	The customer chooses the product when the task recurs.
+	What changes SaaS development cost and timeline
+“Users can import data” might mean uploading a file once or keeping two systems in sync and recovering after an outage. The buttons can look identical. Ask which assumption would change the estimate most. Testing access to a critical system early can settle a budget question before you commit.
+How Eldotz would scope your SaaS build
+Bring a routine case and a common exception. We would trace both with the people doing the work and agree on what a successful outcome looks like. Before funding development, you could review the workflow, try a prototype and see which dependencies affect the estimate.
+	  
+
+	
+
+What you would review
+	Decision it supports
+	Workflow map
+	Which user, task and exception belong in the first release?
+	Tested prototype
+	Can a user finish unaided? Where do they reach for another tool?
+	Scoped estimate
+	What can wait, what drives cost and which dependency needs testing?
+	Agree on what happens after launch
+Discuss sign-in, permissions, customer data separation, backups and support alongside the main workflow. Define a recovery test. If an approval fails to save, can the user see that it is pending and retry safely? Ask the team to show one recorded decision after the retry and agree who investigates a failure after launch.
+What your SaaS pilot should prove
+Choose a pilot period that includes the next natural opportunity to use the product. A daily task may recur tomorrow. A monthly process needs a longer window. Record how the customer works today and choose a measure they care about, such as completion time, handoffs or cases reopened for correction.
+	  
+
+	Read the result in context
+Suppose someone finishes faster but copies every result into a spreadsheet for their manager. Ask what the manager checks there. A shareable summary might close the gap. Or you may discover that the manager approves the budget and values a different outcome. Each answer points to a different second release.
+Discuss your SaaS idea with Eldotz
+Send us a short brief: "We are building for ___. Today they use ___ to finish ___. The hardest exception is ___. We would consider a pilot successful if ___." Include any fixed deadline or essential integration so we can discuss what to test first.

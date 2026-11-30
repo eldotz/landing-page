@@ -1,4 +1,6 @@
 const palettes = {
+  mvp: { accent: "#ff9d7c", secondary: "#b9d9a9", label: "MVP scope: the same submit button can mean staff-confirmed orders or automatic stock reservation" },
+  "software-cost": { accent: "#9de0d2", secondary: "#ffb298", label: "Software cost: compare design, engineering, integration, testing, and launch with ongoing hosting, support, and staff effort" },
   ai: { accent: "#ff9d7c", secondary: "#b9d9a9", label: "AI workflow" },
   discovery: { accent: "#9ec6ff", secondary: "#ffcf91", label: "Product discovery" },
   website: { accent: "#f3a6d0", secondary: "#b9d9a9", label: "Website systems" },
@@ -30,6 +32,41 @@ export default function BlogVisual({ kind = "ai", compact = false }) {
       <circle cx="555" cy="118" r="185" fill={`url(#${id}-glow)`} />
       <path d="M48 370H670M48 60H670" stroke="#eeefe9" strokeOpacity=".14" />
       <text x="48" y="48" fill="#eeefe9" fillOpacity=".55" fontSize="10" letterSpacing="2.2">ELDOTZ / EDITORIAL SYSTEM</text>
+      {kind === "mvp" && (
+        <>
+          <text x="360" y="96" textAnchor="middle" fill="#eeefe9" fontSize="15" letterSpacing="2">ONE CLICK. TWO PROMISES.</text>
+          <rect x="247" y="116" width="226" height="44" rx="22" fill={palette.accent} />
+          <text x="360" y="143" textAnchor="middle" fill="#101211" fontSize="14" fontWeight="700">Submit order ↗</text>
+          <path d="M360 160v24H208v22m152-22h152v22" fill="none" stroke="#eeefe9" strokeOpacity=".45" strokeWidth="1.5" />
+          {[{ x: 74, color: palette.secondary, title: "ORDER RECEIVED", lines: ["Staff check availability.", "Staff confirm the quantity.", "Test adoption with a lean pilot."] },
+            { x: 376, color: palette.accent, title: "STOCK RESERVED", lines: ["The system holds stock.", "Competing requests are resolved.", "Verify the integration first."] }].map((card) => (
+            <g key={card.title}>
+              <rect x={card.x} y="206" width="270" height="132" rx="8" fill={card.color} fillOpacity=".06" stroke={card.color} strokeOpacity=".55" />
+              <circle cx={card.x + 24} cy="233" r="3" fill={card.color} />
+              <text x={card.x + 38} y="237" fill={card.color} fontSize="12" fontWeight="700" letterSpacing="1">{card.title}</text>
+              {card.lines.map((line, index) => <text key={line} x={card.x + 24} y={265 + index * 23} fill="#eeefe9" fillOpacity=".8" fontSize="12">{line}</text>)}
+            </g>
+          ))}
+          <text x="360" y="362" textAnchor="middle" fill="#eeefe9" fillOpacity=".6" fontSize="10" letterSpacing="1.2">SAME SCREEN ≠ SAME SCOPE</text>
+        </>
+      )}
+      {kind === "software-cost" && (
+        <>
+          <text x="48" y="104" fill="#eeefe9" fontSize="19" fontWeight="600" letterSpacing="1">Price the whole workflow.</text>
+          {[{ x: 74, color: palette.accent, title: "01 / BEFORE LAUNCH", lines: ["Design & engineering", "Integrations & testing", "Launch & handover"] },
+            { x: 388, color: palette.secondary, title: "02 / AFTER LAUNCH", lines: ["Hosting & third-party services", "Maintenance & support", "Staff time & exceptions"] }].map((column) => (
+            <g key={column.title}>
+              <text x={column.x} y="153" fill={column.color} fontSize="10" letterSpacing="1.8">{column.title}</text>
+              {column.lines.map((line, index) => <g key={line}>
+                <rect x={column.x} y={174 + index * 53} width="258" height="40" rx="5" fill={column.color} fillOpacity={0.16 - index * 0.035} stroke={column.color} strokeOpacity=".3" />
+                <text x={column.x + 17} y={199 + index * 53} fill="#eeefe9" fontSize="12">{line}</text>
+              </g>)}
+            </g>
+          ))}
+          <path d="M360 140v194" stroke="#eeefe9" strokeOpacity=".16" strokeDasharray="3 6" />
+          <text x="360" y="355" textAnchor="middle" fill="#eeefe9" fillOpacity=".6" fontSize="10" letterSpacing="1.2">BUILD FEE + RUNNING COSTS + INTERNAL EFFORT</text>
+        </>
+      )}
       {kind === "ai" && (
         <>
           <circle cx="360" cy="210" r="100" fill="none" stroke={palette.accent} strokeOpacity=".35" />

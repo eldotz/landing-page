@@ -1,0 +1,48 @@
+﻿ELDOTZ     /     SOFTWARE DEVELOPMENT
+In-house vs outsourced software development
+Choose in-house development when there is steady engineering work and customer feedback changes priorities week by week. Outsource when you can define a release, agree on a test, and give a partner access to the people who know the process. Consider a hybrid when your team owns the product but needs help with a specific integration or specialist task.
+  
+
+The order that never reached the warehouse
+A retailer places an order. The portal says “Confirmed.” The warehouse never receives it. When the retailer calls the next morning, who can find the missing order and recover it without shipping twice?
+Ask the team you might hire to walk you through that call. Their answer reveals who understands your business, who can change the software, and what support you are buying after launch.
+ELDOTZ     /     SOFTWARE DEVELOPMENT
+Who will own the work after launch
+For the same ordering portal, three companies could reasonably choose three different teams. Follow the branch that best describes your workload, then check your choice against the time and expertise you actually have.
+  
+
+When to hire in-house
+Suppose sales and operations regularly change the rules for substitutions or stock reservations. A developer who joins those conversations can understand why an exception exists and spot which customers a change might affect. Hiring makes sense when that work can sustain a role and someone has time to manage it.
+When to outsource software development
+If repeat orders already follow a stable process, your operations manager may be able to demonstrate what a successful release must do. A partner can build against that test. Agree on who can answer questions when the team encounters an undocumented rule.
+When to combine the two
+Your engineers may already own the portal but lack experience with the warehouse system. Scope the integration separately. Have the specialist deliver it and ask your engineers to trace a failed order before accepting the handover.
+ELDOTZ     /     SOFTWARE DEVELOPMENT
+What shapes the development decision
+Which skills will you use every week
+List the changes customers have asked for recently. Separate the recurring decisions from specialist tasks with an end date. The skills you repeatedly need are stronger candidates for an internal role.
+Who can start in time
+Compare a realistic hiring and onboarding date with the availability of the people assigned by a partner. Check your own dependencies too. Either team could lose its first week waiting for a test account or a decision about how refunds work.
+Is outsourcing cheaper than hiring
+Compare the cost of running the same service over the same period. For hiring, include recruitment, management, and support coverage. For outsourcing, include the build fee, staff time spent reviewing work, changes beyond the agreed scope, and support after launch. Ask who pays for investigating a fault when its cause is unclear.
+Who owns decisions and fixes
+Ask both teams to name the people who can make a business decision, change the software, and confirm the customer is whole. One possible division of responsibility for a failed order looks like this.
+  
+
+Ask for changes
+Ctrl Shift X
+ELDOTZ     /     SOFTWARE DEVELOPMENT
+How Eldotz would approach your build
+Bring us one task your customer needs to finish and one example of it going wrong. For an ordering portal, we would use those two cases to agree on the first release, the team it requires, and the support you will need afterward.
+Sample acceptance test for an ordering portal
+In a test environment, pause the warehouse connection and submit one order. Record its reference. The retailer should see “Received, awaiting confirmation.” Support should see the same reference in the queue of orders awaiting delivery.
+Restore the connection and retry delivery twice. The test passes when the warehouse shows exactly one order for that reference, the portal shows “Confirmed,” and support can trace the recovery. Ask the team to show you all three records during the demo.
+Make the deadline and tradeoffs visible
+We would identify who would do the work, what access they need, and which decisions belong to you. If the launch date is fixed, you might keep manual approval for substitutions and automate it later. You should be able to see what that choice saves in development and what it asks of your operations team.
+Agree on support and handover
+We would clarify who controls the code and hosting accounts, when support is available, and who responds if the integration fails. If you plan to bring the work in-house, ask your engineer to deploy a change and recover a failed order with the partner present.
+Who handles the first change after launch
+Give each prospective team the same customer problem. Listen for who owns the decision, who can make the fix, and how you will verify it. Those answers give you a fair basis for comparing a hire with a proposal.
+Discuss your project with Eldotz
+Send us two lines. “We are building ___. We need help with ___.” We will share an initial view on what to keep in-house, where a partner could help, and what to clarify before requesting a quote.
+Visit Eldotz  |  eldotz.com
