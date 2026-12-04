@@ -1,0 +1,114 @@
+import { readFile } from "node:fs/promises";
+import { test, expect } from "@playwright/test";
+import { expandedPosts } from "../src/data/expanded-posts.js";
+
+const topics = JSON.parse(await readFile(new URL("../docs/social/batch-05-10.json", import.meta.url), "utf8"));
+const normalize = (text) => text.replace(/^[•*]\s*/gmu, "").replace(/\s+/gu, " ").trim();
+const source = async (key, version) => readFile(new URL(`./fixtures/writer/batch/${key}-${version}.txt`, import.meta.url), "utf8");
+const lines = (text) => text.split(/\r?\n/u).map(normalize).filter(Boolean);
+
+for (const topic of topics) {
+  const post = expandedPosts.find((post) => post.slug === topic.slug);
+
+  test(`${topic.key}: every original paragraph and table cell survives without JavaScript`, async ({ browser, baseURL }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    try {
+      const page = await context.newPage();
+      const response = await page.goto(`${baseURL}/blog/${topic.slug}`);
+      expect(response.status()).toBe(200);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(topic.title);
+      const mainText = normalize(await page.locator("article").innerText());
+      const primaryVersion = topic.source.blogAvailable ? "blog" : "linkedin";
+      for (const line of lines(await source(topic.key, primaryVersion))) {
+        expect(mainText, `Missing original ${primaryVersion} text: ${line}`).toContain(line);
+      }
+      if (topic.source.blogAvailable) {
+        await page.getByText("Read the short version", { exact: true }).click();
+        const shortText = normalize(await page.locator(".article-short-version").innerText());
+        for (const line of lines(await source(topic.key, "linkedin"))) {
+          expect(shortText, `Missing original LinkedIn text: ${line}`).toContain(line);
+        }
+      } else {
+        await expect(page.locator(".article-short-version")).toHaveCount(0);
+      }
+    } finally {
+      await context.close();
+    }
+  });
+
+  test(`${topic.key}: source images load, headings resolve, and hydration stays clean`, async ({ page, request }) => {
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });
+    await page.goto(`/blog/${topic.slug}`, { waitUntil: "networkidle" });
+    const blocks = [
+      ...post.introBlocks,
+      ...post.sections.flatMap((section) => section.blocks),
+      ...(post.shortVersion?.blocks ?? []),
+      ...(post.shortVersion?.sections ?? []).flatMap((section) => section.blocks),
+    ];
+    const expectedImages = [post.image, ...blocks.filter((block) => block.type === "image").map((block) => block.image)];
+    const images = page.locator(".article-image img, .article-visual img");
+    await expect(images).toHaveCount(expectedImages.length);
+    for (const image of expectedImages) {
+      const response = await request.get(image.src);
+      expect(response.status()).toBe(200);
+      expect(response.headers()["content-type"]).toContain("image/webp");
+      const data = await response.body();
+      expect(data.subarray(0, 4).toString()).toBe("RIFF");
+      expect(data.subarray(8, 12).toString()).toBe("WEBP");
+    }
+    expect(await images.evaluateAll(async (elements) => {
+      await Promise.all(elements.map((element) => { element.loading = "eager"; return element.decode(); }));
+      return elements.every((element) => element.naturalWidth > 0 && element.alt.length > 0);
+    })).toBe(true);
+    for (const href of await page.locator(".article-aside ol a").evaluateAll((links) => links.map((link) => link.getAttribute("href")))) {
+      await expect(page.locator(href)).toHaveCount(1);
+    }
+    expect(errors).toEqual([]);
+  });
+
+  test(`${topic.key}: tables, images, and expanded short copy fit mobile and desktop`, async ({ page }) => {
+    for (const width of [320, 390, 768, 1024, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(`/blog/${topic.slug}`);
+      await page.evaluate(() => document.fonts.ready);
+      if (topic.source.blogAvailable) {
+        await page.getByText("Read the short version", { exact: true }).click();
+        await expect(page.locator(".article-short-version")).toHaveAttribute("open", "");
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Page overflows at ${width}px`).toBe(true);
+    }
+  });
+}
+
+test("six social packs use writer copy and stay within LinkedIn and X limits", async () => {
+  expect(topics).toHaveLength(6);
+  for (const topic of topics) {
+    const post = expandedPosts.find((post) => post.slug === topic.slug);
+    const original = normalize((await source(topic.key, "linkedin"))
+      .replace("Before comparing prices, I’d ask", "Before comparing prices, we’d ask")
+      .replace("I’ll help you", "We’ll help you"));
+    for (const [platform, copy] of [["linkedin", topic.linkedinPost], ["x", topic.xPost]]) {
+      const hashtags = topic.hashtags[platform];
+      expect(hashtags).toHaveLength(platform === "linkedin" ? 5 : 2);
+      expect(new Set(hashtags).size).toBe(hashtags.length);
+      for (const hashtag of hashtags) expect(hashtag).toMatch(/^#[A-Za-z][A-Za-z0-9]*$/u);
+      const hashtagLine = hashtags.join(" ");
+      expect(copy.endsWith(`\n\n${hashtagLine}`)).toBe(true);
+      expect(copy).toContain(topic.url);
+      for (const paragraph of copy.split("\n\n")) {
+        if (paragraph === hashtagLine) continue;
+        if (/^Read the (full )?article:/u.test(paragraph) || paragraph.startsWith("https://")) continue;
+        if (paragraph === post.title || paragraph === post.shortVersion?.title) continue;
+        expect(original, `Copy not found in source for ${topic.key}: ${paragraph}`).toContain(normalize(paragraph));
+      }
+    }
+    expect([...topic.linkedinPost].length).toBeLessThanOrEqual(3000);
+    expect(topic.linkedinCharacters).toBe([...topic.linkedinPost].length);
+    const weightedLength = topic.xPost.replace(/https:\/\/\S+/gu, "x".repeat(23)).length;
+    expect(weightedLength).toBeLessThanOrEqual(280);
+    expect(topic.xWeightedCharacters).toBe(weightedLength);
+  }
+  expect(topics.find((topic) => topic.key === "mobile-app-cost").source.blogAvailable).toBe(false);
+});

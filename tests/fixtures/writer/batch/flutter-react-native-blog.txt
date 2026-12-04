@@ -1,0 +1,38 @@
+﻿Flutter vs React Native for Startups
+A founder’s guide to choosing a framework for an iOS and Android MVP
+A runner finishes a 5K, opens your fitness app and finds only the first two kilometers. The watch lost its connection halfway through. To the runner, the missing distance is the whole story. To the founder, it raises a question worth asking before the build begins. Can the app keep its promise under the conditions customers will actually use it?
+  
+
+Which framework should a startup choose?
+Start by evaluating React Native if your team already ships React applications and the integrations you need work on both platforms. Give Flutter a close look if a custom interface is central to the product and your team can maintain Dart. If one device or vendor makes the product possible, test that dependency before committing to either framework.
+Consider two founders with the same eight-week runway. One is launching a booking app with a React team. The other is selling a workout experience built around a particular watch. The first can prioritize delivery speed. The second needs evidence that a complete session will reach the phone.
+Four factors that shape an MVP
+1. Who will maintain the app after launch?
+Ask who will investigate an Android-only bug the week after release. React developers bring familiar component and state-management skills to React Native. They still need time for mobile permissions, signed builds, device testing and store releases. A team that has already shipped Flutter apps may reach the same milestone sooner with Dart.
+2. Which screen earns its place in the product?
+Flutter uses its own widgets and rendering system. That gives designers and developers fine control over a live workout chart and how it responds when a runner drags a finger across the data. If that interaction sells the product, prototype it with a full session on the slowest phone you plan to support.
+3. What does the vendor integration actually cover?
+A watch vendor may offer iOS and Android software development kits (SDKs) while a cross-platform package exposes only some features. React Native supports native modules and components for platform-specific work. Find out whether the package exposes the feature you need and who will maintain any custom code when the vendor updates its SDK.
+4. What belongs in the development estimate?
+Ask for separate estimates for shared screens, platform-specific integration, and device testing plus fixes. For a booking app, check whether the estimate covers a failed payment and a retry. For a fitness app, check whether it includes recovery after a disconnect. Two quotes become easier to compare once they cover the same customer journey.
+With a fixed budget, narrow the pilot to one watch model and an agreed set of phones. Put broader device support in a later estimate. This gives the founder a launch commitment the team can verify.
+How Eldotz would test the fitness app
+Suppose your team knows React, the pilot starts in eight weeks and the product depends on one watch. We’d try React Native first and build the smallest prototype that can answer one question. Can a runner recover an entire workout after losing the connection?
+  
+
+Define a pass before writing the prototype
+Record a session on the watch. Lock the phone, move it out of range, then bring it back. Compare the saved session with the watch record. Look for missing samples, duplicate workouts and a changed finish time. Repeat on an iPhone and an Android phone from the pilot list.
+  
+
+If the watch never stores the missing samples, changing frameworks cannot recover them. If the native SDK retrieves them but the React Native package cannot, we’d price a small native integration and test a Flutter alternative against the same workout. The founder can then weigh the extra cost against the pilot date.
+Before you commission the build
+Ask your development partner to show you three things together: the feature running on the target devices, a record of what passed or failed, and an estimate that names the remaining uncertainty. Those details help you decide whether to fund the full build, narrow the pilot or spend another day investigating the integration.
+Is Flutter or React Native cheaper for an MVP?
+The answer depends on what your team must learn, build and maintain. Familiar tools can save onboarding time. A missing integration can consume those savings. Ask for a separate estimate for the hardest feature so you can see how much of the budget depends on it.
+Can a startup switch frameworks later?
+Yes, but allow for rebuilding screens and retesting platform behaviour. A backend with documented APIs and repeatable device tests can remain useful across a switch. For the fitness app, the workout recovery test is an asset whichever framework ships.
+What should I send Eldotz for a recommendation?
+Message Eldotz on LinkedIn with the person you’re building for, the feature they would pay for and your target launch date. If a device or vendor matters, include its model or SDK name. A budget range and a sentence about your team’s experience help us weigh the options.
+Here’s a brief you can adapt.
+“We’re building a running app for a pilot group. A workout must sync after the watch reconnects. Our team knows React, and we have eight weeks. Which integration would you test before we commit to the build?”
+Bring Eldotz that first-release question. We can use it to discuss which framework to try first, what a successful test would look like and how the result would change your launch plan.

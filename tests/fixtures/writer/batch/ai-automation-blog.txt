@@ -1,0 +1,57 @@
+﻿AI Automation for Small and Medium Businesses
+A customer emails a print shop on Monday morning: “Can you print 500 menus by Thursday?” An automatic acknowledgement arrives in seconds. By lunchtime, the customer is still waiting to hear whether the menus will be ready for opening night.
+For a business considering AI automation, that gap is a good place to start. Reading the email, checking whether the artwork is ready and committing to a delivery date are three different jobs. AI can help with the first two. The third depends on what’s already on the press and who has the authority to move work around.
+Choosing where to use AI starts with understanding that distinction. Which parts of a process involve handling information, and which require someone to make a business decision?
+  
+
+The buyer supplies a deadline. Production confirms whether the shop can meet it.
+Where AI fits into everyday operations
+Small and medium businesses receive much of the information they need through emails, forms, attachments and conversations. Someone then has to turn that information into a record the rest of the team can use. AI workflow automation is particularly useful at this point.
+
+
+ 
+In sales, AI can extract the quantity and deadline from an enquiry and prepare a draft quote for review. In customer support, it can bring together earlier messages so a customer doesn’t have to explain the same issue again. In invoicing, it can turn a technician’s service notes into draft line items while flagging a missing part number for the office to check.
+At Eldotz, we’d begin by asking the team to walk us through a recent request that took longer than expected. We’d want to see the original message, the systems someone opened and the point where work stopped. A comment like “I always call the warehouse before I reply” can reveal a requirement that never made it into the process documentation.
+How to decide what to automate first
+Frequency
+How often?
+	Delay
+Where is the wait?
+	Risk
+Who approves?
+	Start with frequency
+A five-minute task that happens twenty times a week consumes 100 minutes of staff time. That gives you a baseline for a pilot. Remember to include the time people will spend reviewing AI-generated work when you estimate the potential saving.
+Find out where the delay occurs
+A quote might take five minutes to draft and three hours to approve. Faster drafting saves a few minutes. Giving the approver a clear view of pending quotes could shorten the customer’s wait by much more. Looking at a handful of recent requests can help you tell which change deserves the investment.
+Consider the cost of an error
+A salesperson can edit a draft follow-up before it goes out. Correcting a delivery promise after a customer has planned around it is harder. Decide early which actions AI can prepare and who can approve anything that commits money, stock or staff time.
+
+
+ 
+How Eldotz would approach the first build
+We’d choose one recurring workflow with a clear beginning and end. For the print shop, the pilot would begin when an enquiry arrives and end when the buyer receives a quote they can act on. Three practical limitations would shape the build.
+Enquiry arrives → AI extracts details → Are the details complete?
+	NO ↓
+Ask for missing details, update the record and check again.
+	YES ↓
+Route to production for approval, then send the confirmed quote.
+	1. Customer requests arrive incomplete
+The buyer has supplied the quantity and deadline but hasn’t mentioned artwork. We’d use AI to capture the known details and draft one focused question: “Do you have print-ready artwork?” Staff would see the original enquiry alongside the draft, and the customer’s answer would stay with the same job. That prevents the next person handling the order from asking again.
+2. A system can contain yesterday’s answer
+A production calendar updated yesterday may show a free slot that a rush order filled this morning. We’d give the quoting tool separate fields for the requested date and the confirmed date. The production lead would receive the capacity check, and sales would see when the date was approved. That small design choice protects a promise the customer is likely to rely on.
+3. Connecting every system can be an expensive first step
+For the pilot, the production lead could confirm capacity manually in a shared queue. If checking the schedule repeatedly holds up orders, there’s a reason to integrate the scheduling system. If requests sit unread while the manager is on the shop floor, a notification or a backup approver may solve the problem at a lower cost.
+
+
+ 
+The same approach helps a founder building a B2B product. An early customer can try the full journey—from submitting a request to accepting a quote—even while some work happens manually behind the scenes. What happens during those first transactions gives the founder evidence for deciding what to build next.
+How to measure whether the pilot worked
+Speed
+Time to a usable answer
+	Accuracy
+Share of drafts staff correct
+	Before launching, record how long a sample of customers waited for a usable answer. During the pilot, compare similar requests and track the share of drafts staff had to correct.
+Read those measures together. If response times improve but staff regularly correct delivery dates, inspect those drafts. The system may be treating a customer’s preferred date as a confirmed commitment. Fixing that distinction and running the pilot again tells you more than counting how many emails the AI processed.
+For a small or medium business, a worthwhile first automation has a result someone can recognise: a buyer gets a dependable answer sooner, a team member spends less time re-entering information, or an invoice goes out while the details of the job are still fresh.
+Considering AI automation for your business or a new B2B product?
+Send Eldotz two details on LinkedIn: what your customer needs to accomplish and what your team has to check before it can happen. We’ll suggest a first workflow to pilot, where a person should keep the final decision and how to judge whether the investment is worthwhile.

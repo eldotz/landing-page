@@ -7,6 +7,14 @@ export const writerPosts = [
     title: "How to Build a SaaS Product from Scratch",
     excerpt: "To build a SaaS product, identify a task customers repeat, find out who would pay to improve it, and build the smallest version that lets someone finish it under real conditions.",
     readTime: "5 min read",
+    socialImage: {
+      src: "/images/social/saas-linkedin.png",
+      alt: "Eldotz — How to build a SaaS product from scratch. Start with the work people repeat and test demand, scope, limits, and repeat use.",
+    },
+    twitterImage: {
+      src: "/images/social/saas-x.png",
+      alt: "Eldotz — Start with the work people repeat. A first SaaS release should test who will pay, which task comes first, what could block delivery, and whether users return.",
+    },
     image: {
       src: "/images/blog/saas-cover.webp",
       width: 1254,
@@ -179,6 +187,14 @@ export const writerPosts = [
     title: "In-house vs outsourced software development",
     excerpt: "Choose in-house development when there is steady engineering work and customer feedback changes priorities week by week. Outsource when you can define a release, agree on a test, and give a partner access to the people who know the process.",
     readTime: "6 min read",
+    socialImage: {
+      src: "/images/social/development-team-linkedin.png",
+      alt: "Eldotz — In-house vs outsourced software development. Consider recurring product decisions, a defined release, or an internal team's skills gap when choosing in-house, outsourced, or hybrid work.",
+    },
+    twitterImage: {
+      src: "/images/social/development-team-x.png",
+      alt: "Eldotz — Who will own the work after launch? In-house for recurring product decisions, outsourced for a defined release with a clear test, or hybrid when an internal team has a skills gap.",
+    },
     image: {
       src: "/images/blog/development-team-cover.webp",
       width: 1254,

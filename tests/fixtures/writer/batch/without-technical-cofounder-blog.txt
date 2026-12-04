@@ -1,0 +1,31 @@
+﻿How to Build an App Without a Technical Co-Founder
+Imagine two developers quote your B2B app. One proposes a simple web app. The other includes a mobile app, notifications, and a live connection to your customer’s software. Both sound plausible. If you can’t assess the code, how do you decide what to buy?
+Start with one sentence you can defend to either team. For a distributor, it might be “A packer needs to see the latest order quantity before sealing the box.” Now you can ask each developer to show how their proposal solves the same problem. You can also ask the packer whether it is worth solving.
+  
+
+How Eldotz sees the founder’s role
+You can hire technical leadership while keeping product decisions in your hands. You choose the first customer, the budget, and the outcome that would justify a second investment. A named technical lead should explain the options, recommend a design, and take responsibility for delivery. Before you sign, ask to meet the person who will handle a difficult trade-off after the sales call.
+  
+
+  
+What to decide before you commission the app
+Find a buyer who will try the change
+Ask a potential user to show you the last time the problem occurred. What did they do, who else got involved, and who absorbed the cost? In a B2B sale, the person doing the work and the person approving a purchase may be different. Meet both. Ask the buyer for a concrete commitment, such as assigning one team to a trial and scheduling a decision on whether to pay for continued use.
+Choose the least expensive way to test the assumption
+If you need to learn whether the service is useful, deliver it by hand for a few customers. If you need to learn whether people can navigate the app, use a clickable prototype and watch them attempt the task. If the main uncertainty is whether two systems can share data in time, ask an engineer to test that connection with representative records. Each test answers a different question.
+  
+
+Choose a partner who can own the work
+A narrow, well-understood build can suit an experienced independent developer. If the pilot needs design, integration, and ongoing support, ask a studio who covers each role. Send every candidate the same one-page brief with the user, the task, the budget limit, and the first demo. Ask what they would leave out, what might change the price, and who responds if the app fails during the pilot.
+  
+How Eldotz would take the idea into a pilot
+Once a buyer is ready to try the app, we’d agree on a first milestone the founder and customer can judge together. Three common problems shape how we would structure that work.
+When you can’t tell whether a quote is justified
+We’d identify the assumption behind the most expensive item. Suppose the quote includes a live order integration. We’d check when sales records a change and when the warehouse needs it. If the existing spreadsheet is current at packing time, we’d price a lookup first. If a delay could trigger a wrong shipment, we’d test access to the original order system before estimating the connection. You could then approve the expense knowing what it buys.
+When every feature starts to sound essential
+We’d agree on a first-release test in plain English. Give a packer a printed slip for 100 units, change the approved order to 60, and ask them to prepare it without coaching. Watch which quantity they use and why. A missed update deserves attention before reporting dashboards. Repeat the test on live work with the pilot customer and record how often staff still need to call sales.
+When you depend on the people who built it
+We’d set up company-owned accounts for the code and hosting, verify that you can grant access to another developer, and agree on support before the first customer goes live. At handover, ask a second engineer to deploy a small change to a test environment using the written instructions. That exercise gives you evidence that someone else can maintain the app.
+Decide what earns the next release
+At the pilot review, sit down with the user and the buyer. Did the app improve the task they agreed to test? Would they keep using it at the proposed price? Their answers will help you choose between expanding to another customer, fixing a specific obstacle, or ending the trial.
+Planning a B2B app without a technical co-founder? Message Eldotz with the customer you have in mind, the task they struggle with, and what you’re unsure about building. We can use that first conversation to define a pilot and the technical help it would take to launch it.

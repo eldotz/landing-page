@@ -23,7 +23,7 @@ function BlogShell({ children }) {
       ".blog-hero-grid > div, .blog-section-head, .blog-card, .blog-subscribe, " +
       ".article-header h1, .article-excerpt, .article-visual, .article-intro, " +
       ".article-body > .article-section, .article-body > .flow-chart, " +
-      ".article-short-version, .article-checklist, .article-cta, .article-sources, .article-next .container",
+      ".article-checklist, .article-cta, .article-sources, .article-next .container",
     );
     const observer = new IntersectionObserver((entries) => {
       for (const entry of entries) {
@@ -146,10 +146,36 @@ function ArticleImage({ image }) {
   );
 }
 
+function SourceContent({ blocks }) {
+  return blocks.map((block, index) => {
+    if (block.type === "text") return <p key={index}>{block.text}</p>;
+    if (block.type === "heading") return <h3 className="article-source-heading" key={index}>{block.text}</h3>;
+    if (block.type === "list") return <ul key={index}>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>;
+    if (block.type === "image") return <ArticleImage key={index} image={block.image} />;
+    if (block.type === "table") {
+      return (
+        <div className="article-table article-source-table" role="region" aria-label={block.caption} tabIndex={0} key={index}>
+          <table>
+            <caption>{block.caption}</caption>
+            {block.header && <thead><tr>{block.rows[0].map((cell, column) => <th scope="col" colSpan={cell.colSpan} key={column}>{cell.text}</th>)}</tr></thead>}
+            <tbody>{(block.header ? block.rows.slice(1) : block.rows).map((row, rowIndex) => (
+              <tr key={rowIndex}>{row.map((cell, column) => block.header && column === 0
+                ? <th scope="row" colSpan={cell.colSpan} key={column}>{cell.text}</th>
+                : <td colSpan={cell.colSpan} key={column}>{cell.text}</td>)}</tr>
+            ))}</tbody>
+          </table>
+        </div>
+      );
+    }
+    return null;
+  });
+}
+
 function SectionContent({ section }) {
   return (
     <>
       {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+      {section.blocks && <SourceContent blocks={section.blocks} />}
       {section.bullets && <ul>{section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>}
       {section.image && <ArticleImage image={section.image} />}
       {section.comparison && <ComparisonTable comparison={section.comparison} />}
@@ -177,6 +203,7 @@ function Article({ post }) {
           <aside className="article-aside"><div className="article-aside-sticky"><span className="section-label"><span className="label-square" /> IN THIS NOTE</span><ol>{post.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index + 1}`}>{String(index + 1).padStart(2, "0")} <span>{section.heading}</span></a></li>)}</ol><a className="article-contact" href="/#contact">Talk through a challenge <Arrow /></a></div></aside>
           <div className="article-body">
             <p className="article-intro">{post.intro}</p>
+            {post.introBlocks?.length > 0 && <div className="article-lead"><SourceContent blocks={post.introBlocks} /></div>}
             {post.flow && <FlowChart flow={post.flow} />}
             {post.sections.map((section, index) => (
               <section className="article-section" id={`section-${index + 1}`} key={section.heading}>

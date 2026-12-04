@@ -1,0 +1,16 @@
+﻿“I’m asking for my first mobile app estimate. What exactly am I paying for?”
+Imagine you’re launching a booking app. One agency quotes for appointment booking. Another includes payments, cancellations and a staff dashboard. Before comparing prices, I’d ask each team to show what a customer and a staff member can actually do on launch day.
+Key parameters that decide mobile app development cost
+* Workflows. Booking reserves a slot. Rescheduling must release it and secure another.
+* Platforms. A Flutter app can share code across iOS and Android. Each platform still needs testing.
+* Integrations. The calendar must prevent double bookings. The payment provider must report whether a charge succeeded.
+* Staff tools. Viewing appointments takes less work than giving staff permission to issue refunds and recording who approved them.
+* Launch scope. Staff can refund through the payment provider at first and defer the in-app refund flow.
+* Running costs. Ask each agency to separate the launch price from hosting, maintenance and payment processing fees.
+
+
+How Eldotz handles it
+We walk through the workflow with you and look for work you can defer. Staff could issue refunds through the payment provider at launch. When handling them takes enough staff time, an in-app refund flow may earn its place.
+Before you compare quotes
+Give each agency the same user journey, platforms, integrations and staff tasks. Ask them to separate development and launch from hosting, maintenance and payment processing fees.
+Planning your first app? DM us the task your customers need to complete. I’ll help you turn it into a brief agencies can price.

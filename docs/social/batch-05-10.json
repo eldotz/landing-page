@@ -1,0 +1,349 @@
+[
+  {
+    "key": "mobile-app-cost",
+    "number": 5,
+    "slug": "mobile-app-development-cost-guide",
+    "title": "Mobile App Development Cost Guide",
+    "url": "https://eldotz.com/blog/mobile-app-development-cost-guide",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1dsFsL2BrfsIEFjOc90_uKM8uvhSTXDhBQGjP2h52MNU/edit",
+      "linkedin": "https://docs.google.com/document/d/1jj35IEkB-AkcmLYxh3Idn1ZP68MXz__RbzkNWBD0M3s/edit",
+      "blogAvailable": false
+    },
+    "linkedinPost": "Mobile App Development Cost Guide\n\n“I’m asking for my first mobile app estimate. What exactly am I paying for?”\n\nImagine you’re launching a booking app. One agency quotes for appointment booking. Another includes payments, cancellations and a staff dashboard. Before comparing prices, we’d ask each team to show what a customer and a staff member can actually do on launch day.\n\nKey parameters that decide mobile app development cost\n\n• Workflows. Booking reserves a slot. Rescheduling must release it and secure another.\n\n• Platforms. A Flutter app can share code across iOS and Android. Each platform still needs testing.\n\n• Integrations. The calendar must prevent double bookings. The payment provider must report whether a charge succeeded.\n\n• Staff tools. Viewing appointments takes less work than giving staff permission to issue refunds and recording who approved them.\n\n• Launch scope. Staff can refund through the payment provider at first and defer the in-app refund flow.\n\n• Running costs. Ask each agency to separate the launch price from hosting, maintenance and payment processing fees.\n\nHow Eldotz handles it\n\nWe walk through the workflow with you and look for work you can defer. Staff could issue refunds through the payment provider at launch. When handling them takes enough staff time, an in-app refund flow may earn its place.\n\nBefore you compare quotes\n\nGive each agency the same user journey, platforms, integrations and staff tasks. Ask them to separate development and launch from hosting, maintenance and payment processing fees.\n\nPlanning your first app? DM us the task your customers need to complete. We’ll help you turn it into a brief agencies can price.\n\nRead the article:\nhttps://eldotz.com/blog/mobile-app-development-cost-guide\n\n#MobileAppDevelopment #AppDevelopment #SoftwareEstimation #StartupFounders #Eldotz",
+    "xPost": "Mobile App Development Cost Guide\n\nGive each agency the same user journey, platforms, integrations and staff tasks. Ask them to separate development and launch from hosting, maintenance and payment processing fees.\n\nhttps://eldotz.com/blog/mobile-app-development-cost-guide\n\n#AppDevelopment #StartupFounders",
+    "linkedinCharacters": 1846,
+    "xWeightedCharacters": 273,
+    "cover": {
+      "src": "/images/blog/mobile-app-cost/card-01.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Mobile App Development Cost Guide. Design: map the customer journey and staff actions. Build: connect booking, payments and staff dashboard. Test and launch: device layouts, failed payments and app releases. Same app, different quotes: appointment booking versus added refunds and staff dashboard."
+    },
+    "headline": [
+      "Mobile app",
+      "development",
+      "cost guide"
+    ],
+    "headlineFont": 57,
+    "originalFolder": "Eldotz-mobile-app-Cost-Guide (1)",
+    "documentImages": [],
+    "sourceKey": "mobile-app-cost",
+    "hashtags": {
+      "linkedin": [
+        "#MobileAppDevelopment",
+        "#AppDevelopment",
+        "#SoftwareEstimation",
+        "#StartupFounders",
+        "#Eldotz"
+      ],
+      "x": [
+        "#AppDevelopment",
+        "#StartupFounders"
+      ]
+    }
+  },
+  {
+    "key": "without-technical-cofounder",
+    "number": 6,
+    "slug": "how-to-build-an-app-without-a-technical-co-founder",
+    "title": "How to Build an App Without a Technical Co-Founder",
+    "url": "https://eldotz.com/blog/how-to-build-an-app-without-a-technical-co-founder",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1KIV3L6D25zZQVkN22g1VtxraByAcYZsV_tdbchD2P3I/edit",
+      "linkedin": "https://docs.google.com/document/d/1Q9t4VXTIja8g192rvAOqnJ1qtmqFo0Ro2Rq-EXbFJdI/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "How to Build an App Without a Technical Co-Founder\n\nImagine hiring a team to build your B2B app. The first demo goes smoothly. Then your pilot customer asks, “What happens if sales changes an order after we’ve printed the packing slip?”\n\nThat’s a question you can uncover before you pay for development. As a nontechnical founder, knowing whom to ask is one of your biggest advantages.\n\nHow we see it at Eldotz\n\nYou bring the customer relationship and the judgment to decide which problem is worth solving. Your development partner should give you a named technical lead who can recommend an approach, explain what it will cost to build and support, and take responsibility for delivery.\n\nWhat should guide the decision to build?\n\n• Demand. How often does the problem occur, what does it cost the business, and who would approve a paid pilot?\n\n• Scope. What’s the smallest change a customer could use during a normal working day?\n\n• Success. What would the customer need to see during the pilot to keep using the app?\n\nHow Eldotz would approach your first build\n\n1. When it’s hard to judge a technical quote\n\nSay your first customer manages orders in a spreadsheet. Before quoting a live integration, we’d check when order changes reach that sheet. If it’s current when the warehouse packs, we’d start with a simple quantity check. If updates arrive too late, we’d trace the delay and explain which connection is worth paying for.\n\n2. When every feature feels essential\n\nWe’d turn one costly mistake into the first demo. Sales reduces an order from 100 units to 60 after the packing slip is printed. Can the packer catch the change before shipping? We’d put that scenario in the packer’s hands. Their ability to complete the task would guide the next round of spending.\n\n3. When you’re worried about depending on one agency\n\nWe’d set up the code and hosting in company-owned accounts, document how to release an update, and agree on who handles support before the pilot goes live. You’d know whom to call if an order gets stuck and what another developer would need to take over.\n\nYou can lead the product without writing the code. Start with a customer you can learn from, a problem they can show you, and a partner who makes technical decisions clear enough for you to question.\n\nConsidering a B2B app? Message Eldotz with one task your customer still handles manually and the last time it went wrong. On our first call, we’ll help you identify what to test before you commit to a build.\n\nRead the full article:\nhttps://eldotz.com/blog/how-to-build-an-app-without-a-technical-co-founder\n\n#NonTechnicalFounder #AppDevelopment #ProductDevelopment #StartupFounders #Eldotz",
+    "xPost": "You can lead the product without writing the code. Start with a customer you can learn from, a problem they can show you, and a partner who makes technical decisions clear enough for you to question.\n\nhttps://eldotz.com/blog/how-to-build-an-app-without-a-technical-co-founder\n\n#AppDevelopment #StartupFounders",
+    "linkedinCharacters": 2671,
+    "xWeightedCharacters": 258,
+    "cover": {
+      "src": "/images/blog/without-technical-cofounder/card-01.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Build a B2B app without a technical co-founder. An illustrated packing slip changes an order from 100 units to 60."
+    },
+    "headline": [
+      "How to build an app",
+      "without a technical",
+      "co-founder"
+    ],
+    "headlineFont": 48,
+    "originalFolder": "without-techinacl-co-founder",
+    "documentImages": [
+      {
+        "src": "/images/blog/without-technical-cofounder/document-01.webp",
+        "width": 1254,
+        "height": 1254,
+        "alt": "Build a B2B app without a technical co-founder. An illustrated packing slip changes an order from 100 units to 60."
+      },
+      {
+        "src": "/images/blog/without-technical-cofounder/document-02.webp",
+        "width": 1560,
+        "height": 370,
+        "alt": "Founder: chooses the buyer and success measure. Technical lead: estimates, builds and supports the app. Together: agree on the first demo and budget.",
+        "diagram": true
+      },
+      {
+        "src": "/images/blog/without-technical-cofounder/document-03.webp",
+        "width": 1560,
+        "height": 510,
+        "alt": "Test one task with a customer. Will a buyer commit to a pilot? Yes: scope the pilot and agree how to judge it. No: ask what is missing, revise or pause.",
+        "diagram": true
+      }
+    ],
+    "sourceKey": "without-technical-cofounder",
+    "hashtags": {
+      "linkedin": [
+        "#NonTechnicalFounder",
+        "#AppDevelopment",
+        "#ProductDevelopment",
+        "#StartupFounders",
+        "#Eldotz"
+      ],
+      "x": [
+        "#AppDevelopment",
+        "#StartupFounders"
+      ]
+    }
+  },
+  {
+    "key": "ai-automation",
+    "number": 7,
+    "slug": "ai-automation-for-small-and-medium-businesses",
+    "title": "AI Automation for Small and Medium Businesses",
+    "url": "https://eldotz.com/blog/ai-automation-for-small-and-medium-businesses",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1aTeqlntKnlKuVTDMV44jr06_L_8RNlo-lUVnT73eHOY/edit",
+      "linkedin": "https://docs.google.com/document/d/1nhjxkOHBHwlTracM3qxFUyLsBmpZ7mkR0DkqmNmxJfE/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "AI automation for small and medium businesses\n\n“Can you print 500 menus by Thursday?”\n\nThe restaurant owner needs a yes or no before opening night. Inside the print shop, the sales rep is checking two things: whether the artwork is ready and whether the press has a free slot. An automated acknowledgement takes seconds. The buyer’s question is still open.\n\nHow we see the problem at Eldotz\n\nThe buyer has already given the shop a quantity and a deadline. Asking for those details again wastes a reply. Promising Thursday delivery from yesterday’s production calendar could cost the shop a customer. Those two decisions need different treatment.\n\nWhat makes this worth automating?\n\nWe’d look at recent enquiries with the people who answered them. How often did someone retype information the buyer had already supplied? Where did a quote sit waiting for a colleague? Which details could change the price or delivery date? The answers tell us what a first build needs to do.\n\nHow Eldotz would approach the build\n\n1. When details are missing, ask once. AI would capture “500 menus” and “Thursday” from the email, then draft the next useful question: “Do you have print-ready artwork?”\n\n2. When capacity is uncertain, give someone ownership. A shared enquiry queue would show the press manager the job, the deadline and the decision needed. Sales could see who’s checking availability and reply as soon as it’s confirmed.\n\n3. When the value of an integration is unclear, test it. We’d start with the press manager confirming capacity manually. During the pilot, we’d track how long buyers wait for a usable quote and how often staff correct a draft. If checking press availability still accounts for most of the delay, we’d have a reason to connect the live schedule.\n\nWhat would success look like?\n\nThe restaurant owner gets a delivery date they can plan around. The shop can see who approved it. That’s a concrete outcome an operations team can measure and a founder can test in a first release.\n\nHave a workflow like this in your business or product idea? DM Eldotz the question your customer asks and what your team has to check before answering. We’ll suggest what the first version could automate, who should make the final call and what can wait.\n\nRead the full article:\nhttps://eldotz.com/blog/ai-automation-for-small-and-medium-businesses\n\n#AIAutomation #BusinessAutomation #SmallBusiness #WorkflowAutomation #Eldotz",
+    "xPost": "AI Automation for Small and Medium Businesses\n\nWhen details are missing, ask once. AI would capture “500 menus” and “Thursday” from the email, then draft the next useful question: “Do you have print-ready artwork?”\n\nhttps://eldotz.com/blog/ai-automation-for-small-and-medium-businesses\n\n#AIAutomation #SmallBusiness",
+    "linkedinCharacters": 2422,
+    "xWeightedCharacters": 269,
+    "cover": {
+      "src": "/images/blog/ai-automation/card-01.webp",
+      "width": 1122,
+      "height": 1402,
+      "alt": "AI automation for small and medium businesses. Which tasks should you automate first? Start with work your team repeats, can check and can measure."
+    },
+    "headline": [
+      "AI automation",
+      "for small and",
+      "medium businesses"
+    ],
+    "headlineFont": 47,
+    "originalFolder": "Eldotz-AI-automation-cards",
+    "documentImages": [
+      {
+        "src": "/images/blog/ai-automation/document-01.webp",
+        "width": 798,
+        "height": 246,
+        "alt": "Illustration of a stack of printed menus accompanying the print-shop enquiry example."
+      }
+    ],
+    "sourceKey": "ai-automation",
+    "hashtags": {
+      "linkedin": [
+        "#AIAutomation",
+        "#BusinessAutomation",
+        "#SmallBusiness",
+        "#WorkflowAutomation",
+        "#Eldotz"
+      ],
+      "x": [
+        "#AIAutomation",
+        "#SmallBusiness"
+      ]
+    }
+  },
+  {
+    "key": "flutter-react-native",
+    "number": 8,
+    "slug": "flutter-vs-react-native-for-startups",
+    "title": "Flutter vs React Native for Startups",
+    "url": "https://eldotz.com/blog/flutter-vs-react-native-for-startups",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1bCU5vEHuVCuWjNcpj85UW4DAjFVlo0yDAryTLgeQBiY/edit",
+      "linkedin": "https://docs.google.com/document/d/16DWrDu6kkkFKLuWTDGpdYAYSilQRaYtCWeUu_8MBeBo/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Flutter vs React Native for startups: which one fits your first release?\n\nIntro\n\nYou have a launch date, a budget, and one feature your customers are counting on. Before you choose Flutter or React Native, ask one question: What’s the one thing our app absolutely has to do well on day one?\n\nWhat should guide your decision?\n\n• Your team. If your developers already work in React and TypeScript, React Native gives them a familiar starting point. If they’ve shipped apps in Flutter, that experience matters too.\n\n• Your product. If customers are paying for a distinctive visual experience, Flutter is worth exploring. Try your most important interaction on both iOS and Android to see how it feels.\n\n• Your constraints. A tight deadline makes learning time expensive. A must-have integration can matter even more. Check whether its SDK supports the exact feature you need on both platforms.\n\nHow Eldotz would choose\n\nSay you’re launching a fitness app that connects to a wearable. Your team knows React, so we’d start by evaluating React Native. But before committing your budget, we’d test one real workout: pair the device, lock the phone, lose the connection, then reconnect. Did the workout data survive on both platforms?\n\nThe Eldotz plus point: You’d get a recommendation you can question and understand. We’d explain what the test showed, what still needs work, and what that means for your launch budget. That gives you something concrete to discuss with your co-founder before committing to development.\n\nConclusion\n\nPlanning your first app? Message Eldotz with what you’re building, your must-have feature, and your target launch date. Even if your brief is only three lines, we can start with the question that matters most: What should you validate before you spend on the full build?\n\nRead the full article:\nhttps://eldotz.com/blog/flutter-vs-react-native-for-startups\n\n#Flutter #ReactNative #StartupFounders #MobileAppDevelopment #Eldotz",
+    "xPost": "Flutter vs React Native for Startups\n\nBefore you choose Flutter or React Native, ask one question: What’s the one thing our app absolutely has to do well on day one?\n\nhttps://eldotz.com/blog/flutter-vs-react-native-for-startups\n\n#Flutter #ReactNative",
+    "linkedinCharacters": 1951,
+    "xWeightedCharacters": 213,
+    "cover": {
+      "src": "/images/blog/flutter-react-native/card-01.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Flutter or React Native? Your team knows React. Your fitness app needs reliable watch sync. What would you test first? An illustrated watch and phone show a full workout."
+    },
+    "headline": [
+      "Flutter vs",
+      "React Native",
+      "for startups"
+    ],
+    "headlineFont": 58,
+    "originalFolder": "Flutter vs React native",
+    "documentImages": [
+      {
+        "src": "/images/blog/flutter-react-native/document-01.webp",
+        "width": 1254,
+        "height": 576,
+        "alt": "Illustrated watch and phone both show a complete five-kilometre workout."
+      },
+      {
+        "src": "/images/blog/flutter-react-native/document-02.webp",
+        "width": 1254,
+        "height": 564,
+        "alt": "Illustrated watch and locked phone connected by a dotted line, representing the workout disconnect and recovery test."
+      },
+      {
+        "src": "/images/blog/flutter-react-native/document-03.webp",
+        "width": 1150,
+        "height": 252,
+        "alt": "Complete workout recovered on both phones? Yes: estimate the pilot build and assign a maintenance owner. No: trace the gap to the watch SDK, its wrapper or the app.",
+        "diagram": true
+      }
+    ],
+    "sourceKey": "flutter-react-native",
+    "hashtags": {
+      "linkedin": [
+        "#Flutter",
+        "#ReactNative",
+        "#StartupFounders",
+        "#MobileAppDevelopment",
+        "#Eldotz"
+      ],
+      "x": [
+        "#Flutter",
+        "#ReactNative"
+      ]
+    }
+  },
+  {
+    "key": "custom-vs-off-the-shelf",
+    "number": 9,
+    "slug": "custom-software-vs-off-the-shelf-software",
+    "title": "Custom Software vs Off-the-Shelf Software for Startups",
+    "url": "https://eldotz.com/blog/custom-software-vs-off-the-shelf-software",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1DikOHaik0BCbd9t75nYC-sc5Jk73JdCmb4sNVAL6lsQ/edit",
+      "linkedin": "https://docs.google.com/document/d/1u4OXRVDvjEbhRTmZvCbiOiLxpn0FxmnvrIf9l7hqLh4/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Custom Software vs Off-the-Shelf Software: What Should Your Startup Choose?\n\nBefore you pay for custom development, ask one question: can a ready-made product handle the part of your business that customers pay you for?\n\nWhat should you compare?\n\n• Speed to launch. Off-the-shelf software can get you started quickly if configuration and training are straightforward. Custom software takes time to design, build, and test.\n\n• Total cost. Compare subscriptions, integrations, and manual work with the cost of development, hosting, and ongoing support. Run the numbers for both your first 10 customers and your first 100.\n\n• Fit. Ask the vendor to demonstrate your hardest real-world use case. A feature list might say “supports pricing rules,” but can it calculate the price you actually promised a customer?\n\nHow would Eldotz choose within your limits?\n\nSay you have eight weeks to launch a B2B ordering portal. An off-the-shelf platform handles orders and payments, but your customers have individually negotiated prices.\n\nIf the platform supports those prices through configuration, we’d recommend using it. If it needs an integration, we’d price that first. If your team would still have to correct every order by hand, we’d compare that ongoing cost and the risk of billing errors with the cost of a custom solution.\n\nOne advantage of working with Eldotz is that you can bring us that question before committing to a build. Your budget, deadline, and most important workflow give us a starting point for explaining where custom development would earn its cost.\n\nWhat’s the one requirement making you hesitate between buying and building? Share it in the comments, or message Eldotz with “We’re building ___, we need to launch by ___, and the feature we can’t compromise on is ___.” Let’s talk through your options.\n\nRead the full article:\nhttps://eldotz.com/blog/custom-software-vs-off-the-shelf-software\n\n#CustomSoftware #OffTheShelfSoftware #StartupFounders #Eldotz #SoftwareDevelopment",
+    "xPost": "Custom Software vs Off-the-Shelf Software for Startups\n\nBefore you pay for custom development, ask one question: can a ready-made product handle the part of your business that customers pay you for?\n\nhttps://eldotz.com/blog/custom-software-vs-off-the-shelf-software\n\n#CustomSoftware #StartupFounders",
+    "linkedinCharacters": 1992,
+    "xWeightedCharacters": 257,
+    "cover": {
+      "src": "/images/blog/custom-vs-off-the-shelf/document-01.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Illustrative coffee distributor purchase orders show Café North at $24 per case and Café West at $28 per case."
+    },
+    "headline": [
+      "Custom software",
+      "vs off-the-shelf",
+      "software"
+    ],
+    "headlineFont": 52,
+    "originalFolder": null,
+    "documentImages": [
+      {
+        "src": "/images/blog/custom-vs-off-the-shelf/document-01.webp",
+        "width": 1254,
+        "height": 627,
+        "alt": "Illustrative coffee distributor purchase orders show Café North at $24 per case and Café West at $28 per case."
+      },
+      {
+        "src": "/images/blog/custom-vs-off-the-shelf/document-02.webp",
+        "width": 1200,
+        "height": 420,
+        "alt": "Does built-in pricing pass? Yes: configure the portal. No: can an integration pass within budget and time? Yes: connect the price source. No: weigh manual effort against a custom pricing feature.",
+        "diagram": true
+      },
+      {
+        "src": "/images/blog/custom-vs-off-the-shelf/document-03.webp",
+        "width": 1254,
+        "height": 445,
+        "alt": "Illustrative Café North invoice: ten cases at $24 each, for a $240 merchandise total."
+      }
+    ],
+    "sourceKey": "custom-vs-off-the-shelf",
+    "hashtags": {
+      "linkedin": [
+        "#CustomSoftware",
+        "#OffTheShelfSoftware",
+        "#StartupFounders",
+        "#Eldotz",
+        "#SoftwareDevelopment"
+      ],
+      "x": [
+        "#CustomSoftware",
+        "#StartupFounders"
+      ]
+    }
+  },
+  {
+    "key": "replace-spreadsheets",
+    "number": 10,
+    "slug": "when-should-your-business-replace-spreadsheets-with-custom-software",
+    "title": "When Should Your Business Replace Spreadsheets with Custom Software?",
+    "url": "https://eldotz.com/blog/when-should-your-business-replace-spreadsheets-with-custom-software",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1mAie83rwaJ_EjiTWee51NBuojEN8ClxOxGRiVUbttjY/edit",
+      "linkedin": "https://docs.google.com/document/d/1wIgovxWIoVvEi55baR0J_OPairQEZfw3dtymKPlbof0/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Why growing businesses outgrow spreadsheets\n\nWhen a row changes from “Pending” to “Approved,” how does the person responsible for the next step find out? If you’re accountable for Friday’s deadline, an approval recorded on Wednesday matters only if someone has time to act on it.\n\nSay a manager approves a purchase by email. An operations coordinator copies the decision into the spreadsheet that afternoon. The buyer checked the sheet that morning and is waiting for someone to flag the approval. By the time they see it, the supplier’s order window has closed. The spreadsheet was accurate the whole time.\n\nWhen one coordinator works with one buyer, a quick message may be enough. Add a second buyer who covers another location, or an order that needs finance sign-off above a certain amount, and “Approved” becomes harder to interpret. Who should pick it up? Are they cleared to place the order? Those questions can sit unanswered until someone asks why the order is late.\n\nPick one recently delayed item. Check when the row was updated, when the next person knew it was theirs to act on, and what information they still needed. Their answers will tell you where a change is worth the effort.\n\nIf the buyer saw “Approved” immediately but still had to ask finance for permission, define what the status means and who owns the next step. If they had everything they needed but saw it a day late, an automated notification to the assigned buyer may be enough. If the delay happened before the update because staff captured details on their phones and retyped them later, a mobile app that records those details once may be worth exploring.\n\nAt Eldotz, we’d start by walking through one recurring delay with the people who entered the update and acted on it. Once we know where the wait began, we’d discuss the smallest change that addresses it. To judge whether it helped, compare the time from approval to action on similar items before and after the change.\n\nMessage Eldotz with what your spreadsheet tracks and the step your team keeps chasing. We can help you work out whether a spreadsheet change, an automation, or a mobile app makes sense.\n\nRead the full article:\nhttps://eldotz.com/blog/when-should-your-business-replace-spreadsheets-with-custom-software\n\n#WorkflowAutomation #BusinessAutomation #CustomSoftware #Spreadsheets #Eldotz",
+    "xPost": "Why growing businesses outgrow spreadsheets\n\nPick one recently delayed item. Check when the row was updated, when the next person knew it was theirs to act on, and what information they still needed.\n\nhttps://eldotz.com/blog/when-should-your-business-replace-spreadsheets-with-custom-software\n\n#Spreadsheets #WorkflowAutomation",
+    "linkedinCharacters": 2341,
+    "xWeightedCharacters": 259,
+    "cover": {
+      "src": "/images/blog/replace-spreadsheets/social-original.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Approved on Wednesday. Ordered too late. Who tells the buyer it is time to act? An illustrated spreadsheet approval points to a delayed order."
+    },
+    "headline": [
+      "Replace spreadsheets",
+      "with custom",
+      "software?"
+    ],
+    "headlineFont": 47,
+    "originalFolder": null,
+    "documentImages": [
+      {
+        "src": "/images/blog/replace-spreadsheets/document-01.webp",
+        "width": 600,
+        "height": 904,
+        "alt": "Would clearer fields or owners fix it? Yes: improve the spreadsheet. Otherwise, is one repeatable handoff the issue? Yes: automate one step. Otherwise, does an existing product fit? Yes: adopt existing software. Otherwise, consider custom software if the benefit covers its full cost.",
+        "diagram": true
+      },
+      {
+        "src": "/images/blog/replace-spreadsheets/document-02.webp",
+        "width": 1450,
+        "height": 205,
+        "alt": "Map the steps and owners, measure delay and rework, test one change, then expand if it helps or revise if it falls short.",
+        "diagram": true
+      }
+    ],
+    "sourceKey": "replace-spreadsheets",
+    "hashtags": {
+      "linkedin": [
+        "#WorkflowAutomation",
+        "#BusinessAutomation",
+        "#CustomSoftware",
+        "#Spreadsheets",
+        "#Eldotz"
+      ],
+      "x": [
+        "#Spreadsheets",
+        "#WorkflowAutomation"
+      ]
+    }
+  }
+]

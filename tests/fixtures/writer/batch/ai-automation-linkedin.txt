@@ -1,0 +1,14 @@
+﻿AI automation for small and medium businesses
+“Can you print 500 menus by Thursday?”
+The restaurant owner needs a yes or no before opening night. Inside the print shop, the sales rep is checking two things: whether the artwork is ready and whether the press has a free slot. An automated acknowledgement takes seconds. The buyer’s question is still open.
+How we see the problem at Eldotz
+The buyer has already given the shop a quantity and a deadline. Asking for those details again wastes a reply. Promising Thursday delivery from yesterday’s production calendar could cost the shop a customer. Those two decisions need different treatment.
+What makes this worth automating?
+We’d look at recent enquiries with the people who answered them. How often did someone retype information the buyer had already supplied? Where did a quote sit waiting for a colleague? Which details could change the price or delivery date? The answers tell us what a first build needs to do.
+How Eldotz would approach the build
+1. When details are missing, ask once. AI would capture “500 menus” and “Thursday” from the email, then draft the next useful question: “Do you have print-ready artwork?”
+2. When capacity is uncertain, give someone ownership. A shared enquiry queue would show the press manager the job, the deadline and the decision needed. Sales could see who’s checking availability and reply as soon as it’s confirmed.
+3. When the value of an integration is unclear, test it. We’d start with the press manager confirming capacity manually. During the pilot, we’d track how long buyers wait for a usable quote and how often staff correct a draft. If checking press availability still accounts for most of the delay, we’d have a reason to connect the live schedule.
+What would success look like?
+The restaurant owner gets a delivery date they can plan around. The shop can see who approved it. That’s a concrete outcome an operations team can measure and a founder can test in a first release.
+Have a workflow like this in your business or product idea? DM Eldotz the question your customer asks and what your team has to check before answering. We’ll suggest what the first version could automate, who should make the final call and what can wait.

@@ -1,0 +1,60 @@
+﻿When Should Your Business Replace Spreadsheets with Custom Software?
+Replace a spreadsheet with custom software when a recurring error, manual update or approval delay costs enough to justify a change, and simpler tools cannot solve the cause. Row count is a poor guide. A large price list maintained by one person may work perfectly well. A sheet with twelve open requests can hold up an entire team if nobody knows which approval releases the next piece of work.
+What signals that the workflow has outgrown the sheet?
+Start with a recently completed item. Ask the people who handled it to show you the row, messages and decisions they relied on. Three patterns are worth investigating.
+1. People reconcile competing versions
+A change arrives by email after someone has copied the original value into a report. Both entries look plausible, so a colleague checks the message history before using either. The cost includes the interruption to the person who supplied the value, even if the team catches the error before it reaches a customer.
+Ask this week: Which discrepancies did we resolve last week, and where was the correct value first recorded?
+2. An accurate status still leaves work idle
+An approver marks an item ready on Tuesday. The next owner learns about it at Thursday’s meeting. The sheet recorded the decision correctly, but the time available to deliver has shrunk. Check whether the recipient missed the update, lacked authority to act or was already at capacity. Those are three different problems.
+Ask this week: For the last delayed approval, when was it recorded, when did the next owner see it, and what prevented action?
+3. Someone types the same information twice
+Staff jot down details on a phone, then enter them again at a desk. If the second entry happens hours later, colleagues may make decisions using yesterday’s position. Watch one update from start to finish, including any time spent finding the original note.
+Ask this week: Which fields did you copy twice yesterday, and could the first entry serve both purposes?
+
+
+When is spreadsheet automation enough?
+Match the remedy to the point where work breaks down. If “Ready” means two things, agree on a definition first. If everyone understands the status but the responsible person seldom sees it, a notification with the item, owner and due date may be enough. A reminder sent to the entire team still leaves ownership open.
+Options and trade-offs
+Option
+	Best fit
+	Main trade-off
+	Improve the spreadsheet
+	Unclear fields or owners cause mistakes.
+	Updates still depend on people following the rules.
+	Automate one step
+	A reliable status should trigger a known action.
+	Someone must handle failed or duplicate alerts.
+	Adopt off-the-shelf software
+	A product supports the core process and its exceptions.
+	Licences recur. The team may need to adapt its process.
+	Build custom software
+	Essential rules, mobile capture or integrations exceed available products.
+	You fund delivery, maintenance and future changes.
+	
+
+	  
+
+Figure 1. Choosing a tool for the source of delay.
+	What would make a custom build worthwhile?
+Give an existing product a fair trial using an ordinary item and a difficult exception. For instance, can it route a request back for correction without losing the original approval history? Check whether that capability is included in the plan you would actually buy. A feature listed on a pricing page can still require a manual workaround in your process.
+A custom build merits a closer look when an essential requirement survives that trial unmet, the workaround recurs often enough to matter, and someone can own the software after launch. Limit the first release to the part that earns its cost. A mobile form can feed an existing reporting sheet while the rest of the operation keeps working.
+
+
+What does the current workflow cost each month?
+Count a specific activity over a representative period. Record how often it happens and how many minutes of active work it takes. If two people each spend five minutes reconciling an item, count ten person-minutes. Record elapsed waiting time separately. A day spent waiting for approval affects delivery, but it is rarely a full day of staff labour.
+Monthly hours spent on avoidable work = occurrences per month × minutes per occurrence ÷ 60.
+For illustration, 80 duplicate entries at six minutes each use eight staff hours per month. Suppose 20 entries need manual review even after a change. Removing the other 60 would recover at most six hours. If someone also spends an hour each month checking failed transfers, the realistic estimate falls to five hours.
+How do you compare recovered time with the price of change?
+Multiply recoverable hours by the relevant hourly staff cost to estimate the value of that capacity. Ask what those people could do with the time. Five hours spread across many small interruptions may help staff respond sooner without reducing payroll. Count cash savings only where an expense would actually fall.
+For a first-year comparison, put setup, data cleanup, migration and training on one side, then add twelve months of licensing, hosting and support. On the other side, use the months the change will actually be running. Avoid counting monitoring time twice if you already deducted it from recoverable hours.
+If the case depends on fewer missed deadlines, track those separately. Compare approval-to-action time for similar items before and after a pilot, alongside overdue requests. That gives you evidence to weigh even when attaching a currency value to a delay would be guesswork.
+
+
+How would Eldotz assess your workflow?
+We’d begin an enquiry by tracing one item with the people who enter it, approve it and act on it. Together, we’d mark where information first appears, where it waits and who resolves an exception. A recent late item and an ordinary one would help us distinguish a recurring bottleneck from an unusually busy day.
+  
+
+Figure 2. A pilot ties the next investment decision to an observed result.
+We’d discuss a mobile app if staff need to capture details where work happens, or an automation if a dependable update needs to reach the next owner. Before testing either, we’d agree on one measure, such as time from approval to first action, and check for side effects such as extra alerts or incomplete entries. The pilot result would guide whether to expand, adjust or stop.
+Tell Eldotz what your spreadsheet tracks, who updates it, and where work gets delayed. We can help you assess whether automation or custom software makes sense.

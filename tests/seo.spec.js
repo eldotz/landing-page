@@ -231,6 +231,8 @@ test("blog pages are pre-rendered with route-specific indexability and metadata"
       path: `/blog/${post.slug}`,
       title: `${post.title} | Eldotz Notes`,
       type: "BlogPosting",
+      socialImage: post.socialImage,
+      twitterImage: post.twitterImage,
     })),
   ]) {
     const response = await page.goto(entry.path);
@@ -246,9 +248,15 @@ test("blog pages are pre-rendered with route-specific indexability and metadata"
         "content",
         /^index, follow/,
       );
+      const socialPath = entry.socialImage?.src ?? "/images/og-image.png";
+      const twitterPath = entry.twitterImage?.src ?? socialPath;
+      await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+        "content",
+        `${origin}${socialPath}`,
+      );
       await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute(
         "content",
-        `${origin}/images/og-image.png`,
+        `${origin}${twitterPath}`,
       );
       const schema = await page
         .locator('script[type="application/ld+json"]')
@@ -257,6 +265,7 @@ test("blog pages are pre-rendered with route-specific indexability and metadata"
       if (entry.type === "BlogPosting") {
         expect(schema.publisher.name).toBe("Eldotz");
         expect(schema.publisher.logo.url).toBe(`${origin}/brand/logo-mark.png`);
+        expect(schema.image).toBe(`${origin}${socialPath}`);
       }
     } else {
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
@@ -266,6 +275,31 @@ test("blog pages are pre-rendered with route-specific indexability and metadata"
     }
   }
 });
+
+for (const post of blogPosts.filter((post) => post.socialImage)) {
+  test(`${post.slug}: link cards expose platform-specific images and alt text in the initial HTML`, async ({ page, request }) => {
+    const response = await request.get(`/blog/${post.slug}`);
+    const html = await response.text();
+    expect(html).toContain(post.socialImage.src);
+    expect(html).toContain(post.twitterImage.src);
+    expect(html).toContain('name="twitter:card" content="summary_large_image"');
+    await page.goto(`/blog/${post.slug}`);
+    await expect(page.locator('meta[property="og:image:alt"]')).toHaveAttribute("content", post.socialImage.alt);
+    await expect(page.locator('meta[name="twitter:image:alt"]')).toHaveAttribute("content", post.twitterImage.alt);
+    await expect(page.locator('meta[property="og:image:width"]')).toHaveAttribute("content", "1200");
+    await expect(page.locator('meta[property="og:image:height"]')).toHaveAttribute("content", "630");
+    for (const [image, height] of [[post.socialImage, 630], [post.twitterImage, 600]]) {
+      const response = await request.get(image.src);
+      expect(response.status()).toBe(200);
+      expect(response.headers()["content-type"]).toContain("image/png");
+      const png = await response.body();
+      expect(png.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]))).toBe(true);
+      expect(png.readUInt32BE(16)).toBe(1200);
+      expect(png.readUInt32BE(20)).toBe(height);
+      expect(png.length).toBeLessThan(5_000_000);
+    }
+  });
+}
 
 test("unknown URLs return 404 instead of duplicate landing pages", async ({
   request,

@@ -136,7 +136,11 @@ try {
 
   function pageHtml(
     pathname,
-    { title, description, schema, type = "website" },
+    {
+      title, description, schema, type = "website",
+      image: pageImage = image, imageAlt,
+      twitterImage = pageImage, twitterImageAlt = imageAlt,
+    },
   ) {
     let html = template.replace("<!--app-html-->", () => render(pathname));
     html = setMeta(
@@ -167,8 +171,15 @@ try {
     html = setMeta(
       html,
       /<meta\s+property="og:image"\s+content="[^"]*"\s*\/>/,
-      `<meta property="og:image" content="${escape(image)}" />`,
+      `<meta property="og:image" content="${escape(pageImage)}" />`,
     );
+    if (imageAlt) {
+      html = setMeta(
+        html,
+        /<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/>/,
+        `<meta property="og:image:alt" content="${escape(imageAlt)}" />`,
+      );
+    }
     html = setMeta(
       html,
       /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/>/,
@@ -182,8 +193,15 @@ try {
     html = setMeta(
       html,
       /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/>/,
-      `<meta name="twitter:image" content="${escape(image)}" />`,
+      `<meta name="twitter:image" content="${escape(twitterImage)}" />`,
     );
+    if (twitterImageAlt) {
+      html = setMeta(
+        html,
+        /<meta\s+name="twitter:image:alt"\s+content="[^"]*"\s*\/>/,
+        `<meta name="twitter:image:alt" content="${escape(twitterImageAlt)}" />`,
+      );
+    }
     const canonical = origin ? `${origin}${pathname}` : "";
     const pageSchema = origin
       ? schema
@@ -246,19 +264,25 @@ try {
   ];
 
   for (const post of blogPosts) {
+    const postImage = post.socialImage ? `${origin || ""}${post.socialImage.src}` : image;
+    const twitterImage = post.twitterImage ? `${origin || ""}${post.twitterImage.src}` : postImage;
     pages.push({
       pathname: `/blog/${post.slug}`,
       output: join(dist, "blog", `${post.slug}.html`),
       title: `${post.title} | Eldotz Notes`,
       description: post.excerpt,
       type: "article",
+      image: postImage,
+      imageAlt: post.socialImage?.alt,
+      twitterImage,
+      twitterImageAlt: post.twitterImage?.alt,
       schema: {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         headline: post.title,
         description: post.excerpt,
         url: origin ? `${origin}/blog/${post.slug}` : `/blog/${post.slug}`,
-        image,
+        image: postImage,
         author: { "@type": "Organization", name: "Eldotz", url: home },
         publisher: organization,
         mainEntityOfPage: origin

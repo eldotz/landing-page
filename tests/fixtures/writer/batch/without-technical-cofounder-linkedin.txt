@@ -1,0 +1,18 @@
+﻿How to Build an App Without a Technical Co-Founder
+Imagine hiring a team to build your B2B app. The first demo goes smoothly. Then your pilot customer asks, “What happens if sales changes an order after we’ve printed the packing slip?”
+That’s a question you can uncover before you pay for development. As a nontechnical founder, knowing whom to ask is one of your biggest advantages.
+How we see it at Eldotz
+You bring the customer relationship and the judgment to decide which problem is worth solving. Your development partner should give you a named technical lead who can recommend an approach, explain what it will cost to build and support, and take responsibility for delivery.
+What should guide the decision to build?
+* Demand. How often does the problem occur, what does it cost the business, and who would approve a paid pilot?
+* Scope. What’s the smallest change a customer could use during a normal working day?
+* Success. What would the customer need to see during the pilot to keep using the app?
+How Eldotz would approach your first build
+1. When it’s hard to judge a technical quote
+Say your first customer manages orders in a spreadsheet. Before quoting a live integration, we’d check when order changes reach that sheet. If it’s current when the warehouse packs, we’d start with a simple quantity check. If updates arrive too late, we’d trace the delay and explain which connection is worth paying for.
+2. When every feature feels essential
+We’d turn one costly mistake into the first demo. Sales reduces an order from 100 units to 60 after the packing slip is printed. Can the packer catch the change before shipping? We’d put that scenario in the packer’s hands. Their ability to complete the task would guide the next round of spending.
+3. When you’re worried about depending on one agency
+We’d set up the code and hosting in company-owned accounts, document how to release an update, and agree on who handles support before the pilot goes live. You’d know whom to call if an order gets stuck and what another developer would need to take over.
+You can lead the product without writing the code. Start with a customer you can learn from, a problem they can show you, and a partner who makes technical decisions clear enough for you to question.
+Considering a B2B app? Message Eldotz with one task your customer still handles manually and the last time it went wrong. On our first call, we’ll help you identify what to test before you commit to a build.

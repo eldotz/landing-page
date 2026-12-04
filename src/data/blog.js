@@ -1,6 +1,8 @@
 import { writerPosts } from "./writer-posts.js";
+import { expandedPosts } from "./expanded-posts.js";
 
 export const blogPosts = [
+  ...expandedPosts,
   ...writerPosts,
   {
     slug: "how-much-does-it-cost-to-build-an-mvp",
@@ -11,6 +13,14 @@ export const blogPosts = [
       "What to look for in a quote before you fund a first release—and how to compare the build fee with the work your team takes on after launch.",
     readTime: "9 min read",
     visual: "mvp",
+    socialImage: {
+      src: "/images/social/mvp-cost-linkedin.png",
+      alt: "Eldotz — How much does it cost to build an MVP? One button can lead to two different builds: staff-confirmed orders or automatically reserved stock.",
+    },
+    twitterImage: {
+      src: "/images/social/mvp-cost-x.png",
+      alt: "Eldotz — One button can lead to two different builds. ‘We’ve received your order’ and ‘Your stock is reserved’ require different work.",
+    },
     intro:
       "Imagine two teams quoting the same order portal. Both include a ‘Submit order’ button. One expects your staff to confirm stock. The other has priced automatic reservation. On paper, you appear to be buying the same feature. In practice, you are buying two different promises.",
     flow: {
@@ -140,6 +150,14 @@ export const blogPosts = [
       "The same button can hide very different work. Understand the workflows, permissions, integrations, and operating costs behind a software estimate.",
     readTime: "10 min read",
     visual: "software-cost",
+    socialImage: {
+      src: "/images/social/custom-software-cost-linkedin.png",
+      alt: "Eldotz — What determines the cost of custom software? A Cancel booking button can lead to a staff-managed refund or an automated refund request.",
+    },
+    twitterImage: {
+      src: "/images/social/custom-software-cost-x.png",
+      alt: "Eldotz — Counting screens tells you surprisingly little about cost. Compare staff-managed refunds with software that sends a refund request and records the response.",
+    },
     intro:
       "A customer taps ‘Cancel booking’, receives a confirmation, and gets on with their day. Behind the button, someone must decide whether a refund is due, whether the appointment goes back on the calendar, and what happens if the payment provider fails to return the deposit. Those decisions are why apparently similar features can receive very different quotes.",
     flow: {

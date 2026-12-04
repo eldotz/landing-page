@@ -1,0 +1,45 @@
+﻿Custom Software vs Off-the-Shelf Software for Startups
+Imagine you have eight weeks to launch a wholesale coffee portal. Two cafés buy the same case of beans. One has negotiated $24 per case and the other pays $28. Both expect to see their agreed price before they place an order. That small detail is a good place to start a software buying decision.
+  
+
+What are you actually buying?
+Off-the-shelf software gives you an existing product you can configure. In this example, that might mean uploading a catalog, inviting buyers and assigning each account a price list. You gain a working checkout, but the vendor decides which pricing rules it supports and which plan includes them.
+Custom software gives you control over how an order works. You could build a checkout that pulls contract prices directly from your accounting system. That control comes with responsibility for testing, hosting, security updates and support. A third option is to buy the portal and build just the connection it needs.
+Compare the costs behind the quote
+Use the same launch scope and time horizon for each option. A subscription and a development estimate pay for different things. A fair comparison includes the work your own team still has to do.
+Decision factor
+	Off-the-shelf software
+	Custom software
+	Time to launch
+	Allow for data import, configuration and staff training.
+	Allow for design, development, testing and rollout.
+	Cost as orders grow
+	Check pricing tiers, fees and manual corrections.
+	Include hosting, maintenance and changes to pricing rules.
+	Control and exit
+	Test data exports and check which integrations your plan permits.
+	Confirm access to code, data, documentation and deployment accounts.
+	Put a price on the workaround
+Suppose 40 orders a week need a price correction. At five minutes each, that is 200 minutes a week. At an illustrative staff cost of $30 per hour, the workaround costs $100 a week, or $5,200 across 52 weeks. This covers staff time alone. Credits, delayed invoices and buyer frustration deserve separate consideration.
+If an integration costs $3,000 to set up and $100 a month to run, its first-year cost is $4,200. It saves $1,000 in this example only if it removes all those corrections. At ten orders a week, the same manual task costs $1,300 a year. Order volume can change the decision even when the software stays the same.
+Ask for a live checkout test
+Give the vendor two sample buyer accounts. Order ten cases as each buyer and follow both orders into the invoice. The expected merchandise subtotals are $240 and $280. Then change one contract price and check that a new order picks it up while the old invoice keeps its original amount.
+How Eldotz would choose with eight weeks to launch
+Start with the checkout test. Its result tells you where to spend the next hour of investigation and which costs belong in the estimate.
+  
+
+If both invoices are right, configure the portal and spend the remaining launch time importing contracts and training staff. If checkout fails because prices live in another system, prototype the connection using one account. Check what buyers see if a sync fails. A stale price can be harder to spot than a missing one.
+If neither route meets the deadline, revisit the first release. A small invited pilot might tolerate staff approval before an order is confirmed. If buyers require an immediate binding price, that workaround breaks the promise. Scope a custom pricing feature and revisit the launch date with that requirement in view.
+What a founder can bring to Eldotz
+One sample order is enough to open the conversation. Show us the price the buyer should see, where that price comes from and what happens when it changes. We can use that workflow to discuss what you can buy, what needs engineering and what can wait.
+Questions founders ask before buying or building
+  
+
+Is off-the-shelf software cheaper for a startup?
+It can be, particularly when the product already supports your most frequent transactions. Ask which subscription tier covers the required features. Add onboarding, integration and staff time, then compare that figure with the cost of building and supporting the same workflow.
+Can we start with a platform and build later?
+Yes, provided you plan for the handover. Try exporting customers, contracts and order history before you commit. Check that each record has a stable identifier so a future integration can match the right buyer to the right price.
+When does custom development make sense?
+Consider it when an important customer promise repeatedly fails in existing products and the cost of fixing those failures justifies ownership. For the coffee distributor, that point depends on how many contracts need special rules and how often staff must intervene.
+Discuss your buy-or-build decision with Eldotz
+What is the one transaction your software must get right? Message Eldotz on LinkedIn with your target launch date, approximate budget and an example of that transaction. A useful first enquiry could be “We launch in eight weeks, have 30 wholesale accounts and need every buyer to see their contract price before checkout. Which options should we test?”
