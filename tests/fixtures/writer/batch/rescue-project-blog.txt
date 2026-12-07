@@ -1,0 +1,58 @@
+How to Rescue a Failing Software Development Project
+Before you approve another sprint, ask for a demonstration
+Imagine the status report says your app is almost complete. Another invoice is due. You ask someone in the meeting to show a customer finishing the task the app was built for. The team can show you three screens, but nobody can show you the result.
+To rescue a failing software development project, demonstrate the essential workflow, record the first point where it fails, establish the cause and agree on a milestone that proves progress. A missed date is a reason to investigate. On its own, it tells you little about what you can save.
+Start with the outcome that justified the investment. For a field service app, that might be a technician recording a visit and the office retrieving the signed record for billing. Give your business partner three things after the review: the last step you saw work, the first step that needs attention and the decision the next round of spending would let you make.
+How to find what is actually holding up delivery
+What can a real user finish today?
+Ask someone who does the work to complete one transaction in the current build. Use representative test data, the permissions that person would have at launch and a second account for the person receiving the work. Agree on the expected result before anyone touches the screen.
+A “submitted” message is the beginning of the check. Write down the record number. Can the recipient find that record in their queue, act on it and retrieve it after signing out and back in? If the demonstration needs an administrator to move the record by hand, write down exactly where they intervened. You now have a specific handoff to investigate and a list of earlier steps worth preserving.
+What is causing the delay, and who can resolve it?
+Ask the people closest to the work to show why the next step is blocked. An implementation defect has an agreed outcome that the build fails to produce. Ask the developer to repeat the failure on the same record. A second engineer might help isolate where a saved value disappears.
+An unclear requirement sounds different. Two people can watch the same result and disagree about whether it is correct. Ask them to describe one example that should pass and one that should fail. A missing business decision goes a step further: the alternatives are understood, but nobody has chosen between them. If two departments disagree about who may approve a refund, the operations lead needs to settle that rule before a developer can test it.
+For missing access, ask the account owner to try the required action with the intended permissions. For an external dependency, ask for the provider’s outstanding item, its contact person and evidence of what the team has tested locally. Adding developers will do little to secure an invitation only the account holder can send.
+Which gaps actually block the first release?
+For each gap, name the people affected, how often they encounter it and what happens to their work. Ask an operator to try the proposed workaround on a realistic record. Who does the extra work, how long does it take and can the next person tell it was done?
+A missing weekly export might be manageable for a pilot if one supervisor can produce and check the report by hand. A rare error that bills the wrong customer deserves closer attention even if it appeared only once. Ask whoever carries the consequence to accept the workaround, set a limit on its use and say what would trigger a repair.
+What makes the estimate credible?
+Ask the supplier to separate understood tasks from open questions. Beside each estimate, record the build it covers, the people and access it assumes, and the check that marks completion. If nobody knows whether old records contain a customer identifier, ask for a small review of representative records first. Agree what it costs to answer that question and how the result changes the estimate before authorising the migration.
+Should you change development teams or rebuild?
+Continue with the current team when it can reproduce the fault, preserve working steps and demonstrate a bounded repair. If the missing piece is a decision your business owns, give the team that decision and review the result. Reduce scope when the intended user can still complete the essential task and the operations owner accepts what will wait.
+Replace a specific component when the evidence points to it. If a delivery service drops notifications, test an alternative against the same input and check what the recipient receives. Include the effort to switch credentials, monitor delivery and handle messages already queued. Pause when access or an unknown dependency prevents even a reliable test.
+Consider changing teams if an agreed demonstration repeatedly goes undelivered after the team has the decision, access and time it requested. Before a handover, have the incoming lead retrieve the source code and deploy a test build from it. Account for setup time, ongoing support and the knowledge you would lose during the change.
+Figure 1. The reason a demonstration stops determines which action is worth funding.
+When is a wider rebuild worth considering?
+A rebuild deserves consideration when tests show that several essential workflows need the same underlying change and isolated repairs would leave those workflows unreliable. Ask for the strongest repair option alongside the replacement proposal. Have both teams explain how they would reproduce the behaviour users already depend on, move existing records, check them after migration and keep the business running during the switch.
+If neither proposal can account for a working billing handoff or explain who controls deployment, fund a limited technical assessment first. Its deliverable might be a test deployment, a map of where records live and a comparison of two ways forward. Give the assessment its own spending limit and review point. That gives your partner a decision they can approve without committing to a whole rebuild.
+A recovery worksheet for your supplier meeting
+Use one row for each observed problem. Ask the person named in the third column to confirm they can make the decision or obtain the evidence. Replace the sample roles with names and fill the final row with the first break you saw in your own walkthrough.
+Observed problem
+Evidence to request
+Decision owner
+What would prove progress?
+Saved visit vanishes on reopening.
+Visit ID and steps on the test build.
+Technical lead
+Dispatcher reopens the same signed visit.
+Refunds wait for a second approver.
+Two sample refunds and the proposed approval limit.
+Operations lead
+Owner agrees the rule. Both examples reach the intended approver.
+Provider test account is pending.
+Provider ticket, contact and access status.
+Integration lead
+Provider grants access and a test transaction receives a receipt.
+How Eldotz would handle it: define what the first milestone must prove
+Hypothetical example: an approval app loses a returned request
+We’d begin with the client and the existing team looking at the same build. A requester submits a new request and a manager approves it. On a second request, the manager asks for edits. The requester has to start again, and the earlier decision disappears from view. We’d keep both record numbers and ask the team to trace what happened to them.
+We’d agree on what launch requires. Who sends requests back? Can a customer sign off without seeing which revision the manager approved? We’d ask the person responsible for sign-off to walk through a recent example with identifying details removed. If they need to show why a change was requested, the missing history blocks launch for that customer.
+We’ve seen new submissions reach a manager and straight approvals succeed. We’d keep that path and include it in the next demonstration. We still need to learn whether the earlier decision was erased, attached to another record or hidden from these two users. We’d ask the developer to inspect the saved records before estimating the repair. Each explanation calls for different work.
+If history is essential, we’d repair the return path and defer extras such as bulk approval. If the pilot can safely run on straight approvals alone, we’d ask the client to agree who qualifies for that pilot and how staff will route exceptions through their existing process. We’d disable the return action for that group and demonstrate the handoff to staff. If nobody can own those exceptions, we’d revisit the pilot scope.
+What would we put in the next milestone?
+We’d name the existing team’s technical lead as repair owner and record their name on the milestone. The dependency is the operations manager’s decision about which earlier comments each role must be able to retrieve. We’d agree that rule on one sample record before work begins.
+Our acceptance check would read: “A requester opens the returned request, edits it and resubmits it under the same number. The manager sees the revision. Both people can reopen the request and retrieve the earlier decision.” At the review, we’d have the client choose the edit and watch both accounts complete the check.
+Figure 2. Agree on the release decision while defining the test, so everyone knows what a failed check will trigger.
+We’d ask the operations manager to approve the next phase only if that check and the original straight-approval path both pass. If either fails, the technical lead owns the investigation. We’d bring back the failing record, what the test ruled out and any change in effort or scope. The client can then fund a specific repair, narrow the pilot or pause. We’d make that decision before asking for another sprint.
+What to do at your next project meeting
+Ask the team to demonstrate the most important customer workflow and record the first point where the expected outcome breaks down. Read that observation back to the people doing the work so they can correct it. Before approving another milestone, ask: “What will we be able to see, test, or decide at the next review that we cannot today?”
+If you’d like to talk it through with Eldotz, share what you’re building, what currently works and where progress has stalled. A few sentences about the last walkthrough are enough to start the conversation.

@@ -1,0 +1,16 @@
+“We need to replace this system.”
+“Please don’t change the one part that always works.”
+A founder could hear both in the same meeting. Imagine a manager approves a request in seconds, but the team doing the work still has to wait for someone to copy it into a second tool. The approval works. The delay starts after the manager clicks “Approve.”
+Key factors
+The right modernization strategy depends on where the work gets stuck.
+Maintain the system if it meets the need, someone can support it, and changing it would offer little measurable benefit.
+Connect the tools if copying causes the delay and both systems can reliably exchange the request ID, approval status, and required details.
+Upgrade one component if the problem is isolated. A faster reporting module could help if the data is ready but the report arrives after the morning planning meeting.
+Replace in phases if core rules no longer fit the business or several essential components are becoming hard to maintain. Start with one request type to test the replacement.
+Limitations
+Watch what happens when an unusual request comes through. The employee copying it may also spot a missing approval and call the manager. Automating that handoff could let incomplete work through. When estimating the benefit, subtract the time those checks will still take.
+How Eldotz would resolve it
+We’d follow one request with the person handling it, document what they check, and confirm which details each tool can exchange. Then we’d pilot one workflow using routine requests, corrections, and incomplete approvals.
+Before expanding, we’d ask the team to verify that each approved request arrived once with the right details, each exception reached a named reviewer, and every submission could be accounted for. We’d also check that staff could return open requests to the existing process without repeating completed work.
+At your next operations meeting, ask, “What slows us down, what must keep working, and how would we know the change helped?”
+Message Eldotz with one workflow your team works around and what you’d like to improve.

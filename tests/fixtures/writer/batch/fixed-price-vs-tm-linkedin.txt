@@ -1,0 +1,10 @@
+One team offers to build your app for $30,000. Another estimates $24,000 and bills for time used. Which proposal gives you better control of your budget?
+Both figures are hypothetical. A fixed price gives you an agreed price for defined work, subject to the proposal’s assumptions. With time and materials (T&M), you pay for time used and agreed expenses. A scope change can move the fixed price. A T&M estimate becomes a spending limit only when you agree to a cap.
+Suppose both proposals cover the same deliverables, with no extra expenses. At $100 an hour, the $24,000 estimate buys 240 hours. At 300 hours, the two prices meet. At 340 hours, T&M costs $34,000. Before drawing a conclusion, check that both offers include the same testing, handover, and post-launch support.
+I’d start the decision with three questions:
+Can we test what “done” means? An “approval workflow” might let a manager approve or decline a request. If your team also needs to return it for edits, ask both suppliers to include that step in the acceptance test.
+What do we still need to learn? If the screens are agreed but nobody knows whether your operations system reliably receives an update, test that connection before pricing the full build. If users still need to try different workflows, a short T&M phase with a cap and a demonstration can give you evidence for the next decision.
+Who can act before the money runs out? At each review, ask to see a working request, the spend to date and the forecast to finish. Agree who can stop work, narrow the scope or approve more spending if a feature is unfinished.
+The $30,000 quote offers useful certainty when everyone agrees what will pass acceptance. The $24,000 estimate could make sense when you can review progress and adjust priorities within your budget.
+Send both suppliers the same workflow and ask: “What can you commit to today, what are you estimating, and what would require my approval before the cost increases?”
+If you’d like to talk it through with Eldotz, share one real workflow, your budget constraint and the part you’re least sure about.

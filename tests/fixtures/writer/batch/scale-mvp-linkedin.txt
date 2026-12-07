@@ -1,0 +1,11 @@
+Your MVP has its first paying customers. Before you bring the next group on board, what deserves the next development budget?
+A successful pilot gives you two things to examine together. What do customers rely on enough to keep using, and what does your team do behind the scenes to keep it working?
+Key factors and limitations
+Customer demand. Which workflow do paying customers return to? Check usage against what customers say would hold up their work. Where the two agree, you have a reason to invest first.
+Manual work. Does someone check every order before it reaches a manager? Count the checks and time them. That tells you how much staff time the next group would need.
+Launch readiness. Can the busiest workflow finish on time when several customers use it at once? If a request goes missing, who on your team will know?
+How Eldotz would handle it
+We’d review usage and support feedback with you, then map the workflow customers depend on most, from their first action to the result they need. At each step, we’d ask you to show us where staff step in and where the software makes customers wait.
+We’d use that map to prioritise the work. If manual order checks would delay approvals, we’d address those first and defer changes that can wait. Before expanding access, we’d test with the order volume you expect at peak times and check that a failed order alerts the person responsible.
+Today, ask your team, “Which customer task still depends on someone behind the scenes?” Their answer gives you a place to start when you review the budget.
+Message Eldotz with a little about your MVP, who you plan to onboard next, and what still needs manual attention.

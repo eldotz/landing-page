@@ -1,0 +1,79 @@
+How to Scale an MVP into a Production-Ready Software Product
+What changes when the next customer joins?
+Suppose your pilot works, customers are returning, and a buyer wants to bring several branches on board. During the pilot, someone on your team quietly corrected incomplete records and restarted a stalled job. Where should the next development budget go when that person can no longer watch every customer?
+Start with the journey customers depend on most. Measure how it works today, including the help it takes to finish. Fix the weaknesses with the greatest consequences, test under the conditions the next customers will face, and expand access in stages.
+Production-ready means a specific group can complete its work at the expected volume, with an acceptable consequence if something goes wrong. Returning customers give you evidence of demand. To establish operational readiness, you also need to know whether they can get the same result when your most experienced employee is away.
+What should you strengthen before the next rollout?
+Follow a request all the way to a useful result
+Consider a branch employee submitting a purchase request. The task is complete when the employee can see its status and the right manager can act on it. Count distinct requests that reach both points. A tap on Submit shows intent. Several taps might mean the employee is stuck.
+Look for repeat use at the natural interval for the job. A branch that orders supplies monthly has little reason to open the app every day. Ask returning customers what they would have to do if the workflow disappeared. Then ask those who stopped halfway how they finished the job. If they emailed the manager, a missing confirmation may deserve funding ahead of a new reporting screen.
+Put a price on the work people quietly do
+Ask the person who ran the pilot to walk through the last onboarding and the last difficult request. Record each account they configured, field they corrected and approval they chased. Note how long it took, when it had to happen and who could cover their absence. A short task can still hold up every branch if only one person knows how to do it.
+Protect the customer’s trust at submission
+A connection can drop after the system saves a request but before the phone shows confirmation. The employee has good reason to tap again. Give that submission a reference the software can reuse on a retry. It can then return the existing result. A deliberately new request, even for identical supplies, needs its own reference. Amazon Builders’ Library
+Give the employee a way to look up the outcome after reopening the app. “Received, awaiting approval” and “Still on this device” call for different actions. On the manager’s side, verify that the saved request appears once. With separate test accounts for two customers, check that each manager can open only their own organisation’s records, including through a copied link. A leaked purchase request can disclose a customer’s suppliers or prices.
+Observation points. Use the same request reference to connect a customer’s missing confirmation to the team’s record.
+Test the rush the next customer actually expects
+Ask the buyer when branches place orders, which shifts overlap and how close to the purchasing deadline managers approve them. Recreate that pattern with representative request sizes and accounts. Time the journey from tapping Submit to seeing an actionable request in the manager’s queue. Count the requests still waiting when the deadline arrives.
+Total registrations tell you little about that queue. A slow approval service shared by every branch can delay the last request even when the first few complete quickly. Repeat the busy period with that service delayed. Watch whether the queue drains in time and whether employees can still tell what happened to their orders.
+Practise recovery while the stakes are low
+Monitor an outcome a customer would recognise. For example, compare saved requests with those visible to an authorised manager within the agreed time. An app can answer a routine health check while its approval queue is stuck. Google’s guidance on monitoring explains how testing externally visible behaviour helps a team spot symptoms users experience. Google Site Reliability Engineering
+Name the person who can pause new invitations and the person who can restore service. In a rehearsal, have them locate the affected requests, return to a known working version and check records created during the change. If restoring data is part of the plan, practise restoring a backup in a separate environment and reconciling later activity. A successful restart alone leaves the status of those orders unresolved.
+When does a rebuild earn its place in the budget?
+Start with the smallest change that removes the demonstrated constraint. If the approval list slows down, measure the database lookup that assembles it and test a narrower search. If onboarding happens occasionally, a documented setup step with a trained backup may suffice. Estimate the work per customer against the hours actually available during launch week.
+Revisit the architecture if the fix works for one branch but repeated tests show that every additional branch slows the same shared queue beyond the buyer’s cutoff. Ask the technical lead to compare a targeted redesign with replacement, including the cost of moving existing customers and checking their records.
+Launch decision. Move forward only as far as the evidence supports.
+Launch-readiness worksheet
+Use this worksheet with the people who can make the launch decision. Replace the role in each row with a name and attach a dated test result or an example from the pilot. Agree on the blocking condition before running the test so a launch date does not quietly change the definition of success.
+Area
+Evidence to collect
+Who owns the decision
+What would block the next rollout?
+Customer value
+Compare repeat requests with support accounts of abandoned orders.
+Product owner
+The next buyer needs an approval step the pilot never exercised.
+Manual work
+Time setup and corrections during a purchasing cycle. Check cover at cutoff.
+Operations lead
+Work exceeds available staff hours during the approval window.
+Reliable completion
+Disconnect after saving, retry, then compare both users’ views.
+Product owner
+A second record appears or the employee cannot confirm receipt.
+Customer access
+Try opening a test request from another organisation’s account.
+Technical lead
+The other organisation can read or change the request.
+Peak workload
+Replay the expected rush and record when the last request is ready.
+Operations lead
+A manager receives work too late to meet the agreed cutoff.
+Recovery
+Trigger a test alert, restore service and reconcile in-flight requests.
+Incident owner
+Nobody receives the alert or the owner cannot account for an order.
+A blank result is a useful finding. Give someone a specific question to resolve and decide when to review the answer. If the uncertainty concerns an optional feature, the group may be able to launch without it. If it concerns who can read a purchase request, settle it before granting another customer access.
+How Eldotz would turn a product review into a rollout plan
+Agree on the decision before estimating the work
+We’d begin with the buyer you want to onboard next. We’d ask what its branches need to accomplish on their first working day, what the purchasing deadline is and who provides cover during that window. We’d review usage, support questions and examples of manual corrections alongside those answers. That gives us a basis for estimating the work that would actually change your launch decision.
+We’d sit with an employee, an approver and the person who supports them. We’d trace one request across their screens and ask each person to show what they do when confirmation is missing. If the support lead checks a spreadsheet to decide whether a retry is safe, we’d mark that decision on the workflow map. It tells us exactly where the product depends on knowledge held outside it.
+Decide what to fix now and what can wait
+We’d weigh the harm to the customer, how likely the issue is during this rollout and how readily the team could undo it. Suppose a retry can send two purchase requests to a manager. Once both have been approved, correcting the app may still leave someone cancelling a supplier order. We’d prioritise that risk. We’d defer a bulk export if the buyer confirms its existing monthly report will cover the next purchasing cycle.
+We’d agree on measurable release conditions with you. For this buyer, every test retry might have to leave one saved request, and every request in the planned rush might have to reach a manager before the purchasing cutoff. We’d write down the workload and cutoff you chose. Those targets reflect this customer’s obligations and can change when you onboard a group with a different schedule.
+What one entry in the readiness plan could look like
+We’d give each risk an owner and a test that a business stakeholder can witness. Here’s how we might record the retry decision for a purchasing pilot.
+Risk
+A second tap sends a duplicate request for approval.
+Owner
+Product owner, accountable for accepting the retry behaviour.
+Test
+Interrupt confirmation after the save. Retry, reopen the app and compare the reference with the manager’s queue.
+Release decision
+Open the limited pilot only if both users see the same reference and the manager has one request to approve. Otherwise fix and retest.
+We’d release the improvement to a limited group whose working pattern includes the busy period we tested. We’d review their completed requests, any duplicate records and the interventions support staff made. A quiet support inbox means little if someone in operations spent the morning correcting orders before customers noticed.
+We’d expand access when the agreed conditions hold through that group’s purchasing cycle and the incident owner demonstrates recovery. If we found duplicate approvals, we’d pause invitations and reconcile the affected records. If branches submitted at a different time than expected, we’d revise the workload test and repeat it before widening access.
+Make the next launch a decision your team can explain
+At your next launch meeting, ask, “Which customer task still depends on someone behind the scenes, and what evidence would give us confidence to onboard the next group?”
+Ask the person doing that work to demonstrate it. Their answer may point to a small software change, time that needs to be set aside for operations, or a test nobody has run. Spend the next part of the budget on the item that changes whether you can responsibly say yes to the buyer.
+If you’re preparing a mobile app or workflow automation for a wider launch, contact Eldotz with what your MVP does, who you plan to onboard next, and which workflow still feels fragile.

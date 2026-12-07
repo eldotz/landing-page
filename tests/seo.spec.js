@@ -36,6 +36,15 @@ test("homepage is pre-rendered, crawlable, and usable without JavaScript", async
       "method",
       "post",
     );
+    const contact = page.locator("#contact");
+    await expect(contact.getByRole("link", { name: "LinkedIn", exact: true })).toHaveAttribute(
+      "href",
+      "https://www.linkedin.com/company/eldotz/",
+    );
+    await expect(contact.getByRole("link", { name: "X", exact: true })).toHaveAttribute(
+      "href",
+      "https://x.com/Eldotz_com",
+    );
   } finally {
     await context.close();
   }

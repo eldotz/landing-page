@@ -1,0 +1,15 @@
+Why your business tools should talk to each other
+If sales has already entered the customer, amount, and payment terms, why does finance have to type them again?
+Suppose an approved CRM order needs to become a draft invoice. An API lets the tools exchange information. Automation determines when to create the draft, which checks it must pass, and who handles an exception.
+Key factors
+Value. Multiply monthly order volume by the minutes finance spends on each handoff today. Subtract the time finance will still need to review drafts and resolve exceptions.
+Ownership and timing. Agree which system owns the approved order details. Would a scheduled transfer leave finance enough review time before its daily cut-off, or must each approval arrive immediately?
+Choice of tool. Check whether the built-in connector can create drafts and show failed records. Consider an automation platform for extra rules or a custom integration if neither tool handles a required check.
+Limitations
+With a missing customer reference, guessing a match by name could put the draft on the wrong account. A different problem arises if finance creates the draft but its confirmation never reaches the CRM. Retrying blindly could create a duplicate.
+Ask: “How will we tell the difference between a missing invoice and a missing confirmation?”
+How Eldotz would handle it
+We’d watch the handoff and ask finance to show us one order they’d refuse to process. We’d check API permissions and test the uncertain step before recommending a tool.
+In a small pilot, we’d show finance three results. One approved order creates one correct draft. Repeating the notification creates no second draft. An order with a missing reference goes to a named reviewer. Finance keeps control of issuing the invoice.
+After launch, finance would compare approved order references with draft IDs at cut-off. Any order without a matching draft or an open exception needs investigation.
+Today, ask the person copying the data what they check before passing it on. If you’d like to discuss that workflow, message Eldotz with the two tools involved and the handoff you want to improve.

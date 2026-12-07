@@ -1,4 +1,6 @@
-export default function Footer({ menuOpen, onPrivacyOpen, isBlog = false }) {
+import { PrivacyControls } from "../dialogs/Dialogs.jsx";
+
+export default function Footer({ menuOpen, isBlog = false }) {
   return (
     <footer className="footer section-dark" inert={menuOpen}>
       <div className="container">
@@ -32,12 +34,7 @@ export default function Footer({ menuOpen, onPrivacyOpen, isBlog = false }) {
             reserved.
           </span>
           <span>THOUGHTFULLY BUILT. ALWAYS EVOLVING.</span>
-          <button className="privacy-link" onClick={onPrivacyOpen}>
-            Privacy notice{" "}
-            <svg>
-              <use href="#arrow-up-right" />
-            </svg>
-          </button>
+          <PrivacyControls />
         </div>
       </div>
     </footer>

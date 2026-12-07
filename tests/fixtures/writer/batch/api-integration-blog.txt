@@ -1,0 +1,85 @@
+API Integration and Business System Automation: A Complete Guide
+Two systems are connected. What work can the team actually stop doing?
+If an approved order already contains the customer, amount, and payment terms, why does someone have to type them into the finance system again?
+An application programming interface (API) is a set of rules one system can use to request information or an action from another. In this hypothetical workflow, integration lets the CRM send order details to finance. Automation decides when to create a draft invoice, which details to check and who gets the order if a check fails.
+Watch the person doing the typing. They may recognize that a customer reference is missing or that a familiar buyer has requested unusual payment terms. A connector might copy every field faithfully and still lose that judgment. The job worth removing is re-entry. Finance still needs a person to resolve exceptions and approve the invoice before it is issued.
+What happens between a trigger and a completed handoff?
+A handoff ends when the source and destination agree. Decide who takes over when a record fails a check.
+Key factors when designing the first automation
+Which handoff is worth automating?
+Start with frequent work whose rules the team can explain and whose mistakes it can catch before they affect a customer. Sample a normal week. Count approved orders, time the handoff and mark each order someone sets aside. Ask what would happen if the wrong customer were billed or an exception sat overnight.
+A high count helps only if enough records can follow the same path. If finance sees a handful of orders each month and most delays come from sales leaving the customer reference blank, make that field mandatory on a shared order template. Check whether the delay disappears before commissioning software.
+Illustrative calculation: how much staff time could this recover?
+Start with 300 orders a month × 6 minutes of current handling, including review, or 1,800 minutes. With automation, allow 2 minutes per order for routine review (600 minutes), an extra 10 minutes for each of 30 exceptions (300 minutes), and 120 minutes for monthly reconciliation. That leaves 780 minutes, or 13 hours a month, available for other work.
+In this estimate, the time spent reviewing every order matters most. One extra review minute per order cuts the result to 8 hours a month. Time a representative batch with finance. Recovered hours describe capacity. Budget separately for one-off implementation and for recurring platform fees, monitoring and support. Only count cash savings if an actual expense will fall.
+How quickly must the data move?
+Work backwards from the last moment finance can review a draft. If approvals close at 3 p.m. and finance issues invoices at 5 p.m., an hourly transfer could leave an hour for review. Agree which run picks up orders approved at the boundary. If orders approved at 4:45 p.m. must go out that day, the next hourly run may arrive too late.
+A webhook is a notification sent when an event occurs. It can start the handoff as soon as the CRM reports approval. Agree how finance will find a missed notification and what happens after the cut-off. Faster delivery still leaves someone responsible for the review. GitHub’s guide to webhooks
+Which system owns each field and decision?
+Assign one authority to each value. Here the CRM owns the order reference and the approved commercial terms. Finance owns the billing customer identifier and assigns the invoice number when its process calls for one. Keep a verified link between the CRM account and the finance customer. Copy the approved payment terms onto the draft and route any conflict with finance rules for review.
+If sales changes an approved order after a draft exists, flag that draft and show finance the old and new values. In this workflow, the sales manager reapproves changed commercial terms and the finance lead authorizes the draft correction. Preserve the link to the original order. Issuing the invoice remains a separate human decision.
+When do we need a custom API integration?
+Consider custom work when the authorized APIs support the handoff but available tools cannot carry out a required check or give staff a safe way to resolve failures. Ask each supplier to walk one rejected order all the way back to a correct draft. A field-mapping demonstration covers only the easy part.
+Approach
+Best fit
+What to verify
+Ongoing responsibility
+Built-in connector
+Standard draft creation with little configuration.
+Rule it out if finance cannot see and resolve failed records.
+Finance owns the queue. An administrator maintains settings and access.
+Automation platform
+Several explicit rules that staff can maintain.
+Rule it out if a repeated event can create a second draft with no reliable check.
+Name an owner for rules, usage costs and recovery.
+Custom integration
+A required check or recovery step needs dedicated logic.
+Rule it out if the necessary write action is unavailable even with approved access.
+Assign a technical owner for code, monitoring and vendor changes.
+Which integration approach fits this workflow?
+Start with what your account can do. At each tool decision, require proof that the earlier checks still hold.
+Limitations when both APIs are working
+Can our account perform the exact action?
+Prove that the intended account can create a draft and leave it unissued. Seeing a list of invoices proves only that the account can read them. Check current vendor documentation for the subscription, permissions, vendor approval and usage limits that apply. Then test with authorized access and representative test data. Ask, “Can you show our finance lead the resulting draft and the permission used to create it?”
+What if customer names or identifiers disagree?
+Hold the order for review if its billing identity is uncertain. Two branches can share a trading name while paying from different accounts. Matching the first name in a search could put a draft on the wrong ledger. Ask, “Who may confirm a new customer match, and where is that decision recorded for next time?” In this workflow the finance reviewer verifies the billing account before releasing the order.
+How will we tell the difference between a missing invoice and a missing confirmation?
+Look for the draft under the original order reference before retrying. Finance may have saved it just before the connection dropped. Repeating the create request without checking can leave two apparently valid drafts. Where the destination supports it, use the same unique request key on retries so it can recognize the original action. If the outcome remains unclear, hold the order for investigation. Amazon Builders’ Library on safe retries
+How do we know an integration is working?
+Reconcile each approved order to one draft or one visible exception. A dashboard of successful requests cannot tell finance which approved order never entered the queue. Show the last successful run, oldest unresolved record, failure reason and assigned reviewer. Ask, “Who learns about an expired credential, a vendor change or a usage limit before the backlog misses cut-off?”
+Send technical alerts to the integration owner and overdue records to the finance lead. A routine alert can carry a case reference, reason and a link that requires sign-in. Keep customer details, payment terms and credentials out of email and chat notifications.
+Map one handoff before you automate it
+Fill in the last column with the person who prepares drafts and the person who approves them. If they give different answers, take one real order and ask each person to show where they would stop.
+Decision
+Example answer
+Our workflow
+Trigger
+An order of the agreed type changes to approved in the CRM.
+Source of truth
+CRM owns the order and terms. Finance owns the billing account and invoice number.
+Required fields
+Order reference, verified customer ID, amount, currency and approved payment terms.
+Approval owner
+Finance lead reviews the draft and authorizes issue.
+Duplicate check
+Link the order reference to one finance draft ID. Investigate uncertain outcomes before retrying.
+Exception owner
+Maya, the designated finance reviewer, resolves missing references before cut-off.
+Evidence of completion
+The approved order matches one correct draft. Exceptions have an owner and a recorded disposition.
+How Eldotz would take a workflow from review to pilot
+We’re a startup focused on B2B mobile apps and workflow automation. For this CRM-to-finance handoff, we’d begin at the desk where someone prepares the draft.
+Discovery and feasibility
+We’d watch a straightforward order and ask to see one the operator would refuse. Both might have a payment-terms field filled in, yet only one has approval for extended terms. We’d turn that distinction into a workflow map showing the decision, its owner and where the order waits.
+We’d check documentation, account permissions and limits, then test the most uncertain assumption with authorized test data. Can the finance account create a draft under an external order reference and retrieve it afterwards? Our short feasibility assessment would record the evidence and any remaining unknowns. If a built-in connector passes the same checks, we’d recommend using it. If nobody can verify customer matches, we’d postpone automation until finance assigns an owner.
+What should the pilot demonstrate before launch?
+We’d limit the pilot to one agreed order type and create drafts only. We’d ask finance to run three acceptance checks with us and keep the order reference and observed result for each.
+Approve a complete order. Find exactly one draft with the expected customer, amount, currency and terms. Confirm it remains unissued.
+Deliver the same approval notification again. Find the original draft under the same reference and confirm the draft count stays at one.
+Approve an order with its customer reference missing. Find it in Maya’s review queue with the reason, and confirm no draft was created.
+Rollout and support
+We’d name the post-launch owners and agree when finance compares approved orders with draft IDs. An unexplained duplicate would pause new automated writes. Finance could claim each outstanding order in a shared register, check for an existing draft and record any draft it creates manually. Before restarting, we’d reconcile that register and exclude completed orders from replay.
+We’d propose expanding to another order type only after finance can explain every pilot order at cut-off and resolve exceptions without developer help.
+What should a business do first?
+This week, sit with the person who transfers the data and ask, “Which record would you refuse to process, and how do you know?” Write their answer beside the field or approval they check. That gives you a rule to test, a reason to stop and a person to consult when the next order breaks the rule.
+If you’d like to discuss a handoff with Eldotz, share the two systems involved, what your team copies between them and one exception someone handles manually today. That’s enough to start the conversation.

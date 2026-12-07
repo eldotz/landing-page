@@ -1,0 +1,11 @@
+Two teams quote different prices for the same app. What does each price actually cover?
+Both proposals say “approval workflow,” but only one specifies what happens when a manager sends a request back for edits. A lower quote can be good value when everyone agrees on what it covers. If your team needs to revise and resubmit requests, that detail matters to the price you approve.
+Key factors and limitations.
+Gaps in a proposal can create extra costs at any price.
+Scope. If the estimate only covers approval or rejection, adding a way to send requests back could mean an unexpected change fee.
+Testing. If nobody has agreed who tests resubmissions, your operations staff could spend launch day checking that edited requests reach the right manager.
+Handover and support. A fix could sit on hold while your team figures out who has access to make the change.
+How Eldotz would handle it.
+Before quoting, we’d walk through a returned request with you and agree which exceptions the estimate covers, including what happens if the original manager is away. We’d agree on what your team must be able to do before signing off, from editing the request to approving the revised version. We’d also pin down who controls access after launch, who would handle fixes, and whether support would need a separate agreement.
+Put this question to both suppliers. “Can you walk us through what this price covers when a request is sent back, tested again, or needs a fix after launch?”
+Comparing quotes for an app or automation? Message Eldotz with the workflow you’re pricing and the part you’re unsure is included.

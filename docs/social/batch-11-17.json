@@ -1,0 +1,348 @@
+[
+  {
+    "key": "cheap-software",
+    "number": 11,
+    "slug": "the-hidden-costs-of-cheap-software-development",
+    "title": "The Hidden Costs of Cheap Software Development",
+    "url": "https://eldotz.com/blog/the-hidden-costs-of-cheap-software-development",
+    "source": {
+      "linkedin": "https://docs.google.com/document/d/1YObLktdPn5uYPjK-xjTw1AfmQqYlg77iaKXVpMUHPtU/edit",
+      "blog": "https://docs.google.com/document/d/14T6FhmKNlTkJBBXwd8OGA6iZunY-XpsBkwQqf5dloh8/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "The Hidden Costs of Cheap Software Development\n\nTwo teams quote different prices for the same app. What does each price actually cover?\n\nBoth proposals say “approval workflow,” but only one specifies what happens when a manager sends a request back for edits. A lower quote can be good value when everyone agrees on what it covers. If your team needs to revise and resubmit requests, that detail matters to the price you approve.\n\nKey factors and limitations.\n\nGaps in a proposal can create extra costs at any price.\n\n• Scope. If the estimate only covers approval or rejection, adding a way to send requests back could mean an unexpected change fee.\n\n• Testing. If nobody has agreed who tests resubmissions, your operations staff could spend launch day checking that edited requests reach the right manager.\n\n• Handover and support. A fix could sit on hold while your team figures out who has access to make the change.\n\nHow Eldotz would handle it.\n\nBefore quoting, we’d walk through a returned request with you and agree which exceptions the estimate covers, including what happens if the original manager is away. We’d agree on what your team must be able to do before signing off, from editing the request to approving the revised version. We’d also pin down who controls access after launch, who would handle fixes, and whether support would need a separate agreement.\n\nPut this question to both suppliers. “Can you walk us through what this price covers when a request is sent back, tested again, or needs a fix after launch?”\n\nComparing quotes for an app or automation? Message Eldotz with the workflow you’re pricing and the part you’re unsure is included.\n\nRead the full article:\nhttps://eldotz.com/blog/the-hidden-costs-of-cheap-software-development\n\n#SoftwareDevelopment #SoftwareCosts #ProjectScoping #TechLeadership #Eldotz",
+    "xPost": "Two teams quote different prices for the same app. What does each price actually cover?\n\nGaps in a proposal can create extra costs at any price.\n\nhttps://eldotz.com/blog/the-hidden-costs-of-cheap-software-development\n\n#SoftwareCosts #SoftwareDevelopment",
+    "linkedinCharacters": 1835,
+    "xWeightedCharacters": 206,
+    "cover": {
+      "src": "/images/blog/cheap-software/linkedin-01.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Unclear scope can mean paid change requests, limited testing can take staff time, and unclear support terms can delay fixes."
+    },
+    "headline": [
+      "The hidden costs",
+      "of cheap software",
+      "development"
+    ],
+    "headlineFont": 57,
+    "hashtags": {
+      "linkedin": [
+        "#SoftwareDevelopment",
+        "#SoftwareCosts",
+        "#ProjectScoping",
+        "#TechLeadership",
+        "#Eldotz"
+      ],
+      "x": [
+        "#SoftwareCosts",
+        "#SoftwareDevelopment"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "cheap-blog-1.png",
+        "cheap-blog-2.png"
+      ],
+      "linkedin": [
+        "cheap-linkedin-1.png",
+        "cheap-linkedin-2.png"
+      ]
+    }
+  },
+  {
+    "key": "scale-mvp",
+    "number": 12,
+    "slug": "how-to-scale-an-mvp-into-a-production-ready-software-product",
+    "title": "How to Scale an MVP into a Production-Ready Software Product",
+    "url": "https://eldotz.com/blog/how-to-scale-an-mvp-into-a-production-ready-software-product",
+    "source": {
+      "linkedin": "https://docs.google.com/document/d/1U1YHzeR81q7HaFwQuP52A7bxC3wyZSLXoAEOxx8861s/edit",
+      "blog": "https://docs.google.com/document/d/1xVH8eGVkf1elfjdne8ohv6dsPQutJkFxznayZZLh9_o/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "How to Scale an MVP into a Production-Ready Software Product\n\nYour MVP has its first paying customers. Before you bring the next group on board, what deserves the next development budget?\n\nA successful pilot gives you two things to examine together. What do customers rely on enough to keep using, and what does your team do behind the scenes to keep it working?\n\nKey factors and limitations\n\n• Customer demand. Which workflow do paying customers return to? Check usage against what customers say would hold up their work. Where the two agree, you have a reason to invest first.\n\n• Manual work. Does someone check every order before it reaches a manager? Count the checks and time them. That tells you how much staff time the next group would need.\n\n• Launch readiness. Can the busiest workflow finish on time when several customers use it at once? If a request goes missing, who on your team will know?\n\nHow Eldotz would handle it\n\nWe’d review usage and support feedback with you, then map the workflow customers depend on most, from their first action to the result they need. At each step, we’d ask you to show us where staff step in and where the software makes customers wait.\n\nWe’d use that map to prioritise the work. If manual order checks would delay approvals, we’d address those first and defer changes that can wait. Before expanding access, we’d test with the order volume you expect at peak times and check that a failed order alerts the person responsible.\n\nToday, ask your team, “Which customer task still depends on someone behind the scenes?” Their answer gives you a place to start when you review the budget.\n\nMessage Eldotz with a little about your MVP, who you plan to onboard next, and what still needs manual attention.\n\nRead the full article:\nhttps://eldotz.com/blog/how-to-scale-an-mvp-into-a-production-ready-software-product\n\n#MVP #ProductDevelopment #SoftwareEngineering #StartupFounders #Eldotz",
+    "xPost": "Today, ask your team, “Which customer task still depends on someone behind the scenes?” Their answer gives you a place to start when you review the budget.\n\nhttps://eldotz.com/blog/how-to-scale-an-mvp-into-a-production-ready-software-product\n\n#MVP #ProductDevelopment",
+    "linkedinCharacters": 1924,
+    "xWeightedCharacters": 206,
+    "cover": {
+      "src": "/images/blog/scale-mvp/linkedin-01.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Before scaling an MVP, test reliability on retries, performance at expected peak usage, and recovery from a failed release."
+    },
+    "headline": [
+      "Scale your MVP",
+      "into a production-",
+      "ready product"
+    ],
+    "headlineFont": 57,
+    "hashtags": {
+      "linkedin": [
+        "#MVP",
+        "#ProductDevelopment",
+        "#SoftwareEngineering",
+        "#StartupFounders",
+        "#Eldotz"
+      ],
+      "x": [
+        "#MVP",
+        "#ProductDevelopment"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "scale-blog-1.png",
+        "scale-blog-2.png"
+      ],
+      "linkedin": [
+        "scale-linkedin-1.png"
+      ]
+    }
+  },
+  {
+    "key": "rescue-project",
+    "number": 13,
+    "slug": "how-to-rescue-a-failing-software-development-project",
+    "title": "How to Rescue a Failing Software Development Project",
+    "url": "https://eldotz.com/blog/how-to-rescue-a-failing-software-development-project",
+    "source": {
+      "linkedin": "https://docs.google.com/document/d/1MtoSMTYsuDvkWnZjBSZcs9BKr1rXqir8CuXnV5uLZRw/edit",
+      "blog": "https://docs.google.com/document/d/1A6ybjLjjao3MdMTFbh11wKwhijaK1flNcZ9waNK_ulw/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "How to Rescue a Failing Software Development Project\n\nYour team says the app is 90% complete. Can someone show you a customer completing the one task it was built for?\n\nA missed deadline tells you the schedule slipped. It says little about which parts you can keep or whether more spending will help. Seeing where the task breaks down gives you a basis for that decision.\n\nKey factors and limitations\n\n• Feature counts can hide gaps between steps. Which customer workflow can we demonstrate from start to finish, including the handoff from one person to the next?\n\n• The same milestone keeps moving. Which decision or dependency is holding it up, and who has the authority or access to resolve it?\n\n• Each new request adds work before launch. Which requests can wait while still letting customers complete the task the first release promises?\n\nHow Eldotz would handle it\n\nWe’d walk through the current build with you and your existing team and agree on the one outcome the first release must deliver.\n\nSuppose a request can be submitted and approved, but a returned request loses its history. We’d keep submission and approval. If reviewers need to see what changed before they can approve a resubmission, we’d fix the history gap before launch. Extra reporting could wait.\n\nAt the next milestone, you’d see a named owner and a live demonstration against a test you agreed to. For the history fix, we’d show a reviewer opening a resubmitted request, checking what changed and completing the approval.\n\nToday, ask for a live walkthrough of your most important workflow and record the first point where it breaks down. If you’d like a second perspective, message Eldotz with what you’re building, what currently works and where progress has stalled.\n\nRead the full article:\nhttps://eldotz.com/blog/how-to-rescue-a-failing-software-development-project\n\n#SoftwareDevelopment #ProjectRecovery #ProductDelivery #TechLeadership #Eldotz",
+    "xPost": "Your team says the app is 90% complete. Can someone show you a customer completing the one task it was built for?\n\nhttps://eldotz.com/blog/how-to-rescue-a-failing-software-development-project\n\n#ProjectRecovery #SoftwareDevelopment",
+    "linkedinCharacters": 1928,
+    "xWeightedCharacters": 177,
+    "cover": {
+      "src": "/images/blog/rescue-project/linkedin-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Three checks for a stalled software project: what works today, where the critical workflow breaks, and what the next milestone will prove."
+    },
+    "headline": [
+      "How to rescue",
+      "a failing software",
+      "project"
+    ],
+    "headlineFont": 57,
+    "hashtags": {
+      "linkedin": [
+        "#SoftwareDevelopment",
+        "#ProjectRecovery",
+        "#ProductDelivery",
+        "#TechLeadership",
+        "#Eldotz"
+      ],
+      "x": [
+        "#ProjectRecovery",
+        "#SoftwareDevelopment"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "rescue-blog-1.png",
+        "rescue-blog-2.png"
+      ],
+      "linkedin": [
+        "rescue-linkedin-1.png"
+      ]
+    }
+  },
+  {
+    "key": "software-maintenance",
+    "number": 14,
+    "slug": "software-maintenance-and-support",
+    "title": "Software Maintenance and Support: A Complete Guide for Businesses",
+    "url": "https://eldotz.com/blog/software-maintenance-and-support",
+    "source": {
+      "linkedin": "https://docs.google.com/document/d/1zTyQ-WEQAuVZnDKE1-8omWrzzdJsKtZTJZ5wT6tb1Pw/edit",
+      "blog": "https://docs.google.com/document/d/1nCQ_sAY1HJvLCIwpfJ8uFpPnJ4i96mhMwTw3yNP7AgA/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Software Maintenance and Support: A Complete Guide for Businesses\n\nWhat happens after your application goes live?\n\nImagine a customer calls with a confirmation number and asks when they’ll hear back. The employee who handles requests searches their queue. It’s the first they’ve heard of it. The app accepted the request. The handoff failed.\n\nKey factors\n\n• Match each confirmed request to an entry in the employee’s queue so operations can spot missing work.\n\n• Name someone to assess who’s affected, coordinate the response and tell the business which customers are waiting.\n\n• If a connected service plans to retire an integration, schedule maintenance while it still works. Test that the replacement delivers requests to the right employee.\n\nLimitations\n\nAn uptime check can show the app is reachable while its queue stays empty. If a third party handles delivery, the support team may need that provider’s help to investigate. A promised response time tells you when to expect a reply. It tells you little about when employees can act on the missed requests.\n\nHow Eldotz would resolve it\n\nWe’d trace the customer’s confirmation number from submission to delivery. Once we found where the handoff failed, we’d compare confirmed submissions with queue entries for the affected period. Before retrying any, we’d check for late arrivals and requests employees had entered by hand.\n\nWe’d ask the receiving team to open the recovered requests and confirm each appeared once. We’d show you what failed, which work was recovered and what still needed attention. Then we’d agree on a check for missing requests and name its owner.\n\nAt your launch review, ask: “Who would know if the next request never arrived?”\n\nMessage Eldotz with the app you’re launching and the workflow your business most needs to keep running.\n\nRead the full article:\nhttps://eldotz.com/blog/software-maintenance-and-support\n\n#SoftwareMaintenance #SoftwareSupport #SLA #BusinessOperations #Eldotz",
+    "xPost": "At your launch review, ask: “Who would know if the next request never arrived?”\n\nMatch each confirmed request to an entry in the employee’s queue so operations can spot missing work.\n\nhttps://eldotz.com/blog/software-maintenance-and-support\n\n#SoftwareMaintenance #SoftwareSupport",
+    "linkedinCharacters": 1965,
+    "xWeightedCharacters": 246,
+    "cover": {
+      "src": "/images/blog/software-maintenance/linkedin-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": "After launch, check that the app is reachable, the customer can complete the task, and the business receives the result. Decide who gets alerted if the final step fails."
+    },
+    "headline": [
+      "Software",
+      "maintenance",
+      "and support"
+    ],
+    "headlineFont": 57,
+    "hashtags": {
+      "linkedin": [
+        "#SoftwareMaintenance",
+        "#SoftwareSupport",
+        "#SLA",
+        "#BusinessOperations",
+        "#Eldotz"
+      ],
+      "x": [
+        "#SoftwareMaintenance",
+        "#SoftwareSupport"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "maintenance-blog-1.png",
+        "maintenance-blog-2.png"
+      ],
+      "linkedin": [
+        "maintenance-linkedin-1.png"
+      ]
+    }
+  },
+  {
+    "key": "legacy-modernization",
+    "number": 15,
+    "slug": "legacy-software-modernization",
+    "title": "Legacy Software Modernization: Strategy, Benefits and Challenges",
+    "url": "https://eldotz.com/blog/legacy-software-modernization",
+    "source": {
+      "linkedin": "https://docs.google.com/document/d/17Pgl5orjWXY22ghi2jRwoToX6Xt0_W94YMc-UWqiBZQ/edit",
+      "blog": "https://docs.google.com/document/d/17Pgl5orjWXY22ghi2jRwoToX6Xt0_W94YMc-UWqiBZQ/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Legacy Software Modernization: Strategy, Benefits and Challenges\n\n“We need to replace this system.”\n\n“Please don’t change the one part that always works.”\n\nA founder could hear both in the same meeting. Imagine a manager approves a request in seconds, but the team doing the work still has to wait for someone to copy it into a second tool. The approval works. The delay starts after the manager clicks “Approve.”\n\nKey factors\n\nThe right modernization strategy depends on where the work gets stuck.\n\n• Maintain the system if it meets the need, someone can support it, and changing it would offer little measurable benefit.\n\n• Connect the tools if copying causes the delay and both systems can reliably exchange the request ID, approval status, and required details.\n\n• Upgrade one component if the problem is isolated. A faster reporting module could help if the data is ready but the report arrives after the morning planning meeting.\n\n• Replace in phases if core rules no longer fit the business or several essential components are becoming hard to maintain. Start with one request type to test the replacement.\n\nLimitations\n\nWatch what happens when an unusual request comes through. The employee copying it may also spot a missing approval and call the manager. Automating that handoff could let incomplete work through. When estimating the benefit, subtract the time those checks will still take.\n\nHow Eldotz would resolve it\n\nWe’d follow one request with the person handling it, document what they check, and confirm which details each tool can exchange. Then we’d pilot one workflow using routine requests, corrections, and incomplete approvals.\n\nBefore expanding, we’d ask the team to verify that each approved request arrived once with the right details, each exception reached a named reviewer, and every submission could be accounted for. We’d also check that staff could return open requests to the existing process without repeating completed work.\n\nAt your next operations meeting, ask, “What slows us down, what must keep working, and how would we know the change helped?”\n\nMessage Eldotz with one workflow your team works around and what you’d like to improve.\n\nRead the full article:\nhttps://eldotz.com/blog/legacy-software-modernization\n\n#LegacyModernization #SoftwareModernization #WorkflowAutomation #BusinessOperations #Eldotz",
+    "xPost": "The right modernization strategy depends on where the work gets stuck.\n\nAt your next operations meeting, ask, “What slows us down, what must keep working, and how would we know the change helped?”\n\nhttps://eldotz.com/blog/legacy-software-modernization\n\n#LegacyModernization #SoftwareModernization",
+    "linkedinCharacters": 2346,
+    "xWeightedCharacters": 266,
+    "cover": null,
+    "headline": [
+      "Legacy software",
+      "modernization"
+    ],
+    "headlineFont": 57,
+    "hashtags": {
+      "linkedin": [
+        "#LegacyModernization",
+        "#SoftwareModernization",
+        "#WorkflowAutomation",
+        "#BusinessOperations",
+        "#Eldotz"
+      ],
+      "x": [
+        "#LegacyModernization",
+        "#SoftwareModernization"
+      ]
+    },
+    "originalImages": {
+      "blog": [],
+      "linkedin": []
+    },
+    "highlights": [
+      "Maintain what works",
+      "Connect the tools",
+      "Upgrade one component",
+      "Replace in phases"
+    ]
+  },
+  {
+    "key": "fixed-price-vs-tm",
+    "number": 16,
+    "slug": "fixed-price-vs-time-and-materials-software-development",
+    "title": "Fixed-Price vs Time and Materials Software Development: Which Model Fits Your Project?",
+    "url": "https://eldotz.com/blog/fixed-price-vs-time-and-materials-software-development",
+    "source": {
+      "linkedin": "https://docs.google.com/document/d/1sDpHrMLD92U7rsQs7mfOsjAjZlXujCbsIj0rTm-kztE/edit",
+      "blog": "https://docs.google.com/document/d/1W4Rc0Md1vkPOhq7nPP86E55VsZYVHotndR4Kx4tKo3k/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Fixed-Price vs Time and Materials Software Development: Which Model Fits Your Project?\n\nOne team offers to build your app for $30,000. Another estimates $24,000 and bills for time used. Which proposal gives you better control of your budget?\n\nBoth figures are hypothetical. A fixed price gives you an agreed price for defined work, subject to the proposal’s assumptions. With time and materials (T&M), you pay for time used and agreed expenses. A scope change can move the fixed price. A T&M estimate becomes a spending limit only when you agree to a cap.\n\nSuppose both proposals cover the same deliverables, with no extra expenses. At $100 an hour, the $24,000 estimate buys 240 hours. At 300 hours, the two prices meet. At 340 hours, T&M costs $34,000. Before drawing a conclusion, check that both offers include the same testing, handover, and post-launch support.\n\nWe’d start the decision with three questions:\n\n• Can we test what “done” means? An “approval workflow” might let a manager approve or decline a request. If your team also needs to return it for edits, ask both suppliers to include that step in the acceptance test.\n\n• What do we still need to learn? If the screens are agreed but nobody knows whether your operations system reliably receives an update, test that connection before pricing the full build. If users still need to try different workflows, a short T&M phase with a cap and a demonstration can give you evidence for the next decision.\n\n• Who can act before the money runs out? At each review, ask to see a working request, the spend to date and the forecast to finish. Agree who can stop work, narrow the scope or approve more spending if a feature is unfinished.\n\nThe $30,000 quote offers useful certainty when everyone agrees what will pass acceptance. The $24,000 estimate could make sense when you can review progress and adjust priorities within your budget.\n\nSend both suppliers the same workflow and ask: “What can you commit to today, what are you estimating, and what would require my approval before the cost increases?”\n\nIf you’d like to talk it through with Eldotz, share one real workflow, your budget constraint and the part you’re least sure about.\n\nRead the full article:\nhttps://eldotz.com/blog/fixed-price-vs-time-and-materials-software-development\n\n#SoftwareDevelopment #FixedPrice #TimeAndMaterials #ProjectScoping #Eldotz",
+    "xPost": "Send both suppliers the same workflow and ask: “What can you commit to today, what are you estimating, and what would require my approval before the cost increases?”\n\nhttps://eldotz.com/blog/fixed-price-vs-time-and-materials-software-development\n\n#FixedPrice #TimeAndMaterials",
+    "linkedinCharacters": 2373,
+    "xWeightedCharacters": 221,
+    "cover": {
+      "src": "/images/blog/fixed-price-vs-tm/linkedin-01.webp",
+      "width": 1122,
+      "height": 1402,
+      "alt": "Fixed price fits testable, stable scope. Time and materials can fit changing priorities if spending is reviewed. Verify uncertain integrations first."
+    },
+    "headline": [
+      "Fixed price vs.",
+      "time and materials",
+      "software development"
+    ],
+    "headlineFont": 48,
+    "hashtags": {
+      "linkedin": [
+        "#SoftwareDevelopment",
+        "#FixedPrice",
+        "#TimeAndMaterials",
+        "#ProjectScoping",
+        "#Eldotz"
+      ],
+      "x": [
+        "#FixedPrice",
+        "#TimeAndMaterials"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "pricing-blog-1.png",
+        "pricing-blog-2.png"
+      ],
+      "linkedin": [
+        "pricing-linkedin-1.png"
+      ]
+    }
+  },
+  {
+    "key": "api-integration",
+    "number": 17,
+    "slug": "api-integration-and-business-system-automation",
+    "title": "API Integration and Business System Automation: A Complete Guide",
+    "url": "https://eldotz.com/blog/api-integration-and-business-system-automation",
+    "source": {
+      "linkedin": "https://docs.google.com/document/d/1pF-eNjFaDN3eGzrezY2I6IhFXhDQUkSICKlrRn_oSM0/edit",
+      "blog": "https://docs.google.com/document/d/1zA-726bNx5mjNCyALAMTQuh9O8nhDily0vabu-FYufY/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "API Integration and Business System Automation: A Complete Guide\n\nWhy your business tools should talk to each other\n\nIf sales has already entered the customer, amount, and payment terms, why does finance have to type them again?\n\nSuppose an approved CRM order needs to become a draft invoice. An API lets the tools exchange information. Automation determines when to create the draft, which checks it must pass, and who handles an exception.\n\nKey factors\n\n• Value. Multiply monthly order volume by the minutes finance spends on each handoff today. Subtract the time finance will still need to review drafts and resolve exceptions.\n\n• Ownership and timing. Agree which system owns the approved order details. Would a scheduled transfer leave finance enough review time before its daily cut-off, or must each approval arrive immediately?\n\n• Choice of tool. Check whether the built-in connector can create drafts and show failed records. Consider an automation platform for extra rules or a custom integration if neither tool handles a required check.\n\nLimitations\n\nWith a missing customer reference, guessing a match by name could put the draft on the wrong account. A different problem arises if finance creates the draft but its confirmation never reaches the CRM. Retrying blindly could create a duplicate.\n\nAsk: “How will we tell the difference between a missing invoice and a missing confirmation?”\n\nHow Eldotz would handle it\n\nWe’d watch the handoff and ask finance to show us one order they’d refuse to process. We’d check API permissions and test the uncertain step before recommending a tool.\n\nIn a small pilot, we’d show finance three results. One approved order creates one correct draft. Repeating the notification creates no second draft. An order with a missing reference goes to a named reviewer. Finance keeps control of issuing the invoice.\n\nAfter launch, finance would compare approved order references with draft IDs at cut-off. Any order without a matching draft or an open exception needs investigation.\n\nToday, ask the person copying the data what they check before passing it on. If you’d like to discuss that workflow, message Eldotz with the two tools involved and the handoff you want to improve.\n\nRead the full article:\nhttps://eldotz.com/blog/api-integration-and-business-system-automation\n\n#APIIntegration #BusinessAutomation #WorkflowAutomation #SystemsIntegration #Eldotz",
+    "xPost": "If sales has already entered the customer, amount, and payment terms, why does finance have to type them again?\n\nAsk: “How will we tell the difference between a missing invoice and a missing confirmation?”\n\nhttps://eldotz.com/blog/api-integration-and-business-system-automation\n\n#APIIntegration #WorkflowAutomation",
+    "linkedinCharacters": 2400,
+    "xWeightedCharacters": 267,
+    "cover": {
+      "src": "/images/blog/api-integration/linkedin-01.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "A record is approved, details are checked, and the next system receives and confirms the result. Exceptions go to human review."
+    },
+    "headline": [
+      "API integration",
+      "and business system",
+      "automation"
+    ],
+    "headlineFont": 51,
+    "hashtags": {
+      "linkedin": [
+        "#APIIntegration",
+        "#BusinessAutomation",
+        "#WorkflowAutomation",
+        "#SystemsIntegration",
+        "#Eldotz"
+      ],
+      "x": [
+        "#APIIntegration",
+        "#WorkflowAutomation"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "api-blog-1.png",
+        "api-blog-2.png"
+      ],
+      "linkedin": [
+        "api-linkedin-1.png"
+      ]
+    }
+  }
+]

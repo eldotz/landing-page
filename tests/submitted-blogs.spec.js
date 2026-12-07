@@ -1,14 +1,18 @@
 import { readFile } from "node:fs/promises";
 import { test, expect } from "@playwright/test";
-import { expandedPosts } from "../src/data/expanded-posts.js";
+import { getPost } from "../src/data/blog.js";
 
-const topics = JSON.parse(await readFile(new URL("../docs/social/batch-05-10.json", import.meta.url), "utf8"));
+const batches = await Promise.all(["05-10", "11-17"].map(async (range) =>
+  JSON.parse(await readFile(new URL(`../docs/social/batch-${range}.json`, import.meta.url), "utf8")),
+));
+const topics = batches.flat();
 const normalize = (text) => text.replace(/^[•*]\s*/gmu, "").replace(/\s+/gu, " ").trim();
 const source = async (key, version) => readFile(new URL(`./fixtures/writer/batch/${key}-${version}.txt`, import.meta.url), "utf8");
 const lines = (text) => text.split(/\r?\n/u).map(normalize).filter(Boolean);
 
 for (const topic of topics) {
-  const post = expandedPosts.find((post) => post.slug === topic.slug);
+  const post = getPost(topic.slug);
+  const hasShortVersion = topic.source.blogAvailable && topic.source.blog !== topic.source.linkedin;
 
   test(`${topic.key}: every original paragraph and table cell survives without JavaScript`, async ({ browser, baseURL }) => {
     const context = await browser.newContext({ javaScriptEnabled: false });
@@ -22,7 +26,7 @@ for (const topic of topics) {
       for (const line of lines(await source(topic.key, primaryVersion))) {
         expect(mainText, `Missing original ${primaryVersion} text: ${line}`).toContain(line);
       }
-      if (topic.source.blogAvailable) {
+      if (hasShortVersion) {
         await page.getByText("Read the short version", { exact: true }).click();
         const shortText = normalize(await page.locator(".article-short-version").innerText());
         for (const line of lines(await source(topic.key, "linkedin"))) {
@@ -53,10 +57,15 @@ for (const topic of topics) {
     for (const image of expectedImages) {
       const response = await request.get(image.src);
       expect(response.status()).toBe(200);
-      expect(response.headers()["content-type"]).toContain("image/webp");
       const data = await response.body();
-      expect(data.subarray(0, 4).toString()).toBe("RIFF");
-      expect(data.subarray(8, 12).toString()).toBe("WEBP");
+      if (image.src.endsWith(".png")) {
+        expect(response.headers()["content-type"]).toContain("image/png");
+        expect(data.subarray(1, 4).toString()).toBe("PNG");
+      } else {
+        expect(response.headers()["content-type"]).toContain("image/webp");
+        expect(data.subarray(0, 4).toString()).toBe("RIFF");
+        expect(data.subarray(8, 12).toString()).toBe("WEBP");
+      }
     }
     expect(await images.evaluateAll(async (elements) => {
       await Promise.all(elements.map((element) => { element.loading = "eager"; return element.decode(); }));
@@ -64,6 +73,9 @@ for (const topic of topics) {
     })).toBe(true);
     for (const href of await page.locator(".article-aside ol a").evaluateAll((links) => links.map((link) => link.getAttribute("href")))) {
       await expect(page.locator(href)).toHaveCount(1);
+    }
+    for (const { link } of blocks.filter((block) => block.link)) {
+      await expect(page.locator("article").getByRole("link", { name: link.text, exact: true })).toHaveAttribute("href", link.url);
     }
     expect(errors).toEqual([]);
   });
@@ -73,7 +85,7 @@ for (const topic of topics) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto(`/blog/${topic.slug}`);
       await page.evaluate(() => document.fonts.ready);
-      if (topic.source.blogAvailable) {
+      if (hasShortVersion) {
         await page.getByText("Read the short version", { exact: true }).click();
         await expect(page.locator(".article-short-version")).toHaveAttribute("open", "");
       }
@@ -82,13 +94,15 @@ for (const topic of topics) {
   });
 }
 
-test("six social packs use writer copy and stay within LinkedIn and X limits", async () => {
-  expect(topics).toHaveLength(6);
+test("social packs use writer copy and stay within LinkedIn and X limits", async () => {
+  expect(batches.map((batch) => batch.length)).toEqual([6, 7]);
   for (const topic of topics) {
-    const post = expandedPosts.find((post) => post.slug === topic.slug);
-    const original = normalize((await source(topic.key, "linkedin"))
+    const post = getPost(topic.slug);
+    const version = topic.source.blog === topic.source.linkedin ? "blog" : "linkedin";
+    const original = normalize((await source(topic.key, version))
       .replace("Before comparing prices, I’d ask", "Before comparing prices, we’d ask")
-      .replace("I’ll help you", "We’ll help you"));
+      .replace("I’ll help you", "We’ll help you")
+      .replace("I’d start the decision", "We’d start the decision"));
     for (const [platform, copy] of [["linkedin", topic.linkedinPost], ["x", topic.xPost]]) {
       const hashtags = topic.hashtags[platform];
       expect(hashtags).toHaveLength(platform === "linkedin" ? 5 : 2);

@@ -47,7 +47,7 @@ function BlogShell({ children }) {
       <main ref={mainRef} id="main" className="blog-shell" inert={menuOpen}>
         {children}
       </main>
-      <Footer menuOpen={menuOpen} onPrivacyOpen={() => {}} isBlog />
+      <Footer menuOpen={menuOpen} isBlog />
     </>
   );
 }
@@ -148,7 +148,7 @@ function ArticleImage({ image }) {
 
 function SourceContent({ blocks }) {
   return blocks.map((block, index) => {
-    if (block.type === "text") return <p key={index}>{block.text}</p>;
+    if (block.type === "text") return <p key={index}>{block.text}{block.link && <> <a className="article-inline-link" href={block.link.url}>{block.link.text}</a></>}</p>;
     if (block.type === "heading") return <h3 className="article-source-heading" key={index}>{block.text}</h3>;
     if (block.type === "list") return <ul key={index}>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>;
     if (block.type === "image") return <ArticleImage key={index} image={block.image} />;
@@ -159,7 +159,7 @@ function SourceContent({ blocks }) {
             <caption>{block.caption}</caption>
             {block.header && <thead><tr>{block.rows[0].map((cell, column) => <th scope="col" colSpan={cell.colSpan} key={column}>{cell.text}</th>)}</tr></thead>}
             <tbody>{(block.header ? block.rows.slice(1) : block.rows).map((row, rowIndex) => (
-              <tr key={rowIndex}>{row.map((cell, column) => block.header && column === 0
+              <tr key={rowIndex}>{row.map((cell, column) => (block.header || block.rowHeaders) && column === 0
                 ? <th scope="row" colSpan={cell.colSpan} key={column}>{cell.text}</th>
                 : <td colSpan={cell.colSpan} key={column}>{cell.text}</td>)}</tr>
             ))}</tbody>

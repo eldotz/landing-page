@@ -1,0 +1,71 @@
+The Hidden Costs of Cheap Software Development
+What does the lower quote actually buy?
+Imagine two proposals that both include an “approval workflow.” In one, a manager can approve or decline. In the other, the manager can return a request for edits, preserve its history and notify the requester. Both suppliers may have priced their interpretation accurately. Which version could your team actually use?
+The hidden costs of cheap software development are the work and expenses left outside the quoted price. Unclear scope can create change fees. Unassigned testing can consume staff time. Operating expenses continue after delivery, and vague handover terms can leave someone on the clock while they track down access.
+A lower bid can be a sensible choice when the job is narrow and the exclusions are explicit. If a declined request can simply be submitted again, paying for revision history may buy little. If a manager must explain why an amount changed, starting again could mean reconstructing the decision from email. Ask the person who handles those requests to show you a recent example before you approve either proposal.
+An estimate can cover every stage and still leave work unassigned. Use each decision to put a name against that work.
+Where costs surface before and after launch
+What should a software development quote include?
+Look for the outcome you can accept, the work each party will do to deliver it, and the costs you will carry once it is live. Five decisions make those commitments easier to see.
+Agree on the exception that changes the scope
+“Approval workflow” names a feature. “A requester can correct a returned amount without losing the original” describes an outcome you can check. If the difference first comes up at the demo, the supplier may quote separately for storing both versions and routing the correction. Ask which steps of a returned request are included in the estimate and what evidence will count as acceptance.
+Decide who makes existing data usable
+If the tool needs an import or a connection to another system, ask who prepares the records, resolves duplicates and checks what arrived. An import can finish with two entries for the same customer. At rehearsal, operations may have to decide which record survives while the supplier waits to rerun the import. For a live connection, also agree who investigates a record that appears in one system but never reaches the other.
+Test a business task all the way through
+A working submit button tells you little about whether the right manager receives the corrected request. Ask who will run that whole task using separate requester and manager accounts, record failures and repeat it after a fix. Without an owner, employees can spend launch day collecting screenshots and recreating errors between customer calls. Reserve their time for the sign-off decisions that require their knowledge.
+Identify the bills that grow with adoption
+Separate the build fee from hosting, subscriptions and usage charges. A per-user subscription can rise when a second department joins. Attachment storage can grow even with the same users. For example, Amazon S3 lists charges for storage and certain requests. Amazon S3 pricing
+Ask which account receives each bill and how it changes if monthly volume doubles. Otherwise the budget owner may first see the difference on a renewal or usage invoice.
+Find out who can ship the next fix
+When a release fails, the person with the source code may lack access to the hosting account or instructions to deploy it. Operations can lose time locating the account owner while requests pile up. Ask who can release a correction after handover and what support terms apply. A promised notification that never arrives is a defect. Adding a second reminder is a new feature. Agree how each would be assessed and priced.
+A worksheet for comparing software development proposals
+Give both suppliers the same example request, including the part that goes wrong. Ask them to complete a copy of this worksheet in writing. Where an answer depends on your team, name the person who can confirm it. An open question is easier to resolve before signing than during a launch meeting.
+Item to compare
+What to ask both suppliers
+What a useful written answer includes
+Scope and acceptance
+What happens when a manager sends a request back?
+Who receives it, which versions remain visible and what the requester must demonstrate before sign-off.
+Data and integrations
+Who resolves duplicate customer records before the first import?
+Who provides the export, who chooses the surviving record and who checks row counts and exceptions after import.
+Testing and release
+Who tests the returned request with both roles before launch?
+Who supplies test accounts, records the result, repeats a failed step and authorizes release.
+Operating expenses
+What will be billed each month, and what changes with volume?
+The payer, billing unit and assumed volume for each service, plus any allowance already in the build fee.
+Handover and support
+Who can publish a fix if the original developer is unavailable?
+Who owns the hosting account, how access transfers, where release instructions live and how a fix is authorized and billed.
+Turn the answers into a decision your colleague can check
+Mark each difference as work the supplier will deliver, work your team accepts, or an item still to price. If a supplier excludes data cleanup and your operations lead can take it on, record the hours beside that exclusion. If nobody has seen the existing records, leave the hours open and request a sample review. Entering zero would make an unresolved cost look like a saving.
+What do the two proposals cost in year one?
+Compare total cost of ownership, meaning the cost to acquire, run and maintain the software over a stated period, including the value of internal work. For this illustration, count the build and the first 12 months after launch. Both bids deliver the same approval workflow, revision history, notification and handover. Assume identical usage, no migration, no paid support incidents and no taxes.
+Supplier A quotes $10,000 for development and bills hosting at $100 per month. Supplier B quotes $12,400 including the same hosting for 12 months and more supplier-led testing. Both must pass the same acceptance check. Allow 80 internal hours for A and 20 for B to prepare examples, test and sign off. Value staff time at an illustrative $30 per hour.
+First-year calculation (USD)
+Proposal A
+Proposal B
+Supplier payments
+$10,000 + 12 × $100 = $11,200
+$12,400 including hosting
+Internal staff time
+80 × $30 = $2,400
+20 × $30 = $600
+Combined cost
+$11,200 + $2,400 = $13,600
+$12,400 + $600 = $13,000
+Illustrative first-year totals in USD. B needs $1,200 more cash, but its smaller claim on staff time brings its combined cost $600 below A.
+The staff allowance values time diverted from other work. It is separate from the supplier invoice. If A needed only 40 internal hours, its combined cost would be $11,200 + $1,200 = $12,400. A would then win by $600. Ask the operations lead which allowance fits the release calendar before relying on either result.
+What Eldotz would clarify before quoting
+We’d start with one request your team can show us and the decision that closes it. Who submits it, what does the manager need to see, and what happens when the amount is wrong? We’d ask the requester to show us their next step. If they copy the old request into a new one, we’d find out whether keeping both versions together is necessary for approval or simply convenient.
+A scope note you could sign off
+“When a manager returns a request, they enter a reason. The requester receives an email, can read the reason and can edit and resubmit the same request. The manager can see the original amount, corrected amount and reason together before approving. A second approval level is outside this release.”
+We’d turn that note into a check your team could run. A requester submits the wrong amount, a manager returns it, and the requester corrects it using the email link. We’d ask the manager to show both amounts and the final decision on the same record. We’d agree who prepares the accounts, who investigates a failed check and which client lead can accept the result.
+If the deadline is the next purchasing cycle, we’d discuss launching with one approval level and deferring reminders and reporting. We’d keep the return path if staff need it to finish a purchase. We’d record the assumptions behind the estimate, including a single manager per request and access to an approved email service. If either changes, we’d flag which work needs pricing again.
+Before quoting, we’d identify who controls production access, who receives the release instructions and where a post-launch issue goes first. We’d set out any proposed support separately so you can decide who should maintain the tool and what budget to reserve.
+Three questions to send both suppliers today
+Which steps and exceptions can the team demonstrate before signing off, and which would need a change request?
+What work and first-year bills will fall to the buyer, including data preparation, testing and hosting?
+After handover, who has access to release a fix, and how will the work be authorized and charged?
+Contact Eldotz about your app or automation idea. Bring the workflow you need, the part of the quote you find unclear and any launch constraint.

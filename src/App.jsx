@@ -18,7 +18,6 @@ function LandingPage() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [service, setService] = useState("");
   const [project, setProject] = useState(null);
-  const [privacyOpen, setPrivacyOpen] = useState(false);
   usePageEffects();
   useEffect(() => {
     const close = (event) => {
@@ -54,13 +53,8 @@ function LandingPage() {
         <FAQ />
         <Contact service={service} onServiceChange={setService} />
       </main>
-      <Footer menuOpen={menuOpen} onPrivacyOpen={() => setPrivacyOpen(true)} />
-      <Dialogs
-        project={project}
-        privacyOpen={privacyOpen}
-        onProjectClose={() => setProject(null)}
-        onPrivacyClose={() => setPrivacyOpen(false)}
-      />
+      <Footer menuOpen={menuOpen} />
+      <Dialogs project={project} onProjectClose={() => setProject(null)} />
     </>
   );
 }

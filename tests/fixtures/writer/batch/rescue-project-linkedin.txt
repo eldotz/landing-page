@@ -1,0 +1,11 @@
+Your team says the app is 90% complete. Can someone show you a customer completing the one task it was built for?
+A missed deadline tells you the schedule slipped. It says little about which parts you can keep or whether more spending will help. Seeing where the task breaks down gives you a basis for that decision.
+Key factors and limitations
+Feature counts can hide gaps between steps. Which customer workflow can we demonstrate from start to finish, including the handoff from one person to the next?
+The same milestone keeps moving. Which decision or dependency is holding it up, and who has the authority or access to resolve it?
+Each new request adds work before launch. Which requests can wait while still letting customers complete the task the first release promises?
+How Eldotz would handle it
+We’d walk through the current build with you and your existing team and agree on the one outcome the first release must deliver.
+Suppose a request can be submitted and approved, but a returned request loses its history. We’d keep submission and approval. If reviewers need to see what changed before they can approve a resubmission, we’d fix the history gap before launch. Extra reporting could wait.
+At the next milestone, you’d see a named owner and a live demonstration against a test you agreed to. For the history fix, we’d show a reviewer opening a resubmitted request, checking what changed and completing the approval.
+Today, ask for a live walkthrough of your most important workflow and record the first point where it breaks down. If you’d like a second perspective, message Eldotz with what you’re building, what currently works and where progress has stalled.

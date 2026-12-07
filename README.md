@@ -31,6 +31,16 @@ The dev server also sends `X-Robots-Tag: noindex, nofollow`. Domain changes requ
 
 Deploy `dist/` to an HTTPS static host. Build command: `npm run build`. Output: `dist`. No Node.js server is needed after building. `vercel.json` declares the build/output, clean URLs, and canonical-host/index redirects. The `www` domain must also be attached to the hosting project with a valid certificate; redirects alone cannot fix TLS.
 
+## Visit analytics
+
+The production site uses Google Analytics for Firebase (`eldotz-974de`, measurement ID `G-Q2DYJ2PSK7`). The SDK loads only after the visitor selects **Allow analytics** on `https://eldotz.com`. The visitor can change that choice in the footer’s **Privacy notice**. Declined and blocked visits are not counted; localhost and preview domains do not send events.
+
+The homepage, blog index, and articles send one `page_view` per document load after consent. The page URL excludes query strings and fragments; the referrer is limited to its origin. No form data is sent. That's why campaign URL parameters aren't reported by this setup.
+
+Before deploying, confirm that the `https://eldotz.com` web stream is linked to the Firebase project and has measurement ID `G-Q2DYJ2PSK7`. In GA4, turn off **Enhanced measurement** for the web stream to limit collection to the page views configured here and GA4's standard automatic events. Keep advertising features and Google signals off. Don't install a second Google tag for the same stream.
+
+After deployment, open the site, allow analytics, and navigate to a blog article. Verify the visits in **GA4 → Reports → Realtime**. Use a clean browser session without a tracker blocker.
+
 ## SEO included
 
 - Pre-rendered headings, service copy, FAQs, links, and contact details in the initial HTML; content is available without JavaScript.
@@ -70,7 +80,7 @@ See [the live indexing audit](docs/SEO-AUDIT.md) for the confirmed deployment bl
 
 - Confirm `hello@eldotz.com` in `src/components/ContactForm.jsx` is monitored. The form opens an email draft; it does **not** send to a server or claim a message was sent. A native email action is provided when JavaScript is disabled. For direct submission, use a server-side email endpoint with validation and abuse protection. Never expose email API secrets in client code.
 - Solution demos are unbranded illustrations, not company websites or commissioned client projects. Their mockup metrics are not real client results.
-- Review business copy and the privacy notice before launch. This website does not include analytics or advertising trackers.
+- Review business copy and the privacy notice before launch. Visit analytics is opt-in; the website does not use advertising trackers.
 
 ## Files
 

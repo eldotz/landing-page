@@ -1,7 +1,9 @@
 import { writerPosts } from "./writer-posts.js";
 import { expandedPosts } from "./expanded-posts.js";
+import { deliveryPosts } from "./delivery-posts.js";
 
 export const blogPosts = [
+  ...deliveryPosts,
   ...expandedPosts,
   ...writerPosts,
   {

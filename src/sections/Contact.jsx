@@ -26,6 +26,16 @@ export default function Contact({ service, onServiceChange }) {
             <span className="status-dot"></span> GOOD CONVERSATIONS. GREAT
             POSSIBILITIES.
           </div>
+          <div className="contact-socials reveal">
+            <a href="https://www.linkedin.com/company/eldotz/">
+              LinkedIn
+              <svg aria-hidden="true"><use href="#arrow-up-right" /></svg>
+            </a>
+            <a href="https://x.com/Eldotz_com">
+              X
+              <svg aria-hidden="true"><use href="#arrow-up-right" /></svg>
+            </a>
+          </div>
         </div>
         <ContactForm service={service} onServiceChange={onServiceChange} />
       </div>

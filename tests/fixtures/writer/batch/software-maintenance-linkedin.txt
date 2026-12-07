@@ -1,0 +1,13 @@
+What happens after your application goes live?
+Imagine a customer calls with a confirmation number and asks when they’ll hear back. The employee who handles requests searches their queue. It’s the first they’ve heard of it. The app accepted the request. The handoff failed.
+Key factors
+Match each confirmed request to an entry in the employee’s queue so operations can spot missing work.
+Name someone to assess who’s affected, coordinate the response and tell the business which customers are waiting.
+If a connected service plans to retire an integration, schedule maintenance while it still works. Test that the replacement delivers requests to the right employee.
+Limitations
+An uptime check can show the app is reachable while its queue stays empty. If a third party handles delivery, the support team may need that provider’s help to investigate. A promised response time tells you when to expect a reply. It tells you little about when employees can act on the missed requests.
+How Eldotz would resolve it
+We’d trace the customer’s confirmation number from submission to delivery. Once we found where the handoff failed, we’d compare confirmed submissions with queue entries for the affected period. Before retrying any, we’d check for late arrivals and requests employees had entered by hand.
+We’d ask the receiving team to open the recovered requests and confirm each appeared once. We’d show you what failed, which work was recovered and what still needed attention. Then we’d agree on a check for missing requests and name its owner.
+At your launch review, ask: “Who would know if the next request never arrived?”
+Message Eldotz with the app you’re launching and the workflow your business most needs to keep running.

@@ -1,0 +1,75 @@
+Fixed-Price vs Time and Materials Software Development: Which Model Fits Your Project?
+What does the quoted price actually tell you?
+One team offers to build your app for $30,000. Another estimates $24,000 and bills for time used. Which proposal gives you better control of your budget?
+Both offers are hypothetical. In fixed-price development, you agree on a price for defined work, subject to the proposal’s terms and assumptions. With time and materials (T&M), you pay for agreed time and applicable expenses at agreed rates. Changing the scope can change a fixed price because it changes what the supplier must deliver, while a T&M estimate limits spending only if you expressly agree on a cap.
+Give both teams the same customer request, expense claim or stock adjustment to walk through. Where does it start? Who acts on it? What record should exist when it ends? If one team stops at a confirmation screen and the other includes an update to your accounts system, you are pricing two different jobs.
+Key factors when choosing a model
+Factor
+Fixed price
+Time and materials
+Scope clarity
+Describe the result closely enough to test it.
+Rank the essentials so the team knows what to finish first.
+Estimate or commitment
+Check which deliverables the price commits the team to.
+Ask which assumptions could move the estimated hours.
+Changes
+Get the price and schedule impact before authorising a change.
+Ask what a new priority displaces and how it affects the forecast.
+Invoicing
+Check payment dates and whether each payment depends on acceptance.
+Check the billing interval, hours by role and itemised expenses.
+Buyer involvement
+Name someone to supply inputs and sign off the agreed work.
+Give someone authority to reorder or stop work between reviews.
+Evidence of progress
+Run the acceptance checks for each deliverable.
+See working software and ask what the remaining budget will buy.
+Can we define “done” well enough to price it?
+A mobile form is a good candidate for a fixed price if both sides can run the same checks. Agree on the fields, which are required, and where a submission goes. A supervisor should be able to submit a valid form, find the saved record, and see an error when a required field is blank.
+“Send approved forms to operations” sounds equally clear. But if the connection is undocumented, the team may know the business rule without knowing whether the receiving system acknowledges an update or silently drops it. A working screen proves little about that last step.
+Can someone on our side make timely decisions?
+Name a decision-maker and a backup. If test data or account access arrives late, a fixed-price milestone may move. The proposal should say whether a delay also attracts a restart charge. Under T&M, ask whether waiting time is billable and whether the team can switch to another agreed task while it waits. Get the same answers for a delayed approval.
+Which part of the project is uncertain?
+Separate discovery makes sense when one answer could materially change the build. Scope it around a question such as “Can we write an approval to the test system and read it back?” Agree what evidence you will receive. If the connection already works and the remaining task is a form with clear checks, pricing that task directly may be enough.
+Which pricing conversation should you have?
+Start with the first question. After clarifying scope or testing a dependency, run through the questions again.
+Which model works for an MVP?
+Either can work. If the minimum viable product is one agreed workflow, ask for a price to build and test that workflow. If the point is to learn which workflow people will use, consider funding one short T&M phase. Decide what users will try and what evidence would justify paying for another round.
+What happens to the price as hours change?
+Assume both proposals cover the same deliverables. The T&M estimate is 240 hours at a single blended rate of $100 per hour. The fixed quote is $30,000. Assume no additional expenses in either figure. All figures are illustrative and do not represent Eldotz pricing.
+How the two proposals compare as hours change.
+The fixed line assumes unchanged scope. Both proposals and all figures are hypothetical.
+At 200 hours, T&M costs $20,000. At 240 hours, it costs $24,000. The $6,000 difference from the fixed quote buys another 60 hours at the illustrative rate. At 300 hours, both prices are $30,000. At 340 hours, T&M costs $34,000, or $4,000 more than the fixed quote.
+That crossing point compares price only. Ask each team to identify who tests the release, what access and instructions you receive at handover, which expenses are extra and what post-launch support covers. If one proposal includes help with the first live run and the other ends at delivery, ask for the cost of bringing both to the same finish line.
+Limitations that can leave the buyer exposed
+Can a fixed-price software project go over budget?
+Yes. Your total spend can rise if a necessary task was excluded or you approve a change. Ambiguous acceptance criteria make it harder to tell when a change is genuinely additional. Suppose “approval workflow” covers approving and declining a request. Your supervisors also need to return it for edits without losing its history. Ask, “Can we demonstrate all three outcomes, including resubmission of the same request, as part of acceptance?”
+For exclusions, ask, “What would we still have to buy or do ourselves before the first supervisor can use this?” For change requests, ask, “If a check fails, how will we decide whether it is a defect covered by the quote or a change, and who signs off any extra price before work starts?”
+How can I control costs on a time and materials project?
+Agree on a spending cap, a forecast at each review, and someone who can stop work. A forecast can drift while every invoice looks reasonable. Ask, “Given what you learned this week, how many hours remain for the essential workflow, and what changed since the last estimate?”
+A timesheet can account for hours spent on approval screens while leaving you unsure whether anyone can complete an approval. Ask, “What can our supervisor try today using a sample request?” Then ask, “Who accepts the result, and where will we record any failed checks separately from approval of the hours?”
+A cap limits authorised spending under the agreed terms. It leaves open how much will be usable when the money runs out. Ask, “How early will you warn us that the feature may be unfinished, and who can choose to stop, narrow the release or authorise more work?” Decide what you would keep first. A complete approval path may be worth more to operations than several half-built screens.
+Questions to send both suppliers
+Send the same example request with these six questions. Paste the replies side by side, keeping the suppliers’ wording. Use the last column to flag anything that would change the comparison or needs to go into the proposal.
+Question
+Fixed-price answer
+T&M answer
+What we still need clarified
+Which steps will you deliver for this request, which steps are excluded, and what test will we run to accept it?
+What triggers an extra charge, how is it calculated, and whose written approval do you need before incurring it?
+At each review, what can our staff try, with what sample data, and how will you show which checks passed?
+How will you forecast the cost to finish the agreed workflow, including expenses, and explain changes since the previous review?
+What access, data and decisions do you need from us, by when, and what does a delay do to price and schedule?
+At our budget limit, what happens to unfinished work, what will you hand over, and who decides whether to stop, narrow scope or spend more?
+Read the answers as a pair. If one supplier promises a demonstration and the other promises a tested release, ask both whether your staff can run the same sample request themselves. That answer gives a colleague something concrete to compare at sign-off.
+How Eldotz would match the commercial model to the work
+We’re a startup focused on B2B mobile apps and workflow automation. Suppose you ask us for a mobile approval app connected to your operations system. You have agreed the screens and approval rules. Nobody has checked whether the existing system reliably receives the final decision.
+We’d ask to see one request from submission to completion, the agreed screen designs, a sample operations record and any integration notes. We’d document who provides test access, which system owns the final status and what a supervisor should see when delivery fails.
+With permission, we’d send one approval to a test account and read back the status against the original request ID. Then we’d repeat the update after a simulated lost acknowledgement and check for a duplicate. We’d record what arrived and what the app could confirm. A successful trial would give us evidence for those cases. We’d still identify any important differences between test and live conditions.
+If the connection is verified and the acceptance checks are stable, we could propose a fixed price for that workflow. If supervisors still need to try different ways of returning a request, we could instead discuss a time-boxed T&M phase with an agreed spending limit. We’d demonstrate the options with a sample request and ask users to try them before deciding together whether to build one, revise it or stop.
+You’d receive a scope summary naming the screens, rules and update we had priced, plus exclusions and open questions with owners. We’d recommend a review point tied to the evidence, such as the first end-to-end test with a supervisor. If the update failed, the open question would be how to deliver it reliably. Quoting the full build would have to wait.
+What to ask before choosing a proposal
+The hypothetical $30,000 quote offers useful certainty if it buys a result your staff can accept and the assumptions hold. The $24,000 estimate could justify proceeding if you can review working software, see the cost to finish and intervene before spending exceeds your authority. If neither team can say whether a successful update in the operations system is part of delivery, neither price is ready for a decision.
+Send both suppliers the same core workflow and ask, “What can you commit to today, what are you estimating, and what would require my approval before the cost increases?”
+If you’d like to discuss it with Eldotz, share the workflow you want to build, the budget constraint you need to respect and the part you’re least certain about. A short description of one real request is enough to start.
