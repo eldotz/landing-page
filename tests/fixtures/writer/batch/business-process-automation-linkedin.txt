@@ -1,0 +1,12 @@
+The technician marks the job complete on Monday. Finance gets everything it needs on Wednesday. Where did those two days go?
+In this hypothetical example, the coordinator spends a few minutes checking the job. The record spends much longer waiting. Two days of delay don’t equal two days of labour.
+Key factors
+Trace one job. It’s ready for billing when the signed report is attached, the charges are agreed, and finance can review the record. Note when each step happened and how many minutes someone spent on it.
+Take an illustrative month. At six coordinator minutes each, 200 jobs take 20 hours. If every job still needs one minute of review and 30 exceptions each need eight extra minutes, the work takes 7 hours 20 minutes. The difference is 12 hours 40 minutes of recovered staff capacity.
+Limitations
+A required attachment proves a file exists. Someone may still need to open it and check that it’s the correct signed report for this job. If operations and finance disagree about who approves an extra charge, they need to settle that rule before asking software to enforce it.
+How Eldotz would handle it
+We’d ask the coordinator to show us one job finance accepted immediately and one it returned. Comparing them might reveal that both listed an extra charge, but only one showed who approved it.
+We’d first test whether the existing tool can require that approval. If a gap remains between systems, we’d pilot a custom workflow for one job type. Each complete record should reach finance once, exceptions should reach a named reviewer, and failed transfers should be visible to the coordinator. Finance would keep final invoice approval.
+We’d compare staff minutes per job, time until billing readiness, and the percentage of jobs returned for correction with the figures before the pilot.
+Ask the person receiving the handoff today, “What makes you send a job back?” To talk it through, contact Eldotz with the handoff you want to improve, the tools involved, and one exception your team handles manually.

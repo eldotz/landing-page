@@ -1,0 +1,84 @@
+Business Process Automation: How Custom Software Improves Efficiency
+The job is finished. Why is finance still waiting?
+Imagine a technician marking a field service job “complete” on Tuesday afternoon. Finance opens it on Wednesday. The work is done, but who approved the extra part? Business process automation uses software to carry out repeatable steps under agreed rules. Custom software can capture information once, check those rules, pass complete work to the next person and flag cases that need judgment. The buying question is which steps your existing tools can already handle and where a custom build would earn its keep.
+In this hypothetical business, “complete” means the technician can leave the site. For finance, billing readiness means the signed report is available, the charges are agreed and someone can review the whole record. Sometimes the signature is missing. Sometimes everything is in order and the coordinator just hasn’t had time to tell finance. The same status on a screen can conceal two quite different reasons for waiting.
+Key factors: Which process should a business automate first?
+Start with a recurring handoff where you can observe the delay, name the person receiving the work and describe what they need to accept it. Bring two job records to the operations meeting. They give the team something more specific to decide than whether invoicing feels slow.
+Find the actual bottleneck
+Follow one job that finance accepted on the first attempt. Look at when the technician finished, when the evidence was complete and when finance received it. Suppose the report and charges were ready at noon, but the coordinator copied them across at the end of the shift. Count the minutes spent copying separately from the hours the record sat untouched.
+Now follow a job that finance returned. This time the coordinator sent it promptly, then spent twenty minutes searching messages for permission to bill an extra part. An average completion time blends the two stories. Faster routing would help the first job and deliver the second incomplete job sooner. Ask each person to mark where they checked something necessary and where they waited, searched, retyped or corrected it.
+Define the rule and its owner
+Ask finance to finish this sentence for one standard job type: “I can start my review when…” In our example, the trigger is the technician marking the job complete. A standard job with an accepted signed report and agreed charges becomes ready for finance review. The record carries the job number, report and charge details together so the reviewer can open the evidence from the same place.
+An unapproved extra charge goes to the service manager, who can approve it or send it back for correction. Record the decision against the job and check the rule again before releasing it. Give the coordinator a way to see whether finance actually received the record. Finance retains final invoice approval, including the decision to query an apparently complete job.
+Choose the smallest suitable solution
+Custom automation is worth considering when a recurring requirement survives a test of the tools you own and its value can cover both development and upkeep. Start with the reason finance sent the job back. If technicians keep skipping the job number, try making that field mandatory in the existing app and see whether returns fall. A form may already offer tighter checks. For example, Google Forms supports rules for the length and format of an answer. Google Forms validation guide
+Compare four ways to fix the handoff
+Use the same returned job to test each option. Ask someone who normally receives these records to decide whether the proposed change would have given them everything they needed on the first attempt.
+Option
+Suitable when…
+Limitation
+Evidence to look for
+Clarify the manual process
+Staff disagree on who approves extras.
+Someone still chases each decision.
+Two reviewers give different answers on one job.
+Configure an existing tool
+A known field is often missing.
+A filled field can contain the wrong value.
+Making it required prevents the omission in a test.
+Connect existing systems
+Both tools hold the right fields but staff copy them.
+Transfers need monitoring and recovery.
+The same job ID and charges match in both tools.
+Build custom software
+Field evidence must survive offline work and sync later.
+Build and support costs continue beyond launch.
+Device tests show existing tools lose work on recurring offline jobs.
+If technicians regularly lose connectivity on site, walk through a job on an actual device with the connection switched off. Can the technician reopen the draft, attach the signed report and see whether it reached finance after reconnecting? Try the existing app first. If it loses evidence or makes staff enter it again, a custom mobile workflow that stores the job locally and confirms delivery may justify a pilot. Record how often the problem occurs before estimating its value.
+Measure the business result
+Establish three baseline measures for the same job type. Time staff while they handle a job, including follow-up. Use timestamps to measure elapsed time from completion until finance has a reviewable record. For quality, divide the number of distinct jobs finance returns for correction by the number submitted. Keep the same definition and observation period for pilot jobs, including those still waiting at the cutoff. List those open jobs separately so slow cases don’t disappear from the comparison.
+What does recovered capacity look like?
+A report reaching finance a day sooner can remove a day of waiting while saving only a few minutes of labour. To see the difference, consider 200 jobs in a hypothetical month. Before the pilot, each takes six coordinator minutes. That is 200 × 6 = 1,200 minutes, or 20 staff hours.
+After the pilot, all 200 jobs still get a one-minute review. That takes 200 minutes, or 3 hours 20 minutes. Thirty exceptions each need another eight minutes, adding 30 × 8 = 240 minutes, or 4 hours. Together that is 440 minutes, or 7 hours 20 minutes. The coordinator recovers 1,200 − 440 = 760 minutes of capacity, or 12 hours 40 minutes per month.
+Exception handling still accounts for four hours of work each month, even after routine reviews get shorter.
+Those hours could let the coordinator clear a backlog on the same payroll. To claim a cash saving, identify spending that would actually fall, such as paid overtime the business can now cancel. Check whether the service manager or finance picked up extra work during the trial. Moving eight minutes of effort to a different desk changes who bears the cost.
+Before estimating payback, price the initial build or configuration, integration testing and staff training, including time away from regular duties. Then estimate recurring licence, maintenance and support costs. Compare the upfront outlay with the monthly cash benefit after those recurring costs. If there is no positive monthly cash benefit, make the case on other grounds, such as shorter waits for billing review, and agree what improvement would justify the spend.
+Assess one workflow before you automate it.
+Use one recently accepted job and one returned job. Complete the last column with the people who send and receive the work.
+Question
+Illustrative answer
+Our workflow
+What starts the process?
+Technician marks the visit complete.
+Who receives what?
+Finance receives one job with its report and charges.
+What rule releases it?
+Accepted report and agreed charges qualify for review.
+Who owns an exception?
+Service manager decides an unapproved extra.
+What will we measure first?
+Staff minutes per job, time to readiness and percentage returned.
+What can our tools already do?
+Test a required job number and try attaching the signed report offline.
+How will we accept the pilot?
+Verify one receipt, correct routing of an extra and recovery without a duplicate.
+Limitations: When does automation move the problem somewhere else?
+Automation moves the problem downstream when a record passes a check that the receiving team cannot rely on. Watch what staff do after the status changes. A call to double-check every approval or a spreadsheet kept solely to track missing jobs tells you where the process still needs attention.
+People apply different approval rules
+Suppose operations accepts a technician’s note saying the customer agreed to an extra part, but finance expects written authorisation. An automatic transfer would give finance more records to return. Have the operations lead and finance lead settle what counts as approval and who can grant it. Write their decision beside a real example of acceptable evidence, date the rule and name the person who will update it. Test it on the disputed job before changing the app.
+A file passes the check but proves the wrong thing
+The warning sign is a job with every field filled in that finance still sends back. Software can check whether an attachment opens, whether the job number matches a stored reference and whether a recorded approval belongs to that job. A readable file might still be yesterday’s report for the same customer. Show the job number, service date and report together. Give a person responsibility for reviewing an illegible signature or conflicting details and a way to return the job with the reason attached.
+The sending and receiving systems disagree
+A technician sees “complete,” yet finance cannot find the job. Keep the job number with every transfer and record the receiving system’s acknowledgement. Have the coordinator compare completed jobs with receipts and investigate missing ones. If a receipt is lost, check the destination for the job number before retrying. Configure repeat deliveries to update or recognise the existing record, and give the coordinator ownership until the two records agree.
+Ownership continues after launch. Assign someone to maintain the connection, revise rules and help staff recover stalled jobs. For a team handling only a few jobs a month, an inexpensive required-field change might resolve nearly every return. Defer the custom build if a coordinator can handle the remaining exceptions comfortably. Keep a record of those cases so a later decision can use actual volume and effort.
+How Eldotz would handle it: From workflow review to a measurable pilot
+We’re a startup focused on B2B mobile apps and workflow automation. We’d begin by asking the coordinator to show us the last job finance accepted immediately and the last one it returned. We’d map what changed hands, what someone checked and where the job waited. You’d receive a short workflow map and a baseline you could verify against your own records.
+We’d then run both jobs through your current tools with the people doing the work. You’d get a recommendation showing which built-in settings cover the rule and which gaps remain. If a setting solves the problem, we’d show you how to test it. If the gap is between field capture and finance review, we’d propose a pilot for one standard job type with the following acceptance checks.
+What would staff test before relying on the pilot?
+Complete job. Submit an accepted report and agreed charges. Finance should see one reviewable record with the correct evidence attached. The coordinator should be able to find its receipt.
+Unapproved charge. Submit an extra part without approval. The service manager should receive the job with the amount and supporting evidence. It should reach finance only after the charge is approved or corrected and the rule is satisfied.
+Interrupted transfer. Interrupt delivery and retry the same job. The coordinator should see the failure, recover the transfer and confirm exactly one record in finance. During the trial, staff could keep using the current route for other jobs. For a blocked pilot job, the coordinator could check for a receipt, switch it to manual handling and disable further automatic retries.
+You’d receive the test results and a comparison of staff minutes, waiting time and returned jobs against the baseline. We’d expand if agreed targets were met and staff could recover failures reliably. If reviews were quicker but more reports came back, we’d adjust the evidence check and retest. We’d stop if the pilot shifted effort to finance or the benefit could not cover ownership costs.
+What to ask before buying automation
+This week, sit with the person receiving a recurring handoff and ask, “What makes you send this back?” Have them open the last example. If finance and the coordinator give different answers about an extra charge, agree on the rule first. If both know the rule and a field was simply left empty, test the setting in the tool already on the technician’s phone. If the evidence is complete on site but repeatedly gets lost on its way to finance, you have a specific gap to take into a custom software discussion.
+If you’d like to talk it through with Eldotz, share the process you want to improve, the tools involved and one exception your team handles manually. A few sentences about the last job that got stuck are enough to start.

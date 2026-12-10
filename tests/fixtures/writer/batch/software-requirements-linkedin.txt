@@ -1,0 +1,17 @@
+Software Development Requirements Checklist for Business Owners
+If someone edits a purchase request after it’s approved, does the approval still count? One developer might assume it does. Another might include a second review and a payment hold. If their quotes came back at different prices, what would you ask each supplier to explain?
+Key factors
+Before requesting a mobile app or workflow automation quote, bring these five questions to the meeting:
+What should improve, and how will we measure it? For example, count how many times finance calls a manager to confirm an amount.
+Who does the work, who approves it, and who can change the rules?
+How does a routine request move from start to finish? What happens if someone changes it?
+What must staff be able to do on launch day, and what can wait?
+What could a user demonstrate that would convince us the work is complete?
+Limitations
+A checklist can miss a step someone takes from habit. Ask a colleague to show you the last request they sent back. What caught their eye?
+It can also hide an untested assumption. If approved requests need to reach finance automatically, identify who can confirm access and show a sample request arriving in the finance system.
+How Eldotz would handle it
+We’d trace one ordinary request and one exception with the people who do the work. Then we’d ask you to decide what happens when an approved amount increases.
+If you require fresh approval, we’d agree on a test. After the edit, the original decision stays visible, the revised request returns to the approver, and payment waits for fresh approval.
+You’d have a first-release scope you can share with suppliers, a requirement your staff can test, and a list of open questions that could change the price.
+Planning a project or comparing two quotes? Message Eldotz here on LinkedIn with the workflow you want to improve, who uses it, and the one requirement you’re unsure how to define. A few lines are enough to start.

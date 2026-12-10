@@ -1,0 +1,13 @@
+How to Build Scalable Software Architecture for Startups.
+Could your app handle 600 orders tomorrow? The answer changes if they all arrive in ten minutes. In this example, 600 orders spread evenly across eight hours average 1.25 per minute. Across ten minutes, they average 60 per minute. The daily total alone tells a founder little about which test to run before signing a larger customer.
+Key factors
+Decide what must keep working during the peak. Can staff still enter ordinary orders while a customer imports a large file?
+Define what “complete” means to dispatch staff. “File received” confirms the upload. “Orders ready for dispatch” means staff can act.
+Find where work waits. A slow database query, an overloaded application and a delayed carrier service need different fixes. If a trace shows that a stock lookup takes most of the time, test a faster lookup first.
+Limitations
+An upload can return a confirmation in seconds while orders sit unfinished past the dispatch deadline. Track the age of the oldest unfinished order. It shows how long someone has already waited, even when newer orders go through quickly.
+Adding application capacity can raise the bill while the same slow database or carrier service still determines when staff can dispatch orders.
+How Eldotz would handle it
+We’d agree on the dispatch deadline with the customer, measure the current workflow, then run a representative import alongside normal order entry. We’d check that staff can keep working, match every accepted order to a recorded outcome, and verify that validated orders are ready on time.
+You’d see order-entry times, unfinished or failed orders, and where delays occurred. If the current design meets the target with room to spare, we’d recommend keeping it. If one step consistently holds up dispatch, we’d test a change there. If the cause remains unclear, we’d investigate before proposing a redesign.
+Take this question into your design review. “When your busiest customer does their busiest task, what must still work for everyone else?”

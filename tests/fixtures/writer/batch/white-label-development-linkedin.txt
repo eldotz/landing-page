@@ -1,0 +1,13 @@
+“If the portal goes down on Monday, do we call you?”
+Imagine your client asking that at the proposal meeting. In a white-label project, your agency sells the build under its own brand, and a development partner delivers the agreed technical work. The client needs to know who’ll pick up the phone after launch.
+Key factors
+Before you quote, settle three questions. What can the client test before accepting the work? Who can approve a change to scope or price? What remains from the fee after you pay the partner and cover your team’s time?
+Take a hypothetical $30,000 fee. Deduct an $18,000 partner estimate and $5,000 for account management, testing and coordination. That leaves $7,000 before overhead and taxes. If your agency absorbs $3,000 in extra revisions, the amount remaining drops to $4,000.
+Limitations
+Check the support language in both proposals. If yours promises weekend coverage and the partner has agreed to weekdays, who can investigate on Saturday?
+Your name on the portal also leaves a maintenance question open. Before launch, confirm your rights to modify the code. Have an authorised developer sign in to the hosting account and verify they can deploy an approved fix.
+How Eldotz would handle it
+We’d take one customer journey from your design brief and turn it into a test. Can a customer open their own file? If the agency revokes permission, does the saved link stop working?
+Before you quote, we’d give your account director the unresolved questions, including who can revoke access and how quickly that change must take effect. During delivery, we’d demonstrate the journey and let your team repeat it with a test account. Before handover, we’d agree who investigates a problem and who keeps the client updated.
+Before sending the proposal, ask your account manager to answer Monday’s call. Can they explain who responds, who fixes the issue and which costs are covered?
+Reviewing a live proposal? Contact Eldotz with what your client wants to build, what your agency wants to manage and where you need development support. You can leave out the client’s name.

@@ -1,0 +1,63 @@
+How to Build Scalable Software Architecture for Startups
+What has to scale first?
+Imagine a founder deciding whether to sign the next customer for an order-management app. The app works well throughout the day, but this customer plans to import hundreds of orders just before dispatch. Can the platform handle another account? Scalable software architecture is the way a team organises a product so it can handle more of a particular kind of work while customers can still finish the tasks they depend on.
+For the technical lead, the question is whether the app can absorb that burst, keep ordinary orders moving and show dispatch staff what still needs processing. “More users” leaves all three outcomes open. A useful target names the work, when it arrives, when it must finish and who bears the cost of a delay. A late sales report might wait until tomorrow. A late dispatch list can leave paid orders in the warehouse overnight.
+Key factors in designing for the next stage of growth
+Define the workload you expect at the busiest moment
+Registered users tell you how many people have accounts. Simultaneous activity tells you how many are doing something at the same time. Transactions per second describe a rate of work. Agree on what counts as a transaction before using the figure in a budget discussion. One file upload can generate hundreds of order validations and thousands of database operations.
+Consider two illustrative arrival patterns. Spread evenly over eight hours, 600 orders average 600 ÷ 480 = 1.25 orders per minute. Spread over ten minutes, the same 600 average 60 per minute during that window. That is 48 times the arrival rate with exactly the same daily volume. An average arrival rate alone cannot establish capacity. It says nothing about how quickly orders finish, or whether several large files land together.
+Ask the customer for a representative file and its likely arrival window. Replay that pattern while someone enters ordinary orders, then keep measuring until the last record reaches a final state. A test that spreads the work across a day could approve a launch that misses the only ten minutes the buyer cares about.
+Choose a structure the team can operate
+A modular monolith is one deployable application with clear internal boundaries. Orders, billing and notifications can each own their rules while shipping together. For a small team, a single release and a single place to trace a failed request can keep support affordable. Start by checking whether the import already has a clear boundary. Can the team change how it validates a row without changing how billing calculates a charge?
+When should a startup use microservices? Consider separating one component when measurements show that it needs to scale independently and someone can own it in production. Suppose import processing uses up the application’s computing capacity for ten minutes while billing stays quiet. First run the import code in a separately sized worker, a process that takes jobs in the background. That pilot can test the benefit of isolation while the code still ships from one project.
+A separately deployed service adds a release to coordinate, a network call or message to monitor, and a failure that support must trace across components. Ask who will roll back an incompatible change during dispatch. If the projected savings or customer benefit cannot cover that work, a user-count milestone alone gives the founder little reason to fund a split. Microservices architecture
+Match the intervention to the bottleneck
+To find which part of the app needs to scale, follow one slow order from arrival to completion. Record when each step starts and finishes, then compare several slow orders with ordinary ones from the same window. The longest wait and the resource busy during that wait give the team a hypothesis it can test.
+If a stock lookup dominates the trace, inspect its query plan, the database’s account of how it finds matching rows. A lookup that repeatedly scans a large table for one order reference is a candidate for an index, a structure that helps locate matching records. Compare the original and revised lookup on a realistically sized table, including the time to write new orders. An index on the reference will do little for a request waiting on a carrier. PostgreSQL guide to query plans
+If requests wait for an application process while its processors are busy and database calls stay short, try one additional application instance under the same burst. Look for shorter waits at order entry. If both instances are waiting for a connection to the same busy database, an extra instance may simply add another line of requests at that database.
+If traces instead show time spent waiting for a carrier, check its response times and request limits. Put a deferrable carrier call in a background queue, a durable list of work a worker can pick up later. This can free the order-entry screen while the call finishes. It cannot make the carrier process requests faster. If carrier approval is required before dispatch, its delay still counts against the deadline. Queue-based load leveling
+Choose a pilot from the delay observed during the burst. If two waits look significant, time each one separately.
+Decide what staff can do while work is pending
+“File received” should mean the app has safely stored the submission and can retrieve it by its reference. Staff can leave the upload screen at that point. “Order validated” means the row has passed the agreed checks, such as matching a product and a delivery address. Staff can now review exceptions without resending the entire file. Neither status authorises a warehouse pick if stock allocation or carrier approval is still outstanding.
+“Order ready for dispatch” should appear only after every prerequisite for releasing that order has succeeded and the result has been recorded. A courtesy email can follow later. Ask the developer to walk through what a dispatcher sees if the carrier stops responding halfway through a batch. The answer should account for the ready orders, the pending ones and the records someone needs to correct.
+Agree on which work can follow acknowledgement and where staff can verify that an order is ready.
+Plan for your next growth event
+Use the illustrative answers to agree on a test with the people who own the workflow and its budget.
+Question
+Illustrative answer
+Our product
+Critical customer task
+Release valid orders for dispatch.
+Expected peak workload
+600 orders in ten minutes alongside routine entry.
+Completion deadline
+Ready by 16:00 for the last pick list.
+Acceptable delay
+Routine entry confirmed within two seconds.
+Signal to monitor
+Age of oldest pending order.
+Cost constraint
+Up to $50 extra per peak month.
+Review trigger
+A second customer schedules an overlapping import.
+Limitations of common scaling changes
+A fast acknowledgement can hide a missed deadline
+An upload screen can respond immediately while the warehouse waits for usable orders. A green “service online” indicator tells a dispatcher little about a file accepted before lunch. Track the age of the oldest unprocessed order from acceptance, including work a worker has claimed but has yet to finish. Compare its age and the work still ahead with the time left before dispatch. A small backlog containing one repeatedly failing order deserves attention even when newer orders move quickly.
+Review question: How would staff find the oldest pending order early enough to act before the cutoff?
+A retry can create a second order
+Suppose the app saves an order, then loses the connection before the customer receives confirmation. Retrying looks reasonable to the customer. To the warehouse, a second pick ticket looks like another sale. Give the order a stable transaction identifier, such as the customer account plus its unique source order ID, and reuse it on each attempt. Check that identifier when saving. Enforce uniqueness in the same database operation so two simultaneous attempts cannot both pass a separate preliminary check.
+On a repeat submission, return the stored result for the same details. Flag changed details under the same identifier for review. Test by dropping the confirmation after a successful save and replaying the row. Amazon Builders’ Library on safe retries
+Review question: What will the dispatcher see if the customer sends the same order twice?
+More capacity can raise the cost of each completed order
+Extra application instances may send queries to a shared database faster than it can answer them, or push a carrier over its request limit. For each test, divide the attributable operating cost over the full run, including the time to clear the backlog, by the number of distinct orders successfully completed. Compare that figure alongside completion time and failure counts for the same mix of orders. Paying for faster intake buys little if the last truck still leaves late.
+Review question: At the proposed spend, how many distinct orders finish by cutoff, and what does each successful order cost?
+How Eldotz would test one growth assumption before redesigning
+At Eldotz, we’re a startup focused on B2B mobile apps and workflow automation. We’d start with the dispatch supervisor and founder agreeing on one customer-visible target for the next launch. The customer’s dispatch owner would set the cutoff based on when staff need the pick list. The founder would agree on the operating budget and the longest acceptable wait for someone entering a routine order during the import.
+We’d trace the workflow with the technical team, following one valid row and one rejected row all the way to the screen staff use. Then we’d establish a baseline using representative file sizes, order histories and validation failures. We’d replay the import burst alongside ordinary activity, recording timestamps at each handoff. We’d repeat the same run with the smallest plausible change, keeping the data, arrival pattern and external-service behaviour comparable.
+What would count as a pass?
+During the agreed burst, staff can still enter ordinary orders within their agreed wait. Each accepted import has a reference and every input row has an outcome. Staff can find failed records and see the reason. Every validated order becomes ready before the customer’s deadline. We’d verify this by reconciling input identifiers against stored outcomes, checking readiness timestamps against the cutoff and having a dispatcher review the exception screen.
+The client would receive a map of the critical workflow, the baseline and pilot results, an estimate of operating costs, and a recommendation to retain, improve or revisit the design. If the existing app passes repeated representative runs, including an agreed margin above the expected peak, at an acceptable cost, we’d recommend keeping it. We’d record what would reopen that decision, such as another customer moving its upload into the same dispatch window.
+What should a founder ask before approving a rebuild?
+If the import finishes on time but routine entry slows, fund an investigation into what the two paths share. Isolate import processing for one run and check whether the people taking orders regain their usual response time. If entry stays quick while background work falls behind, follow the oldest pending order through the worker and carrier. That evidence can justify spending on processing capacity or renegotiating a carrier limit. A faster upload screen would leave the dispatch decision untouched.
+Take one question to your next product meeting: “When our busiest customer does their busiest task, what must still work for everyone else?”
+If you’d like to discuss it with Eldotz, share what your product does, the growth event you’re preparing for and the workflow you’re least confident will hold up.

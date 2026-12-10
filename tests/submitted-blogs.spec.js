@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { test, expect } from "@playwright/test";
 import { getPost } from "../src/data/blog.js";
 
-const batches = await Promise.all(["05-10", "11-17"].map(async (range) =>
+const batches = await Promise.all(["05-10", "11-17", "18-21"].map(async (range) =>
   JSON.parse(await readFile(new URL(`../docs/social/batch-${range}.json`, import.meta.url), "utf8")),
 ));
 const topics = batches.flat();
@@ -94,8 +94,20 @@ for (const topic of topics) {
   });
 }
 
+test("the editable requirements checklist downloads from the article", async ({ page }) => {
+  await page.goto("/blog/software-development-requirements-checklist-for-business-owners");
+  const download = page.waitForEvent("download");
+  await page.getByRole("link", { name: "Download the editable checklist (CSV)" }).click();
+  const file = await download;
+  expect(file.suggestedFilename()).toBe("software-development-requirements-checklist.csv");
+  const csv = await readFile(await file.path(), "utf8");
+  expect(csv.split("\n").filter(Boolean)).toHaveLength(11);
+  expect(csv).toContain("Question to answer,What a useful answer contains,Our answer");
+  expect(csv).toContain("What would convince us it works?");
+});
+
 test("social packs use writer copy and stay within LinkedIn and X limits", async () => {
-  expect(batches.map((batch) => batch.length)).toEqual([6, 7]);
+  expect(batches.map((batch) => batch.length)).toEqual([6, 7, 4]);
   for (const topic of topics) {
     const post = getPost(topic.slug);
     const version = topic.source.blog === topic.source.linkedin ? "blog" : "linkedin";

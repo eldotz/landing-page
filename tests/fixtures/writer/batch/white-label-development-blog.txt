@@ -1,0 +1,80 @@
+White-Label Software Development: A Guide for Digital Agencies
+Your client wants a portal. What are you agreeing to deliver?
+Imagine your agency has designed a client portal. At the proposal meeting, the client asks, “If one of our customers sees the wrong document after launch, whom do we call?” White-label software development means your agency commissions a development partner to build custom software that you deliver to the end client under your brand. Licensing an existing portal and rebranding it is a different purchase. In a custom build, the agreements determine who speaks to the client, how you disclose the partner, who owns the work and who supports it.
+The portal design may already have the client’s approval. What the client is buying now includes decisions nobody had to make to approve a screen. Someone must decide which customer can see a file, demonstrate that the restriction works and answer the phone if it fails. Take on the build when you can name those people and afford the time your own team will spend alongside them.
+Key factors: What should an agency agree before it quotes?
+Route
+Day-to-day lead
+Agency capability
+Good fit when…
+White-label delivery
+Partner runs the build. Agency leads the client.
+Specify, test and stand behind delivery.
+Client wants one accountable agency.
+Disclosed co-delivery
+Named leads share the plan and meet the client.
+Agree speaking roles and resolve competing priorities.
+Client needs direct technical discussions.
+Staff augmentation
+Agency directs partner staff on its own team.
+Own the backlog, technical decisions and release.
+Delivery leadership exists but capacity is short.
+Referral
+Referred provider contracts with the client and runs delivery.
+Explain the transition and any remaining agency role.
+Agency lacks a technical lead and cannot verify the build.
+Choose the route by asking who can answer a delivery question on an ordinary Tuesday. If the client calls your account director, can they find the latest demonstration, explain what passed and get a technical decision without guessing? If your team already has an engineering lead who can direct developers every day, buying additional staff time may be enough. If your strength is design and the client needs daily engineering advice, a joint proposal can make both teams’ responsibilities clear from the first meeting.
+What exactly is being priced?
+Price the behaviour the client will accept. “Build the approved portal design” gives a partner something to look at, but little basis for estimating what happens behind the download button. Who uploads a replacement statement? Does the old one stay available? Can a customer open a previously saved link after the account manager withdraws access? Two partners could quote the same screens and have different answers to every question.
+Write one check together. “Given that customer A can open a statement, when the agency revokes access, opening its saved portal link again must return an access-denied message and must not display the file.” Specify that the check covers a fresh request to the portal. A copy the customer previously downloaded is outside that test. Record who will run the check, which accounts they will use and what evidence the client expects at sign-off.
+Who can decide, promise and approve changes?
+Give the account manager authority to receive requests and one named client representative authority to approve price and timing. Suppose the client now wants customers to retain earlier versions of a statement. The account manager records the request and sends it to the partner, who identifies the extra storage, permission checks and tests. The partner returns a cost and schedule impact to the agency. Only then can the account manager offer the client a date and ask for written approval.
+Follow steps 1–8 across the three lanes. The agency takes assessed terms back to the client before the partner starts the change.
+What does the agency actually earn?
+Start with the fee and deduct everything it takes your team and your partner to deliver the agreed work. In this illustrative estimate, the client pays $30,000. The partner estimates $18,000 for the build. The agency budgets $5,000 internally for account management, testing and coordination. That leaves $7,000 before general overhead and taxes, or about 23.3% of the fee ($7,000 ÷ $30,000).
+Now suppose the account manager agrees to the version-history change without increasing the client fee. If the agency absorbs another $3,000 of revisions, $4,000 remains, or about 13.3% of the same fee. The client sees the same invoice. The agency has used nearly half the amount it expected to have left. These figures illustrate one decision on one project. They are neither an industry benchmark nor an Eldotz quote.
+The $3,000 revision comes out of the agency’s share. The partner estimate, planned internal cost and total client fee stay the same.
+Before sending a proposal, ask the delivery lead to estimate time for preparing demonstrations, collecting feedback, checking fixes and coordinating launch. Include any hosting, licence or support costs the agency has promised to cover. Decide which revisions the fee includes and how the client can authorise further work. Then the account manager can give a useful answer when the client asks for “just one more version.”
+What must the agency possess at handover?
+Have an authorised agency developer open the source repository, locate the released version and follow the deployment instructions in a test environment. Confirm who controls hosting, billing and, for mobile work, the app-store accounts. Collect the third-party licence list, acceptance test evidence, open issues and the name of the support owner. Do this while the partner is available. A shared folder of instructions is small comfort when the only person able to approve a deployment is away.
+Before we put our agency’s name on the proposal.
+Complete the last column with the development partner. Use names or roles, record the agreed decision and point to the document where both teams can find it.
+Decision
+What a clear answer includes
+Our agreement
+Client contact
+Account lead, backup and agreed partner disclosure.
+Technical questions
+Who can clarify permissions and where answers are logged.
+Scope changes
+Impact estimate, client approver and written authority to proceed.
+Acceptance checks
+Test accounts, expected outcomes, evidence and sign-off owner.
+Account ownership
+Repository, hosting and app-store owners, with verified access.
+Delivery and maintenance rights
+Terms for custom code, reusable components and third-party licences.
+Launch approval
+Who reviews open issues and authorises release.
+Post-launch support
+Intake owner, investigator, cover hours, costs and client updates.
+Limitations: Where can a white-label arrangement break down?
+A clear design request can hide a permission change
+The warning sign is a revised screen with no corresponding update to the access rules. An account manager might accurately relay “add a shared folder” while missing that two customers would now see the same files. The partner could implement the screen exactly as requested and leave the agency defending a result the client never intended. Ask, “When a design change affects customer data, how does our developer get an answer from the person who owns that decision?” Agree on a technical clarification call or a written question the agency can route and track.
+The client buys support the partner hasn’t agreed to provide
+Read the launch paragraph in both proposals side by side. If the client expects evening cover and the partner has offered daytime support, the agency could be taking incident calls for hours before anyone can investigate. Ask, “Who can acknowledge, investigate and authorise a fix during each hour we’ve promised?” Reconcile time zones, cover, escalation contacts and the cost of that cover before signature. If the client requires daily access to technical decision-makers and neither team can arrange it, propose disclosed co-delivery or refer the work.
+Who owns the source code?
+Look to the agreed rights for each part of the build. A client asking for all source code while the partner’s estimate mentions a reusable component is an early warning: the agency may be promising rights it hasn’t secured. Ask, “What can we deliver to this client, and what can its next developer maintain?” Record the treatment of custom code, the partner’s existing libraries and third-party components. For example, the MIT License requires its copyright and permission notices to accompany copies or substantial portions of the software. Open Source Initiative, MIT License
+Settle subcontracting permission and any disclosure requirements in the client agreement. Agree with the partner who may see confidential information and whether either party may name the client or show the portal in a portfolio. Brand placement answers none of those questions. If the client’s requested rights and the partner’s terms conflict, resolve the difference before offering the work.
+One person holds the only working route to release
+Watch for demonstrations that always run from the same developer’s laptop. Could another authorised developer use the handover materials to deploy an approved change? Run that test before launch with someone who did not write the instructions. A failure can pinpoint an undocumented build step, a personal account or a missing permission. Give the partner the exact step that failed and repeat the test after correction. Otherwise an ordinary absence could leave the agency unable to deliver an urgent fix.
+How Eldotz would handle it: From agency brief to client handover
+We’re a startup focused on B2B mobile apps and workflow automation. For a prospective agency partnership, we’d start with the portal brief and one representative journey: a staff member uploads a statement, the intended customer reads it and the agency later withdraws access. We’d return a list of scope assumptions, questions for the client and anything we’d test before giving a reliable estimate. That might mean checking whether the client’s document store can enforce the withdrawal the design assumes.
+Before development, we’d agree who fields client questions, who can approve extra work and where the account manager can find the latest decision. You’d receive a demonstration plan that pairs each outcome with a check you can perform. We’d also agree what happens if the client changes its mind during a demonstration. Capturing the request there and pricing it separately gives the client room to explore an idea without accidentally committing either team to build it.
+During delivery, we’d give the account manager two test customer accounts and a sample statement. You could open it as the intended customer, verify that the second customer cannot see it, then revoke the first customer’s access and try the saved link again. We’d record the outcome against the agreed check and show any outstanding issue alongside it. You could then explain exactly what the client has seen and what still needs a decision.
+Who supports the client after launch?
+Before handover, we’d review account access, deployment notes, test evidence, unresolved issues and the support route with you. We’d walk through the opening question together. In one possible arrangement, the client reports the wrong document to the agency’s named support contact. That person records the affected account and document reference through the agreed confidential channel. The named technical lead investigates, and the agency contact owns client updates through resolution. You’d leave with the contacts, cover arrangements and escalation route you could share with the client.
+We’d ask the account manager to rehearse the first reply using those details. Can they tell the client who has the report, how to reach the agency if the impact widens and when to expect the next update under the agreed cover? If the answer relies on a developer checking a personal inbox, the support route needs another pass before handover.
+Can your agency stand behind the delivery?
+At your next proposal review, ask, “If the client requests a change on Friday and reports a problem on Monday, can we explain who decides, who acts, and who pays?” If Friday’s answer depends on goodwill, clarify change approval and pricing. If Monday’s depends on who happens to be online, settle support ownership and access. The account manager should be able to give both answers from the same agreements the delivery team uses.
+If you’d like to talk it through, contact Eldotz with what your client wants to build, which responsibilities you want to retain and where you need development support. A short description in your own words is enough. You can leave out the client’s identity and confidential materials.

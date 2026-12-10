@@ -1,0 +1,202 @@
+[
+  {
+    "key": "scalable-architecture",
+    "number": 18,
+    "slug": "how-to-build-scalable-software-architecture-for-startups",
+    "title": "How to Build Scalable Software Architecture for Startups",
+    "url": "https://eldotz.com/blog/how-to-build-scalable-software-architecture-for-startups",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1kzVQrc2WrOUCpgrTfO6YZh1UsP6YZtn6iHk6tvXi5f8/edit",
+      "linkedin": "https://docs.google.com/document/d/1glFd5nNhtn4BpKNZ9tgpA0OzLrncqjlfNqwsfegjdOk/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "How to Build Scalable Software Architecture for Startups.\n\nCould your app handle 600 orders tomorrow? The answer changes if they all arrive in ten minutes. In this example, 600 orders spread evenly across eight hours average 1.25 per minute. Across ten minutes, they average 60 per minute. The daily total alone tells a founder little about which test to run before signing a larger customer.\n\nKey factors\n\n• Decide what must keep working during the peak. Can staff still enter ordinary orders while a customer imports a large file?\n\n• Define what “complete” means to dispatch staff. “File received” confirms the upload. “Orders ready for dispatch” means staff can act.\n\n• Find where work waits. A slow database query, an overloaded application and a delayed carrier service need different fixes. If a trace shows that a stock lookup takes most of the time, test a faster lookup first.\n\nLimitations\n\nAn upload can return a confirmation in seconds while orders sit unfinished past the dispatch deadline. Track the age of the oldest unfinished order. It shows how long someone has already waited, even when newer orders go through quickly.\n\nAdding application capacity can raise the bill while the same slow database or carrier service still determines when staff can dispatch orders.\n\nHow Eldotz would handle it\n\nWe’d agree on the dispatch deadline with the customer, measure the current workflow, then run a representative import alongside normal order entry. We’d check that staff can keep working, match every accepted order to a recorded outcome, and verify that validated orders are ready on time.\n\nYou’d see order-entry times, unfinished or failed orders, and where delays occurred. If the current design meets the target with room to spare, we’d recommend keeping it. If one step consistently holds up dispatch, we’d test a change there. If the cause remains unclear, we’d investigate before proposing a redesign.\n\nTake this question into your design review. “When your busiest customer does their busiest task, what must still work for everyone else?”\n\nRead the full article:\nhttps://eldotz.com/blog/how-to-build-scalable-software-architecture-for-startups\n\n#SoftwareArchitecture #Scalability #SoftwareEngineering #StartupFounders #Eldotz",
+    "xPost": "Could your app handle 600 orders tomorrow?\n\nTake this question into your design review. “When your busiest customer does their busiest task, what must still work for everyone else?”\n\nhttps://eldotz.com/blog/how-to-build-scalable-software-architecture-for-startups\n\n#SoftwareArchitecture #Scalability",
+    "linkedinCharacters": 2245,
+    "xWeightedCharacters": 242,
+    "cover": {
+      "src": "/images/blog/scalable-architecture/linkedin-01.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Illustrative comparison: 600 orders average 1.25 per minute over eight hours, or 60 per minute over ten minutes."
+    },
+    "headline": [
+      "Scalable software",
+      "architecture",
+      "for startups"
+    ],
+    "headlineFont": 57,
+    "hashtags": {
+      "linkedin": [
+        "#SoftwareArchitecture",
+        "#Scalability",
+        "#SoftwareEngineering",
+        "#StartupFounders",
+        "#Eldotz"
+      ],
+      "x": [
+        "#SoftwareArchitecture",
+        "#Scalability"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "architecture-blog-1.png",
+        "architecture-blog-2.png"
+      ],
+      "linkedin": [
+        "architecture-linkedin-1.png"
+      ]
+    }
+  },
+  {
+    "key": "software-requirements",
+    "number": 19,
+    "slug": "software-development-requirements-checklist-for-business-owners",
+    "title": "Software Development Requirements Checklist for Business Owners",
+    "url": "https://eldotz.com/blog/software-development-requirements-checklist-for-business-owners",
+    "source": {
+      "blog": "https://docs.google.com/document/d/14ue002BbxNg-k3LIrPlPEWp7FtbUbsQObjzhS3rHLJw/edit",
+      "linkedin": "https://docs.google.com/document/d/1pUXkz9kspGdtCcjaRn5UjGFmbJe6Ycrs48lwYhxxz8U/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Software Development Requirements Checklist for Business Owners\n\nIf someone edits a purchase request after it’s approved, does the approval still count? One developer might assume it does. Another might include a second review and a payment hold. If their quotes came back at different prices, what would you ask each supplier to explain?\n\nKey factors\n\nBefore requesting a mobile app or workflow automation quote, bring these five questions to the meeting:\n\n• What should improve, and how will we measure it? For example, count how many times finance calls a manager to confirm an amount.\n\n• Who does the work, who approves it, and who can change the rules?\n\n• How does a routine request move from start to finish? What happens if someone changes it?\n\n• What must staff be able to do on launch day, and what can wait?\n\n• What could a user demonstrate that would convince us the work is complete?\n\nLimitations\n\nA checklist can miss a step someone takes from habit. Ask a colleague to show you the last request they sent back. What caught their eye?\n\nIt can also hide an untested assumption. If approved requests need to reach finance automatically, identify who can confirm access and show a sample request arriving in the finance system.\n\nHow Eldotz would handle it\n\nWe’d trace one ordinary request and one exception with the people who do the work. Then we’d ask you to decide what happens when an approved amount increases.\n\nIf you require fresh approval, we’d agree on a test. After the edit, the original decision stays visible, the revised request returns to the approver, and payment waits for fresh approval.\n\nYou’d have a first-release scope you can share with suppliers, a requirement your staff can test, and a list of open questions that could change the price.\n\nPlanning a project or comparing two quotes? Message Eldotz here on LinkedIn with the workflow you want to improve, who uses it, and the one requirement you’re unsure how to define. A few lines are enough to start.\n\nRead the full article:\nhttps://eldotz.com/blog/software-development-requirements-checklist-for-business-owners\n\n#SoftwareRequirements #BusinessAnalysis #ProjectScoping #SoftwareDevelopment #Eldotz",
+    "xPost": "If someone edits a purchase request after it’s approved, does the approval still count?\n\nWhat could a user demonstrate that would convince us the work is complete?\n\nhttps://eldotz.com/blog/software-development-requirements-checklist-for-business-owners\n\n#SoftwareRequirements #ProjectScoping",
+    "linkedinCharacters": 2185,
+    "xWeightedCharacters": 227,
+    "cover": {
+      "src": "/images/blog/software-requirements/linkedin-01.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Five checklist areas: measurable outcome, roles, workflow and exceptions, launch scope, and an observable acceptance check. Download the editable checklist on the Eldotz website."
+    },
+    "headline": [
+      "Software development",
+      "requirements",
+      "checklist"
+    ],
+    "headlineFont": 50,
+    "hashtags": {
+      "linkedin": [
+        "#SoftwareRequirements",
+        "#BusinessAnalysis",
+        "#ProjectScoping",
+        "#SoftwareDevelopment",
+        "#Eldotz"
+      ],
+      "x": [
+        "#SoftwareRequirements",
+        "#ProjectScoping"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "requirements-blog-1.png",
+        "requirements-blog-2.png"
+      ],
+      "linkedin": [
+        "requirements-linkedin-1.png"
+      ]
+    }
+  },
+  {
+    "key": "white-label-development",
+    "number": 20,
+    "slug": "white-label-software-development-for-digital-agencies",
+    "title": "White-Label Software Development: A Guide for Digital Agencies",
+    "url": "https://eldotz.com/blog/white-label-software-development-for-digital-agencies",
+    "source": {
+      "blog": "https://docs.google.com/document/d/1JFXAT7YY1ppfpKUxEyXmWbQ8TByVta_CMtT0mY26ZqU/edit",
+      "linkedin": "https://docs.google.com/document/d/1dl6d0fWCJQoSJws_pPpPXLsYLXDaqUuJ1Ye2WPsT64Y/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "White-Label Software Development: A Guide for Digital Agencies\n\n“If the portal goes down on Monday, do we call you?”\n\nImagine your client asking that at the proposal meeting. In a white-label project, your agency sells the build under its own brand, and a development partner delivers the agreed technical work. The client needs to know who’ll pick up the phone after launch.\n\nKey factors\n\nBefore you quote, settle three questions. What can the client test before accepting the work? Who can approve a change to scope or price? What remains from the fee after you pay the partner and cover your team’s time?\n\nTake a hypothetical $30,000 fee. Deduct an $18,000 partner estimate and $5,000 for account management, testing and coordination. That leaves $7,000 before overhead and taxes. If your agency absorbs $3,000 in extra revisions, the amount remaining drops to $4,000.\n\nLimitations\n\nCheck the support language in both proposals. If yours promises weekend coverage and the partner has agreed to weekdays, who can investigate on Saturday?\n\nYour name on the portal also leaves a maintenance question open. Before launch, confirm your rights to modify the code. Have an authorised developer sign in to the hosting account and verify they can deploy an approved fix.\n\nHow Eldotz would handle it\n\nWe’d take one customer journey from your design brief and turn it into a test. Can a customer open their own file? If the agency revokes permission, does the saved link stop working?\n\nBefore you quote, we’d give your account director the unresolved questions, including who can revoke access and how quickly that change must take effect. During delivery, we’d demonstrate the journey and let your team repeat it with a test account. Before handover, we’d agree who investigates a problem and who keeps the client updated.\n\nBefore sending the proposal, ask your account manager to answer Monday’s call. Can they explain who responds, who fixes the issue and which costs are covered?\n\nReviewing a live proposal? Contact Eldotz with what your client wants to build, what your agency wants to manage and where you need development support. You can leave out the client’s name.\n\nRead the full article:\nhttps://eldotz.com/blog/white-label-software-development-for-digital-agencies\n\n#WhiteLabelDevelopment #DigitalAgencies #SoftwareDevelopment #AgencyPartnerships #Eldotz",
+    "xPost": "“If the portal goes down on Monday, do we call you?”\n\nCheck the support language in both proposals. If yours promises weekend coverage and the partner has agreed to weekdays, who can investigate on Saturday?\n\nhttps://eldotz.com/blog/white-label-software-development-for-digital-agencies\n\n#WhiteLabelDevelopment #DigitalAgencies",
+    "linkedinCharacters": 2358,
+    "xWeightedCharacters": 273,
+    "cover": {
+      "src": "/images/blog/white-label-development/linkedin-01.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Before quoting a white-label build, agree who approves changes, what proves the work is ready, and who supports the client after launch."
+    },
+    "headline": [
+      "White-label",
+      "software development",
+      "for digital agencies"
+    ],
+    "headlineFont": 50,
+    "hashtags": {
+      "linkedin": [
+        "#WhiteLabelDevelopment",
+        "#DigitalAgencies",
+        "#SoftwareDevelopment",
+        "#AgencyPartnerships",
+        "#Eldotz"
+      ],
+      "x": [
+        "#WhiteLabelDevelopment",
+        "#DigitalAgencies"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "white-label-blog-1.png",
+        "white-label-blog-2.png"
+      ],
+      "linkedin": [
+        "white-label-linkedin-1.png"
+      ]
+    }
+  },
+  {
+    "key": "business-process-automation",
+    "number": 21,
+    "slug": "business-process-automation-with-custom-software",
+    "title": "Business Process Automation: How Custom Software Improves Efficiency",
+    "url": "https://eldotz.com/blog/business-process-automation-with-custom-software",
+    "source": {
+      "blog": "https://docs.google.com/document/d/173B8c5BOiJivr495iBK7senTxm8FIr-Md5ewuXaebVU/edit",
+      "linkedin": "https://docs.google.com/document/d/1wuQaxG5Y7SMbFAWhcJWK7qK-cE0LUGVHGtdylQMiikw/edit",
+      "blogAvailable": true
+    },
+    "linkedinPost": "Business Process Automation: How Custom Software Improves Efficiency\n\nThe technician marks the job complete on Monday. Finance gets everything it needs on Wednesday. Where did those two days go?\n\nIn this hypothetical example, the coordinator spends a few minutes checking the job. The record spends much longer waiting. Two days of delay don’t equal two days of labour.\n\nKey factors\n\nTrace one job. It’s ready for billing when the signed report is attached, the charges are agreed, and finance can review the record. Note when each step happened and how many minutes someone spent on it.\n\nTake an illustrative month. At six coordinator minutes each, 200 jobs take 20 hours. If every job still needs one minute of review and 30 exceptions each need eight extra minutes, the work takes 7 hours 20 minutes. The difference is 12 hours 40 minutes of recovered staff capacity.\n\nLimitations\n\nA required attachment proves a file exists. Someone may still need to open it and check that it’s the correct signed report for this job. If operations and finance disagree about who approves an extra charge, they need to settle that rule before asking software to enforce it.\n\nHow Eldotz would handle it\n\nWe’d ask the coordinator to show us one job finance accepted immediately and one it returned. Comparing them might reveal that both listed an extra charge, but only one showed who approved it.\n\nWe’d first test whether the existing tool can require that approval. If a gap remains between systems, we’d pilot a custom workflow for one job type. Each complete record should reach finance once, exceptions should reach a named reviewer, and failed transfers should be visible to the coordinator. Finance would keep final invoice approval.\n\nWe’d compare staff minutes per job, time until billing readiness, and the percentage of jobs returned for correction with the figures before the pilot.\n\nAsk the person receiving the handoff today, “What makes you send a job back?” To talk it through, contact Eldotz with the handoff you want to improve, the tools involved, and one exception your team handles manually.\n\nRead the full article:\nhttps://eldotz.com/blog/business-process-automation-with-custom-software\n\n#BusinessProcessAutomation #WorkflowAutomation #CustomSoftware #BusinessOperations #Eldotz",
+    "xPost": "The technician marks the job complete on Monday. Finance gets everything it needs on Wednesday. Where did those two days go?\n\nTwo days of delay don’t equal two days of labour.\n\nhttps://eldotz.com/blog/business-process-automation-with-custom-software\n\n#BusinessProcessAutomation #WorkflowAutomation",
+    "linkedinCharacters": 2286,
+    "xWeightedCharacters": 248,
+    "cover": {
+      "src": "/images/blog/business-process-automation/linkedin-01.webp",
+      "width": 1247,
+      "height": 1261,
+      "alt": "Clarify the rule when teams disagree, configure the existing tool when required data goes missing, and pilot a custom workflow when the handoff still breaks."
+    },
+    "headline": [
+      "Business process",
+      "automation with",
+      "custom software"
+    ],
+    "headlineFont": 54,
+    "hashtags": {
+      "linkedin": [
+        "#BusinessProcessAutomation",
+        "#WorkflowAutomation",
+        "#CustomSoftware",
+        "#BusinessOperations",
+        "#Eldotz"
+      ],
+      "x": [
+        "#BusinessProcessAutomation",
+        "#WorkflowAutomation"
+      ]
+    },
+    "originalImages": {
+      "blog": [
+        "process-automation-blog-1.png",
+        "process-automation-blog-2.png"
+      ],
+      "linkedin": [
+        "process-automation-linkedin-1.png"
+      ]
+    }
+  }
+]

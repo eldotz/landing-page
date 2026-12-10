@@ -148,7 +148,7 @@ function ArticleImage({ image }) {
 
 function SourceContent({ blocks }) {
   return blocks.map((block, index) => {
-    if (block.type === "text") return <p key={index}>{block.text}{block.link && <> <a className="article-inline-link" href={block.link.url}>{block.link.text}</a></>}</p>;
+    if (block.type === "text") return <p key={index}>{block.text}{block.link && <> <a className="article-inline-link" href={block.link.url} download={block.link.download}>{block.link.text}</a></>}</p>;
     if (block.type === "heading") return <h3 className="article-source-heading" key={index}>{block.text}</h3>;
     if (block.type === "list") return <ul key={index}>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>;
     if (block.type === "image") return <ArticleImage key={index} image={block.image} />;

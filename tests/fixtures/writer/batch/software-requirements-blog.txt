@@ -1,0 +1,59 @@
+Software Development Requirements Checklist for Business Owners
+What should you prepare before asking for a software quote?
+Imagine this conversation. “We need an app to approve purchases,” a business owner says. One developer pictures a manager tapping Approve. Another pictures spending limits, substitute approvers, returned requests and an audit history. Both heard the same sentence. They’re estimating different amounts of work.
+Give a developer six things before asking for a quote: the business outcome, the users, the steps in the core workflow, important exceptions, constraints and a way to judge success. Where an answer is uncertain, write “unknown” and name the person who can resolve it.
+Start with a task you could show someone this afternoon. As the owner, you can usually explain why it matters, what you can spend and which change would justify the investment. Ask a colleague who does the work to describe the handoffs and the shortcuts they take on a busy day. Ask your development partner to investigate questions about what another system can support. A useful brief brings those different kinds of knowledge into the same conversation.
+Key factors in the software requirements checklist
+Question to answer
+What a useful answer contains
+What should improve, and how will we measure it?
+An outcome, a baseline to record now and a sign of success.
+Who can act on a request?
+Who submits, reviews, approves, edits or views it. Name the substitute.
+How does the task work today?
+The trigger, steps, handoffs and signal that it is complete.
+When does the usual route change?
+Missing details, excess amounts, returns and edits after approval.
+What must work on launch day?
+Required tasks, features that can wait and explicit exclusions.
+Where do our records come from?
+The system of record, data to move and who can confirm access.
+Where and when will people use it?
+Devices, connectivity, access needs, peak workload and acceptable wait.
+What needs protection or a history?
+Restricted records, actions to log and who confirms obligations.
+What limits delivery, and who owns it?
+Budget, deadline, dependencies and owners for priorities, sign-off and support.
+What would convince us it works?
+An action a user can demonstrate and the result we should see.
+Which three decisions can change the estimate?
+First, decide where the first release ends. Walk through the smallest piece of work that delivers a useful outcome to someone. In the hypothetical purchase app, that might mean a requester can submit a purchase, a manager can decide it and finance can see the decision. If finance still has to phone the manager to confirm the amount, the handoff is unfinished. By contrast, a monthly spending chart can wait if nobody needs it to complete that first purchase.
+Write down what the quote should include and what it should leave for later. “Finance can download the approved requests” gives a supplier a boundary. “Finance reporting” leaves the supplier to guess which reports, filters and exports to price. If you already have two proposals, ask each supplier to mark where its price stops on the same workflow. You can then discuss the cost of a specific difference.
+Second, decide who has authority when a request changes course. A list of job titles tells a developer very little about the decision itself. Can a manager approve a request they submitted? When a manager is away, who appoints a substitute, and when does that authority expire? Pick the exception your staff encounter most often. Describe who can act, what they can change and who needs to know afterward. Each answer gives the team a concrete permission or handoff to estimate.
+Third, decide what must happen in another system. Seeing an approved request on a screen, downloading it as a file and having it appear automatically in a finance ledger are three different commitments. Ask the finance lead which one is essential on launch day. If a file is sufficient, agree what it contains and who imports it. If automatic transfer is essential, ask the development partner to verify access and explain how finance would spot a failed or duplicate transfer.
+What is an example of a good software requirement?
+A good requirement names the person, the event that starts the task, the rule they must follow and a result someone can observe. Take “Managers should approve purchases.” Suppose the owner wants to reduce calls from finance asking whether a particular amount is cleared. Before development, finance could record how many requests in a normal week need that call. Keep that outcome alongside the requirement so the team knows why the details matter.
+Finance can check the business rule by looking for the revised amount in its payable list.
+Here is one possible rule. When a requester submits a purchase within their manager’s spending limit, the manager can approve the submitted amount. Finance then sees that amount as cleared. If the requester edits the amount after approval, the app keeps the original decision in the history, returns the request to the manager and removes it from the list finance can pay. The owner choosing this rule has decided that approval applies to a particular amount.
+An acceptance check is a task someone can perform to decide whether the requirement is met. Have a requester submit 80, a manager approve it and the requester change it to 90, both amounts within the manager’s limit. Ask finance to find the request in its payable list. It should disappear after the edit and reappear at 90 only after fresh approval. Open its history and check that the original approval at 80 is still visible.
+The owner could instead allow a decrease to keep its approval. That choice adds a comparison between the old and new amounts. Keep the increase test, then repeat it with a decrease from 80 to 70. Finance should now see 70 without another manager decision, and the history should show who changed it. A supplier can price these two rules separately because the owner has described the difference in observable terms.
+Limitations of a completed checklist
+Which checks do staff perform from memory?
+Ask someone to demonstrate the last request they sent back. Pause just before they return it and ask what caught their eye. They might show you a supplier name that differs from the one on the attachment. The current procedure may say only “check the request.” Capture what the reviewer compared, where they found each value and what they asked the requester to fix. Then decide whether the first release should perform the comparison or simply let the reviewer see both values together.
+Does “approved” mean the same thing to everyone?
+Ask purchasing and finance separately what they can do once a request is approved. A manager might mean “I agree to spend this amount,” while finance means “the funds have been released.” Write down the owner and consequence of each decision. For example, manager approval sends the request to finance, and release by finance authorizes payment. Ask each team to point to the moment it takes responsibility. Those two handoffs give a developer better screen labels and give staff a way to tell where a request is waiting.
+Which assumptions still need evidence?
+“The finance system must accept approved requests” describes a need. Whether your current account can send them automatically is an open assumption. Name the finance systems administrator as the person who can confirm access and the development partner as the person who will verify a sample transfer. Record that the automatic handoff and its price depend on that result. If verification fails, bring the owner a choice between a file handoff and a revised scope before anyone commits to a price.
+Give each open question to someone who can settle it. An optional feature can have a revisit date.
+How detailed does your project brief need to be?
+You’re ready for an initial development conversation when you can explain one essential workflow, demonstrate what success looks like and name the uncertainties that could materially change the project. Try the explanation with a colleague. Can they tell who acts next when something goes wrong? Can they show you how they would know the task is finished? If either answer requires a guess, write that guess in the worksheet and put a name beside it.
+How Eldotz would turn a first brief into a buildable scope
+We’re a startup focused on B2B mobile apps and workflow automation. We’d sit down with you and someone who performs the task, using your checklist and two records they recognize. We’d trace an ordinary request from submission to completion, then follow one that took a different route. At each handoff we’d ask who has the record, what they can see and what decision lets the next person act.
+We’d tackle the uncertainty with the biggest effect on the work first. In the purchase example, we’d ask you, “If someone changes an approved amount, which amount, if any, may finance pay before the manager sees it again?” We’d record your answer next to the affected handoff, including what finance sees while a decision is pending. We’d read that sentence back to finance and the manager so each can flag a consequence the other missed.
+If you chose fresh approval for every amount change, our first review would follow a single request across all three roles. You’d see the manager approve it, the requester edit it and finance lose the option to pay it. Then you’d see the manager approve the revision and finance regain that option. We’d ask the colleague who handles payments to identify the payable amount and locate the earlier decision without coaching. Their answer would help us decide whether the workflow is clear enough to build.
+You’d receive an agreed workflow, a list of first-release inclusions and exclusions, a small set of acceptance checks and a list of outstanding assumptions with owners. We’d mark any provisional decision and say which part of the estimate depends on it. Give that same material to each supplier and ask them to state where their proposal departs from it. A lower price is easier to interpret when you can see, for example, that one supplier expects finance to import a file each morning.
+If the automatic finance handoff were essential and nobody could confirm the system would accept a request, we’d suggest a short discovery step. We’d agree what evidence would settle the question, who can grant access and what decision you’ll make with the result. A useful outcome might be a demonstrated transfer of one sample record, or a documented restriction and a workable alternative for you to assess.
+Start with one real piece of work
+Today, ask a colleague to show you one recently completed task and one that needed an exception. Put the two records side by side and fill in the checklist together. Follow each from its starting event to the point where the next person could act. What appeared on the ordinary record that was missing from the other one? Who noticed, who could fix it and how did the colleague know it was safe to continue?
+That comparison can uncover a decision that would never appear on a feature wish list. Both records might have an Approve button, yet only one carries the amount the manager actually saw. A line in your brief about which version counts gives staff something to check, suppliers something to estimate and you something to ask for at the first review.
+If you’d like to talk it through with Eldotz, share the workflow you want to improve, who uses it and the one requirement you’re least sure how to define. An incomplete checklist is enough to start the conversation.
