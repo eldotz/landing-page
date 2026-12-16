@@ -3,8 +3,10 @@ import { expandedPosts } from "./expanded-posts.js";
 import { deliveryPosts } from "./delivery-posts.js";
 import { planningPosts } from "./planning-posts.js";
 import { founderPosts } from "./founder-posts.js";
+import { operationsPosts } from "./operations-posts.js";
 
 export const blogPosts = [
+  ...operationsPosts,
   ...founderPosts,
   ...planningPosts,
   ...deliveryPosts,

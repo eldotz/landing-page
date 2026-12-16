@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { test, expect } from "@playwright/test";
 import { getPost } from "../src/data/blog.js";
 
-const batches = await Promise.all(["05-10", "11-17", "18-21", "22-29"].map(async (range) =>
+const batches = await Promise.all(["05-10", "11-17", "18-21", "22-29", "30-31"].map(async (range) =>
   JSON.parse(await readFile(new URL(`../docs/social/batch-${range}.json`, import.meta.url), "utf8")),
 ));
 const topics = batches.flat();
@@ -127,10 +127,11 @@ test("the editable requirements checklist downloads from the article", async ({ 
 });
 
 test("social packs use writer copy and stay within LinkedIn and X limits", async () => {
-  expect(batches.map((batch) => batch.length)).toEqual([6, 7, 4, 8]);
-  const latest = batches.at(-1);
-  expect(new Set(latest.map(({ slug }) => slug)).size).toBe(7);
-  expect(latest.filter((topic) => topic.alternateGuide)).toHaveLength(1);
+  expect(batches.map((batch) => batch.length)).toEqual([6, 7, 4, 8, 2]);
+  expect(new Set(topics.map(({ slug }) => slug)).size).toBe(topics.length - 1);
+  const alternateGuide = topics.filter((topic) => topic.alternateGuide);
+  expect(alternateGuide).toHaveLength(1);
+  expect(topics.filter(({ slug }) => slug === alternateGuide[0].slug)).toHaveLength(2);
   for (const topic of topics) {
     const post = getPost(topic.slug);
     const version = topic.source.blog === topic.source.linkedin ? "blog" : "linkedin";

@@ -1,0 +1,156 @@
+How Digital Customer Experience Impacts Business Revenue
+The customer clicked Submit. What happened to the sale?
+Imagine a buyer requesting quotes from two suppliers. Both websites confirm receipt. One supplier sends a reference number, promises a reply by Thursday and has the details ready when the buyer calls. The other asks the buyer to explain everything again.
+Digital customer experience affects revenue by influencing how many customers buy, return or renew. An easy task helps buyers finish what they started. Useful follow-up helps them decide. Reliable service gives them a reason to come back.
+Where did the second supplier lose the thread? The form may have worked perfectly. Perhaps a salesperson could see the buyer’s name but couldn’t open the specification attached to the request. Perhaps the enquiry went to a colleague on leave.
+Digital customer experience covers what someone can accomplish across your website, mobile app, email, customer portal and support channels. A buyer who starts on a phone and finishes by speaking to an employee experiences one transaction. The internal tools that employee can access shape how much work the buyer has to repeat.
+We still don’t know who won the business. Finding out takes a record that connects the original request to the eventual decision.
+Key factors that can change revenue across the digital customer journey
+Start with the decision a customer is trying to make. Pick a measure that shows whether they succeeded, then look at what happened to the business they brought you.
+Figure 1. Follow one customer question at each stage. Staff need access to the same history when responsibility changes hands.
+1. Discovery and evaluation
+A facilities manager needs a supplier who can cover three sites on weekends. Your website lists services but says nothing about coverage. A suitable buyer might leave while several unsuitable prospects request calls to find out whether they qualify.
+Publish the areas you serve, minimum commitments and the factors that determine price. If a fixed price would mislead buyers, show what a typical quote includes and which choices change the cost.
+Each month, count all distinct enquiries and the number meeting the same agreed criteria. Divide qualified enquiries by all enquiries to measure the qualified share. Fewer enquiries can be valuable when the number of suitable buyers holds steady and salespeople gain time to prepare better proposals. Check actual wins before claiming a benefit.
+From enquiry to repeat business
+2. Enquiry or checkout
+A buyer switches apps to check a reference, returns to an empty form and gives up. Another sees “Invalid input” with no clue what to change. Preserve progress, remove questions nobody uses and explain corrections beside the field. W3C’s form guidance covers both error recovery and success messages.
+Keep a delivery postcode if it determines whether you can fulfil the order. Explain why you ask. After submission, display a reference and the next step so buyers can follow up without submitting twice.
+For requests started in a given month, divide distinct requests successfully saved within seven days by distinct starts. Then check how many saved requests produced a customer confirmation. Google Analytics can record form interactions and submissions. Check those events against saved records and message delivery logs. A button click alone cannot tell you who received a quote.
+3. Follow-up and sales
+Trace the reference into your customer relationship management system (CRM) and on to a named salesperson. An automatic “We received it” reassures the buyer. “We can cover two sites. Could we discuss access to the third tomorrow?” moves the purchase forward.
+For each month’s saved requests, report the share still unassigned after one business day. Measure median business hours from receipt to a useful reply among those answered within the sales window. Show the unanswered count alongside it so neglected buyers don’t disappear from the report. Divide new paying customers by distinct prospective buyers who enquired during that month, allowing each the same time to buy.
+4. Onboarding and service
+A new customer uploads documents, hears nothing and receives another request for the same files. They may cancel before using the service. A portal could show what arrived, what’s missing and when review is due. If two documents contradict each other, a call from the reviewer may resolve the issue in minutes.
+Compare the share of new accounts completing their first useful task within 30 days and the share cancelling or receiving refunds over those same 30 days.
+5. Repeat purchases and renewals
+Make account recovery easy, show previous orders and offer timely reminders with a direct route to support. A returning buyer may need only a copy of last year’s specification to place the next order.
+For customer retention, measure second purchases within 90 days among first-time buyers observed for all 90 days. Separately, divide subscriptions renewed by those due that month after a consistent grace period. Satisfaction measures how respondents rated service. Only purchase and renewal records show who stayed.
+Where to Look When Revenue Falls Short
+The same symptom can justify very different investments. Ask sales and operations to bring one record that supports their explanation and one that challenges it.
+What the business observes
+Possible cause
+Evidence to check
+First change to test
+Visits rise while qualified enquiries fall
+A campaign attracts buyers outside the service area.
+Compare location and eligibility by campaign.
+State coverage in the advert.
+Mobile users start but rarely finish
+A required field rejects valid entries.
+Check error counts by device and repeat the task on a phone.
+Accept common formats and show an example.
+Buyers call to ask whether a request arrived
+The request was saved but its confirmation failed.
+Match references to delivery failures and repeat requests.
+Display the reference on screen.
+Friday enquiries wait until Tuesday
+The only person covering the queue is off on Mondays.
+Check arrival times against shift rotas and assignment history.
+Assign a deputy for Mondays.
+Qualified buyers decline after a quote
+A minimum fee appears late.
+Review lost quotes and ask which cost surprised buyers.
+Explain the minimum fee before booking a call.
+Customers abandon setup
+Staff ask again for files already supplied.
+Match upload receipts with support conversations.
+Give reviewers access to the existing files.
+Renewals fall despite high ratings
+The renewal notice goes to a former employee.
+Check returned emails and current account contacts.
+Invite customers to update the billing contact.
+What counts as one attempt?
+Decide how to recognise a saved request when someone returns on another device. GOV.UK’s completion guidance recommends matching resumed transactions to their original starts. Otherwise a buyer who pauses twice before finishing could look like three prospects and two lost sales.
+Keep a separate count of customers who switch to the phone. That move might signal a confusing form, or it might be exactly the conversation a complex sale requires. Ask what prompted the call.
+How to estimate the revenue opportunity
+Suppose 1,000 different prospective buyers each start one quote request per month. Give every buyer 60 days from starting to place a paid order. These hypothetical figures are illustrative and represent neither Eldotz client results nor industry benchmarks.
+At 60% completion, 600 buyers submit. A quarter qualify, giving sales 150 opportunities. If 20% of those buyers purchase, 30 customers each spending $1,000 generate $30,000 in first-order revenue.
+Raising completion from 60% to 70% adds ten percentage points. Holding the other rates steady, 700 submissions yield 175 qualified enquiries and 35 customers, worth $35,000. But if only 140 qualify, the same 20% close rate produces 28 customers and $28,000.
+Figure 2. Both revised forms attract 700 submissions. Following them through to paid orders reveals a $7,000 difference that could change which version you keep.
+Would the extra sales cover the cost?
+The model estimates possibilities. Observed revenue comes from matching paid orders to those buyers after 60 days. A difference between groups still needs an explanation.
+Suppose the $5,000 monthly increase holds and gross margin after direct delivery costs is 40%. That leaves $2,000 in extra gross profit. Deduct $300 in monthly software fees and $1,700 remains before other expenses. A $5,100 implementation would take three steady months of that contribution to recover, assuming no extra staffing or other costs. For customer experience ROI, divide additional gross profit less project costs by total project costs over the same period and multiply by 100. Allow for the sales delay.
+Limitations that can hide the real cause of a revenue change
+A better experience can leave sales flat. Before funding the next change, check whether you measured the right outcome and whether the team could act on the extra demand.
+1. Misleading metrics
+A quicker acknowledgement can improve a response report while customers still wait days for a price. Compare meaningful reply times with paid orders per qualified enquiry. If satisfaction rises, check renewals among customers who were actually due to renew. People who abandoned the process may never have answered a survey.
+Which commercial result should move if this measure improves?
+2. Weak attribution
+A redesign that coincides with a promotion, seasonal peak, new traffic source or extra sales coverage makes credit hard to assign. With enough buyers, randomly allocate comparable accounts to the old or new journey at the same time. Keep each account in one version and agree the outcome and test duration in advance. Microsoft’s research on controlled experiments explains how randomisation supports causal conclusions.
+With little traffic, compare similar periods, record other changes and inspect individual wins and losses. Treat an improvement as a clue. A few unusually large contracts can dominate the total.
+What else changed for these buyers during the test?
+3. Disconnected records
+One request might create two leads while a telephone order goes unrecorded in the CRM. Match request references to account and invoice identifiers. Flag uncertain matches for review, restrict access and keep personal details out of analytics reports. Show unmatched sales separately.
+How many paid orders can we trace to a unique enquiry?
+4. Operational constraints
+Check incoming requests by hour, open quotes per salesperson and available fulfilment slots. If a backlog forms every lunchtime, staggering breaks or configuring CRM cover may deliver more value than improving the form.
+Who could handle ten more qualified requests tomorrow?
+5. Excessive automation
+A buyer seeking an exception to standard terms may get stuck in a loop of automated replies. Offer a named escalation route, pass along relevant details with the request and explain when a decision-maker will respond.
+Can a customer reach someone authorised to resolve an exception?
+How Eldotz would handle a missed enquiry
+We’d return to the buyer who had to repeat the quote request. Both suppliers confirmed receipt. Before recommending development, we’d find out what the second supplier’s employee could see when the phone rang.
+1. Map the journey
+We’d ask a salesperson to show us one enquiry that progressed smoothly and another that stalled. We’d follow each reference from submission through assignment, the first useful reply, the quote and the eventual sales outcome. If both requests arrived intact but only one had an owner, we’d investigate assignment first. If an attachment vanished earlier, we’d trace the transfer.
+2. Establish a baseline
+We’d agree that a completed request has a saved reference, a qualified lead fits the service and location requirements, a meaningful response addresses the buyer’s question and a sale has a paid first order.
+A simple monthly report could show starts, saved requests, unassigned cases, median reply time, qualified buyers, purchases and revenue by channel. We’d flag missing timestamps and phone orders without references so you could see which comparisons deserve confidence.
+3. Choose the smallest useful change
+If your CRM can assign leads by territory, we’d configure that rule and nominate a backup. If records disappear in transit, we’d test a targeted CRM integration through an application programming interface (API), a connection that lets the systems exchange data and confirm receipt.
+A custom portal could make sense when several people need to save, review and amend a complex request over days. We’d explore a mobile workflow if customers regularly capture information away from a desk. We’d test the hardest step with users before proposing a full build.
+4. Test the workflow
+We’d send a valid request twice using the same reference and check that the correct team receives one record. The buyer should get a reference that staff can use to retrieve every supplied detail. We’d also test an unknown territory. An unassigned case must appear in a monitored queue with someone responsible for resolving it.
+5. Evaluate the commercial result
+After equal sales windows, we’d compare qualified enquiries, meaningful response times, sales and first-order revenue. We’d expand if extra contribution credibly covers costs and service holds up, revise if enquiries rise but quality falls, and stop if continued development lacks a commercial case.
+At review, you’d receive the journey map, baseline figures, pilot evidence and our recommendation with its assumptions. Without a linked sale or buyer feedback, we’d leave the original buyer’s decision open.
+Frequently asked questions
+How do you measure the revenue impact of digital customer experience?
+Compare first-order revenue per eligible buyer across two versions of the journey. Include buyers who spent nothing and allow everyone the same purchase window. If the test changes order size, examine both the number of customers and their average spend to understand the difference.
+Which metrics should a small business track first?
+Start with weekly counts of saved enquiries, requests without an owner after one business day and useful replies. Once buyers have had time to decide, add paid orders and first-order revenue for that same group. Show counts alongside percentages so a single sale stays visible.
+Why can website enquiries increase while sales decline?
+A shorter form may attract buyers who previously discovered an eligibility restriction earlier. Salespeople may spend longer screening requests and miss good opportunities. Compare qualification rates and waiting times within each traffic source to distinguish a change in audience from a capacity problem.
+Can a better mobile experience improve conversion?
+It can help when customers encounter a specific obstacle, such as an upload that fails over a slow connection. Test recovery after interruption on a real phone. Count buyers who resume on a computer before classifying every unfinished mobile session as a lost opportunity.
+How does CRM integration affect customer follow-up?
+An integration can pass the enquiry, its source and the buyer’s preferences to the person responsible. Agree what happens when delivery fails. A daily check comparing saved website requests with CRM references can reveal silent gaps even when the connection usually works.
+When does a business need a custom customer portal?
+Consider a portal when buyers repeatedly need secure access to drafts, shared approvals or changing documents. Observe how many people contribute to a typical request and what each should see. Test existing account features first, especially if customers only need occasional progress updates.
+How long should a business measure results after a change?
+Review historical time from enquiry to payment and choose a window that captures most ordinary decisions. If larger accounts take longer, report them separately. Wait until the last buyer has had the full window before treating the group’s sales total as final.
+How can a low-traffic B2B company evaluate customer experience?
+Review several months of comparable opportunities and ask both successful and unsuccessful buyers about specific moments. Check their answers against records. Report the number of cases examined and show whether the conclusion changes when you remove the largest contract from the comparison.
+Where should your business start?
+Select ten recent enquiries. Include customers who bought, prospects who went quiet and, where possible, buyers who explicitly declined. Pick cases from a period old enough for a normal sales decision. An open quote issued yesterday tells you little about a lost sale.
+Find the first point where the buyer needed help
+Put the customer’s words beside the business record. For each enquiry, note the first time the buyer waited beyond a promise, repeated information or asked for help. Record the task, time, next owner and eventual outcome. If the evidence ends at a confirmation email, mark the next step unknown.
+A useful question for a salesperson is “What did you have to ask for that the buyer thought we already knew?” A reference number, a delivery date and a technical requirement suggest three different places to investigate.
+Choose one pattern to investigate
+Suppose several buyers repeat their requirements when calling after submission. Check whether the salesperson can find the record using the reference customers receive. Then try the same lookup using the phone number. Different results might explain why the form looks healthy while callers sound frustrated.
+Look for the same delay among successful buyers. If they experienced it too, the problem may still consume staff time even when it doesn’t prevent a sale. If only one high-value case stalled, check the circumstances before assuming the pattern applies to everyone.
+Ten cases give you a starting point for discovery. Use a larger set of records to estimate frequency and value. Agree who will test the smallest change, what result would justify keeping it and when you’ll review the evidence.
+Where do customers lose momentum between their first click and a completed purchase?
+Tell Eldotz what they’re trying to do, which systems your team uses, and where the process slows down. We can help you identify a practical improvement and decide how to measure it.
+Where Are Customers Getting Stuck?
+Customer journey assessment worksheet
+Use one row per recurring problem. Bring a successful case and a stalled case to the meeting. Use request references instead of names. The first row is an example.
+Customer task
+Sign of friction
+Evidence to review
+Business outcome
+First change to test
+Check a quote by phone
+Buyer repeats the brief
+Call notes and CRM lookup history
+Paid orders within 60 days per caller
+Enable lookup by quote reference
+Agree on the test
+Person responsible    ________________________________________________________
+Baseline measure and date range    ___________________________________________
+Expected improvement    ______________________________________________________
+Sales window and comparison group    _________________________________________
+Review date    _______________________________________________________________
+Decision and supporting evidence    __________________________________________
+At the review
+Compare equally mature groups. Record missing evidence and any changes to staffing, price or promotions. Decide whether to expand, revise or stop the test.

@@ -1,0 +1,388 @@
+Why Businesses Should Invest in Custom Internal Tools
+How many applications, spreadsheets, emails and approvals does it take to change one delivery date?
+Businesses should invest in custom internal tools when the same costly obstacle keeps slowing employees down. A purpose-built application can bring information together, connect existing systems, automate routine work and show who needs to decide what next. That makes it easier to serve more customers as orders grow.
+Imagine a distributor with a polished online shop. Behind it, a coordinator searches three apps for a customer, updates a spreadsheet, chases warehouse approval and corrects a duplicate order. On Friday, she rebuilds the same report for finance. The customer still hasn’t received a new date.
+A website, app or marketing campaign can win sales. How much margin disappears before delivery?
+What are custom internal tools?
+Custom internal tools are applications designed for employees, their workflows and approval rules. Customers see a delivery date. Dispatchers see which orders can move without breaking another promise.
+Figure 1. A shared order record can replace repeated updates and give managers the same information as dispatch.
+Where does a custom application fit?
+“Internal” describes the audience. “Custom” describes how software was made. Off-the-shelf employee management software can serve internal needs. Workflow automation platforms pass information between apps when records change.
+An enterprise resource planning (ERP) system coordinates purchasing, stock and finance. A small internal tool might use ERP stock figures solely to authorise partial shipments.
+Other examples include knowledge portals and customer relationship management (CRM) applications tailored to account handovers.
+What does inefficient work cost?
+Payroll rarely shows the cost of finding the latest dispatch list. Microsoft’s Work Trend Index documents how messages and meetings fragment work. Measure your own workflow before investing.
+Follow one order through the business
+Time searches, application switching and document preparation. Count retyped addresses, calls to resolve discrepancies and duplicate transactions requiring reversal.
+Separate effort from waiting. Overnight purchase approvals can delay production, delivery and invoicing. Eliminating twelve hours of waiting might save five minutes of staff time.
+Cover the spreadsheet owner’s shift. Could an undocumented colour code lead managers to promise reserved stock? As orders grow, keeping lists aligned may require extra staff.
+Hypothetical workload calculation
+Assume 15 employees each spend 45 avoidable minutes daily on administration, across 22 working days a month and 12 equivalent months.
+Measure
+Calculation
+Hours
+Daily effort
+15 × 45 ÷ 60
+11.25
+Monthly effort
+11.25 × 22
+247.5
+Annual effort
+247.5 × 12
+2,970
+Monthly capacity recovered
+247.5 × 60%
+148.5
+Annual capacity recovered
+148.5 × 12
+1,782
+Monthly work remaining
+247.5 − 148.5
+99
+What would those hours be worth?
+Multiply recovered hours by employment cost per hour, including employer contributions. The result values available capacity. Productivity rises if the team completes more accurate orders per paid hour. Cash savings require an expense to fall, such as an overtime payment.
+The assumed 60% reduction is illustrative. These figures describe neither Eldotz client results nor an industry benchmark.
+Ten benefits you can measure
+Benefits worksheet. Enter baseline and pilot results for comparable shifts. Check whether faster processing creates extra downstream work.
+Benefit
+What changes in practice
+What to track
+Before / after
+Employee productivity
+Instead of searching three screens, agents see the order and carrier update together. They can answer during the call.
+Minutes per resolved enquiry
+Process automation
+A signed quote creates a job, alerts its owner and enters the daily report automatically. Fewer jobs wait for retyping.
+Jobs awaiting entry at close
+Consistent information
+Conflicting stock lists disappear when one view reads quantities from the warehouse system and customer details from the CRM. Each keeps its master record.
+Stock discrepancies per 100 orders
+Data accuracy
+A returns form standardises dates, checks order numbers and synchronises accepted requests. A unique return reference blocks repeat submissions.
+Duplicate returns per month
+Faster decisions
+A supervisor sees overdue orders by carrier before the weekly report arrives. A cut-off alert leaves time to reassign deliveries.
+Time from alert to reassignment
+Lower expenses
+Shared reports replace manual reconciliation and a redundant reporting subscription. Finance checks the licence can actually be cancelled.
+Monthly fees and paid overtime
+Team coordination
+Sales records a change, operations confirms capacity, finance adjusts billing and support sees the outcome. Each handover has an owner.
+Unassigned changes at shift end
+Access control
+Individual accounts replace a shared login. Buyers request purchases, managers approve them and a history records both actions. Remove access when roles change.
+Accounts retaining obsolete rights
+Growth capacity
+Batch processing handles routine imports while staff investigate exceptions. Test peak loads before adding another branch.
+Orders per shift and peak backlog
+Customer experience
+An address correction reaches dispatch before labels print. Support can confirm the change without asking the customer to call again.
+Repeat contacts per corrected order
+What keeps access controls effective?
+Follow OWASP’s authorisation guidance and check permissions on every request. Hiding a button alone leaves the underlying action exposed. Security depends on implementation, testing and continuing maintenance.
+Which internal applications are worth considering?
+Read down the problem column with department managers. Choose the smallest feature set that lets someone finish the job, including correcting a mistake.
+Internal Tool
+Business Problem
+Key Features
+Expected Benefit
+Custom CRM system
+Sales leads lose context at handover
+Account history, owner, next call
+Fewer missed follow-ups
+Inventory management application
+Buyers reorder reserved stock by mistake
+Available balance, reservations, reorder alerts
+More reliable replenishment
+Employee self-service portal
+HR repeatedly emails leave balances
+Secure balances, requests, status
+Fewer routine enquiries
+Purchase approval system
+Requests stall during absences
+Spending limits, deputies, reminders
+Shorter approval queues
+Order management platform
+Split shipments lose their link to orders
+Line status, shipment references
+Clearer delivery commitments
+Operations dashboard
+Managers discover missed deadlines late
+Queue age, owner, last refresh
+Earlier intervention
+Automated reporting application
+Analysts rebuild weekly totals
+Scheduled imports, checks, distribution
+Less preparation time
+Field workforce management app
+Dispatchers call for availability
+Assignments, job status, offline updates
+Fewer scheduling calls
+Customer service management tool
+Two agents answer one complaint
+Shared inbox, case owner, history
+Less duplicated effort
+Document management system
+Staff use obsolete instructions
+Version history, approval, search
+Fewer incorrect procedures
+Vendor management application
+Supplier renewals lapse unnoticed
+Expiry dates, owner, alerts
+More timely renewals
+Internal project tracking system
+Blocked tasks remain invisible
+Dependencies, deadlines, escalation
+Earlier resolution of delays
+What can wait?
+Defer supplier scoring until someone identifies a decision it would change. Check existing software first.
+How would these tools work in practice?
+These five independent scenarios are hypothetical. Each includes a practical test of whether the proposed change helps employees.
+Manufacturing
+Supervisors phone stores and update production sheets while material counts change. A production dashboard could match work orders to available components and flag stalled batches. Deduct stock already reserved for other lines and display the last update. Compare hours lost to unexpected shortages per production run.
+Logistics and distribution
+Dispatchers assign deliveries by phone and chase confirmation after drivers return. A driver app could send acceptance, delay reasons and proof of delivery to a dispatch dashboard. Queue updates offline and prevent repeat uploads when coverage returns. Measure the delay between delivery and confirmation.
+Professional services
+An agency stores client requests in email, files in shared folders and deadlines in calendars. Reviewers sometimes approve an earlier draft. A client project portal could link each decision to a specific version and reopen review after edits. Test client access boundaries. Count revisions caused by outdated approvals.
+E-commerce
+A shopper asks about a refund. Support checks the shop, warehouse and payment platform separately. A dashboard could flag received returns awaiting refunds. Match individual items because one order may arrive in several parcels. Track unresolved returns older than the promised processing window.
+Field service
+Technicians message photographs and email signed job sheets separately. Billing waits while staff match them. A mobile form could attach photos, parts and customer approval to one job for office review. Allow a documented refusal to sign. Compare completion-to-invoice time and rejected reports.
+A useful test for every scenario
+Ask the next department what completes a handover. Drivers may tap “Delivered” hours before finance receives a legible receipt. Measure both events.
+Custom internal tools vs off-the-shelf software
+Buy when a standard product handles your common cases and exceptions well. Build when distinctive rules repeatedly force staff outside the software.
+Evaluation Factor
+Off-the-Shelf Software
+Custom Internal Tools
+Initial investment
+Setup, licences and migration
+Discovery, design and build
+Implementation time
+Often shorter for standard use
+Depends on scope and testing
+Customisation
+Vendor settings and extensions
+Rules you specify and fund
+Workflow compatibility
+May require process changes
+Can match proven exceptions
+Integration capabilities
+Available connectors and plan limits
+Purpose-built links within system limits
+User subscriptions
+Often priced per seat
+Hosting and third-party fees may still scale per user
+Scalability
+Check plan and usage limits
+Budget for load tests and expansion
+Data management
+Check exports and retention
+Define ownership and backups
+Security responsibilities
+Vendor operates platform, buyer manages access and settings
+Assign patching, monitoring and permissions explicitly
+Reporting flexibility
+Templates and available fields
+Tailored measures and drill-downs
+Employee adoption
+Familiar patterns may help
+Staff input can improve fit
+Maintenance
+Vendor schedules core updates
+You arrange support and releases
+Vendor dependency
+Migration and contract terms
+Code access and partner handover
+Long-term ownership costs
+Renewals, add-ons and workarounds
+Build, operation and changes
+Four ways to solve the same approval delay
+1. Simplify the manual process. Remove a redundant review if policy permits and requests are rare.
+2. Configure existing software. Set a deputy in the purchasing system when holidays cause the backlog.
+3. Connect applications. If approved requests only need copying into finance, automate that transfer and flag failures.
+4. Build a custom application. When split budgets, changing approvers and partial releases require shared decisions throughout the order, give employees a dedicated workspace.
+How to calculate the ROI of custom internal tools
+Base payback on money the business can retain. Include process discovery, design, development, migration, integrations and training upfront. Budget for hosting, infrastructure, support, maintenance and enhancements over the same evaluation period.
+Measure
+Formula
+Monthly staff hours recovered
+Employees × minutes recovered per employee per day × working days ÷ 60
+Monthly capacity value
+Monthly hours recovered × hourly employment cost
+Monthly net financial benefit
+Realised monthly financial benefits − monthly operating costs
+Payback in months
+Initial investment ÷ positive monthly net financial benefit
+ROI (%)
+(Total realised financial benefits − total investment costs) ÷ total investment costs × 100
+Would 148.5 hours justify the investment?
+Assume US dollars throughout. Recovering 27 minutes per employee daily gives 15 × 27 × 22 ÷ 60 = 148.5 hours monthly. At $30 per hour, capacity is worth $4,455.
+Suppose 90 hours replace cancellable contractor work at $30 per hour. The other 58.5 hours go towards customer follow-ups. Count only the $2,700 contractor invoice reduction. Adding capacity value would count the same hours twice.
+With $18,000 upfront and $700 monthly running costs, net benefit is $2,000 per month. Payback takes 9 months. Over 12 full operating months, benefits total $32,400 and costs total $26,400. ROI is $6,000 ÷ $26,400 × 100 ≈ 22.7%.
+How sensitive is the result?
+Monthly scenario
+Hours replacing contractors
+Running cost
+Net benefit
+Payback
+Base case
+90
+$700
+$2,000
+9 months
+Lower adoption
+60
+$700
+$1,100
+16.4 months
+Higher maintenance
+90
+$1,200
+$1,500
+12 months
+Check the contract before approving spend
+These hypothetical figures assume immediate, steady use after launch. A fixed contractor retainer could eliminate the cash benefit entirely. Include rollout delays in your cash forecast. These figures are illustrative and do not represent Eldotz pricing or promised returns.
+Limitations and challenges of custom internal tools
+Risk worksheet. Agree who will investigate each risk and record a review date before launch.
+Risk
+Why operations suffer
+What to investigate and change
+Owner / date
+Upfront cost
+Unpriced migration work consumes the rollout budget.
+Sample old records and cost a trial import before committing.
+Unclear rules
+Managers disagree about exceptions, delaying decisions.
+Review disputed cases and agree who decides each one.
+Complex design
+Extra fields slow routine orders.
+Observe common tasks and hide optional details until needed.
+Resistance
+Staff fear losing discretion and keep private lists.
+Ask what those lists protect and design an exception route together.
+Legacy systems
+Limited interfaces delay updates.
+Test read and write access early. Agree a fallback import.
+Inconsistent data
+Different supplier codes split balances.
+Reconcile sample totals and approve a shared identifier.
+Access management
+Copied roles expose confidential records.
+Review permissions by job and test prohibited actions.
+Maintenance
+Unowned updates interrupt service.
+Name a support lead and budget for recovery tests and fixes.
+Partner dependency
+Missing documentation delays a supplier change.
+Check contractual rights and rehearse deployment from shared instructions.
+Low adoption
+Untrained shifts bypass the tool, leaving reports incomplete.
+Compare usage by shift and coach staff on real cases.
+Changing needs
+Hard-coded limits become obsolete.
+Review policy changes and let authorised owners update thresholds.
+Why Some Internal Software Projects Fail to Deliver Value
+A team skips employee interviews, automates an unresolved process and rebuilds features it already owns. The first release expands while training and maintenance lose funding. Without a named product owner or measurable objective, nobody can decide what to cut or whether the investment worked.
+When Should You Avoid Building a Custom Internal Tool?
+Wait if volumes are low, benefits are modest, rules keep changing or funding ends at launch. If an existing product passes your real workflow tests at an acceptable cost, use it.
+How do you choose the first project?
+Pilot a measurable improvement with a clear owner and a manageable way back if it fails.
+Figure 2. Hypothetical placements. Actual business value and implementation complexity depend on local requirements, systems and employee readiness.
+Estimate value and effort separately
+Multiply monthly transactions by staff minutes per case. Add separately timed corrections. If timings cover everyone, avoid multiplying by headcount. Record cash consequences and missed customer commitments.
+Compare process stability, integration complexity, employee readiness, development costs and maintenance. Investigate complex dependencies before committing.
+A hypothetical choice between three proposals
+A wholesaler handles 400 purchase requests monthly. Removing six minutes of chasing each could release 40 hours. The finance system already accepts approved requests, so test approval automation with one buyer group first.
+An inventory dashboard could prevent costly stockouts, but two warehouses disagree on product codes. Validate those mappings in parallel. An employee portal would remove only 12 five-minute enquiries monthly, or one hour. Defer it unless an existing feature makes setup inexpensive.
+How Eldotz would develop your internal tool
+We would start with a real transaction. Following GOV.UK’s contextual research guidance, we would watch employees work with their usual files and systems, including the shortcuts that keep orders moving.
+Stage
+What we would examine and deliver
+Your decision and the risk it reduces
+1. Understand operations
+We would map departments, daily tasks, systems and business goals from request to completion.
+Confirm the boundary so a department’s gain doesn’t delay another team.
+2. Find bottlenecks
+We would time retyping, missing information and approval waits in a sample of cases. You receive a baseline.
+Choose the costliest delay to avoid solving a minor irritation.
+3. Review systems
+We would test settings, exports and integration options and list reusable features.
+Decide what to keep before paying to duplicate it.
+4. Select a solution
+We would compare web or mobile apps, dashboards, workflow automation, API integrations, custom CRM, approvals and employee portals in a costed shortlist.
+Choose the simplest option that handles exceptions and fits your support budget.
+5. Define the minimum useful product
+We would agree targets and document essential features, acceptance tests and exclusions.
+Approve scope and defer extras to control cost.
+6. Design with staff
+We would prototype normal tasks, unusual cases and delegated approvals.
+Ask each role to try the design before changes become expensive.
+7. Build and test
+We would test data validation, permissions, integration failures and retries. You receive a working version and test results.
+Sign off business scenarios or hold release until critical defects are fixed.
+8. Pilot adoption
+We would train one team, review feedback and report usage, errors and delays against baseline.
+Expand, revise or revert while disruption remains limited.
+9. Review results
+We would compare hours recovered, processing and approval times, rework, adoption, customer response and operating expenses.
+Fund further changes only where the review shows a gap.
+A hypothetical purchase approval project
+Today, buyers email quotes, copy amounts into a spreadsheet and forward approvals to finance. A revised quote can travel with an outdated approval.
+We would tie approval to the quote version. Changing the amount would trigger review again. Finance would receive one approved record. If the accounting system timed out, we would check for an existing entry before retrying. Stripe’s retry documentation illustrates how a unique request key can prevent duplicates where supported.
+Is Your Business Ready to Invest in a Custom Internal Tool?
+Investment readiness checklist     /     Mark one column with an X and record evidence or a next action. Use one copy per workflow.
+Workflow ______________________    Owner __________________    Date __________
+Assessment Question
+Yes
+No
+Unsure
+Evidence or Next Action
+Do employees repeatedly enter the same information?
+Do important operations depend on spreadsheets?
+Do teams frequently switch applications to finish one task?
+Are approvals unnecessarily delayed?
+Does management struggle to find accurate information?
+Are employees creating manual workarounds?
+Do administrative errors affect customer service?
+Does growth require increasing administrative effort?
+Do current tools fall short of unique business rules?
+Have we evaluated existing software alternatives?
+Can we measure the current workload?
+Can we clearly define the operational problem?
+Can employees make time to provide feedback?
+Does the proposed application have a named owner?
+Can we measure whether the investment succeeds?
+How to interpret the answers
+Review the first nine answers for frequent problems with a material cost or customer impact. Use the remaining answers to test feasibility. Assign an owner to investigate each uncertainty. Compare the expected improvement with the simplest alternative before funding a pilot. A total of yes answers cannot make that decision.
+Frequently asked questions
+What are custom internal tools?
+Custom internal tools are software applications built for an organisation’s employees. They reflect the way teams handle records, permissions and decisions. For example, a purchasing tool might route requests by department and value while leaving supplier payments in the accounting system.
+Why should businesses invest in internal software?
+Internal software is worth considering when repeated delays, errors or coordination costs affect service or margins. It can give employees reliable information at the point of decision. The investment case depends on how often the problem occurs and what changes once it disappears.
+What are examples of internal business applications?
+Examples include inventory trackers, employee portals, sales dashboards, project workspaces and field service apps. A useful starting point is a task employees already perform daily, such as matching returned items to orders or checking which deliveries need a replacement driver.
+How much does it cost to build a custom internal tool?
+Cost depends on workflow complexity, data quality, integrations, permissions and ongoing support. Ask suppliers to price the same sample transactions and exceptions. Separate the cost of the first usable release from hosting, maintenance, training and future changes so proposals are comparable.
+How long does internal tool development take?
+A reliable estimate requires agreed workflows, access to existing systems and time for employee testing. A read-only dashboard usually involves fewer decisions than a tool that updates financial records. Ask for separate estimates for discovery, integration testing, pilot use and broader rollout.
+More questions about implementation
+Can small businesses benefit from custom internal tools?
+Small businesses can benefit when a recurring task consumes scarce specialist time or delays invoices. A small team might start with a form that produces a complete billing record. If volume is low, a shared template could deliver enough improvement at lower cost.
+Can internal tools integrate with existing business software?
+Integration is possible when existing applications support suitable access. An application programming interface, or API, lets software request information or submit changes under agreed rules. Check permissions, plan restrictions, update frequency and recovery after failed transfers before relying on the connection.
+How do internal tools improve employee productivity?
+Internal tools improve productivity when they reduce searching, retyping and avoidable handovers. An agent who can view delivery and payment status together may resolve a request in one call. Compare accurate resolutions per paid hour and monitor reopened cases to check quality.
+Should businesses build or buy internal software?
+Buy software when it supports everyday work and unusual cases at a reasonable total cost. Consider custom development when important rules repeatedly force employees into separate spreadsheets. Test a configuration change or integration first if the gap occurs between two otherwise useful products.
+How can businesses calculate the ROI of internal tools?
+Choose a period, subtract all project and operating costs from realised financial benefits, divide the difference by total costs and multiply by 100. Track recovered staff time separately unless it reduces spending or creates measurable additional contribution after related costs.
+What would you change first?
+If your employees could eliminate one repetitive or frustrating task from their working day, what would it be?
+Cover the spreadsheet owner’s shift. Could an undocumented colour code lead managers to promise reserved stock? As orders grow, keeping lists aligned may require extra staff.
+Bring one example to your next operations meeting
+Record the handovers, monthly volume and desired outcome. Could you remove a step before investing in automation?
+A focused tool can free staff time, reveal delays and improve customer service. Check that these gains justify ongoing costs.
+Talk to Eldotz
+Describe your systems, bottleneck and desired improvement. Bring one typical case and one exception, leaving out confidential details.
+At Eldotz, we can help you explore custom internal applications, workflow automation and integrations that simplify daily work.
