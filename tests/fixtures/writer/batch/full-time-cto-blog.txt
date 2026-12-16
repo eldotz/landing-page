@@ -1,0 +1,111 @@
+Not Every Startup Needs a Full-Time CTO
+What decision is waiting for a CTO?
+It’s Friday afternoon. An early customer wants your app to connect to their inventory system. Sales wants to promise a date. A developer can estimate the work. You still have to decide whether the integration belongs on the roadmap and who will maintain it after launch. Does every startup need a full-time chief technology officer (CTO)? No. Every startup needs clear ownership of technical decisions from the beginning. Whether that takes a full-time executive depends on how often those decisions arise, how far they reach, what happens if they go wrong and who can already make them.
+A nontechnical founder can launch without a CTO if someone competent can assess feasibility, someone has authority to make trade-offs and someone owns delivery and support. In a small team, one engineer might design the integration, build it and answer the first support call. You might decide that winning this customer is worth pushing another feature back. Sales needs both answers before giving the customer a date.
+When someone says “We need a CTO,” ask what they wanted that person to do on Friday. Set a direction for which systems your company will support? Choose how the app should handle a failed update? Write and test the code? Those are three different jobs. Funding stage, headcount and titles give you context, but none tells you which job went undone.
+Key factors in choosing technical leadership
+What actually got stuck in the last month?
+Look at the work people were ready to do when they stopped. If the team agreed what to build and how to build it, a growing queue of features points to a shortage of delivery time. A hands-on senior engineer could take a feature through release. If developers started work but kept waiting for someone to settle design questions or review changes, an engineering lead with time to coach and decide could unlock work already under way.
+Now look outside the engineering queue. If sales keeps agreeing to requests and the founder keeps discovering their technical cost afterward, another developer could simply help the company accumulate obligations faster. Someone needs to join the commercial discussion early enough to change the answer.
+How often does the decision recur?
+An occasional architecture review can fit a scheduled session. A specialist can inspect a proposed design and leave recommendations that your engineer has the authority to act on. A fractional CTO can take broader responsibility on an agreed part-time schedule. Check the interval between a question arriving and an answer being needed. Two hours on Thursday may be plenty for a design review and useless for a customer renewal on Tuesday.
+A full-time CTO becomes a serious option when product priorities, staffing and customer terms routinely depend on each other. Consider a founder who spends each morning reconciling yesterday’s promises with today’s engineering plan. Who could attend those conversations, decide what to defer and still be there to see whether the decision worked?
+How costly is a wrong decision to reverse?
+Try pricing the way out. Changing an internal reporting tool might take an afternoon and a note to colleagues. With a long-term integration, a customer may schedule its own rollout, train staff and stop using its old process. Withdrawing support would then require the customer’s cooperation. Get technical input before sales makes a commitment that someone else will build their operations around.
+Figure 1. Match the blocked work to the support you need.
+Who already has authority and context?
+Ask the engineer closest to the work what they would decide today if they had permission. They may already know which design is maintainable and which deadlines depend on customer access. The missing piece might be your agreement that they can approve routine changes and pause a risky estimate. Name who advises, who makes the call and who will check the result after release.
+Which arrangement fits the work?
+Choose the person and agreement together. The same title can cover different hours, authority and hands-on work. Ask a candidate to walk through the Friday request and say where their responsibility would end.
+Arrangement
+Problem it addresses
+Availability to verify
+Startup still owns
+Poor fit when…
+Full-time CTO
+Competing investments across teams
+Daily decisions and customer discussions
+Business priorities and executive mandate
+Most open work is coding a defined release
+Fractional CTO
+Recurring strategic reviews
+Scheduled time and urgent response
+Interim decisions and implementation
+Material decisions wait between sessions
+Senior engineer or lead
+Build capacity or daily technical direction
+Coding, review and coaching time
+Commercial terms and delegated authority
+The role requires ungranted budget authority
+Specialist advisor
+A narrow question needing expertise
+Review window and follow-up
+Decision and implementation
+The same issue needs daily ownership
+Project delivery partner
+Defined product or release
+Build milestones and handover support
+Acceptance, operation and strategy
+Nobody can accept or maintain the release
+Should your first technical hire be a CTO or a senior engineer?
+Hire a senior engineer if you can explain what the first release must do and give that person the authority to build and operate it. In an interview, describe the inventory request and ask what they would need before estimating it. If your hardest question is which customers you can afford to support, look for someone who can work through that choice with you and take responsibility for the engineering commitments that follow.
+A technical co-founder is a different decision again. You are choosing someone to share ownership and long-term decisions about the business. Before discussing equity, ask whether you would want to make difficult product, funding and hiring choices together even after the first release is finished.
+Review your last five technical decisions
+Use five real decisions, including any that moved quickly. For each one, name the person who could give a binding answer. If everyone attended the meeting and nobody could decide, write “unassigned.” Record the time between needing the answer and receiving it. Describe what happened to the customer or the team while they waited. Keep the example for reference. Replace the prompts in each of the next five rows with your own entries.
+Decision
+Who owned it?
+How long did it wait?
+What was the consequence?
+What support was missing?
+Offer daily sync?
+Founder
+Two days
+Sales deferred its reply
+Engineer to check data access
+1. Describe the choice
+Name the owner
+Enter elapsed time
+Describe the effect
+Name the missing support
+2. Describe the choice
+Name the owner
+Enter elapsed time
+Describe the effect
+Name the missing support
+3. Describe the choice
+Name the owner
+Enter elapsed time
+Describe the effect
+Name the missing support
+4. Describe the choice
+Name the owner
+Enter elapsed time
+Describe the effect
+Name the missing support
+5. Describe the choice
+Name the owner
+Enter elapsed time
+Describe the effect
+Name the missing support
+Five delayed implementation choices suggest you should look at engineering capacity, review time and delegated authority. Five customer commitments that nobody had authority to assess point to a gap in technical leadership at the point of sale. If the entries tell different stories, circle the one with the greatest consequence. Ask who could have changed that outcome and how soon they would have needed to act.
+Limitations of each arrangement
+What would a full-time CTO own in the first quarter?
+Hire a full-time CTO when the work calls for sustained executive ownership. Imagine two teams building incompatible ways to connect customers while an enterprise buyer asks for a support commitment. Each engineering manager can defend their own plan. Neither can move people between teams or decide which commitment the company should carry. If that conflict keeps landing with you, a CTO with authority over engineering investment can set a common direction and stay accountable for the transition.
+Hiring too early has a visible cost too. Write down what this person would own in their first quarter and how much of the week they would spend writing or reviewing software. If the only pressing outcome is a working mobile release, a senior engineer who wants to build it may be a sounder first technical hire. If scope and acceptance criteria are settled and you have someone to take the product over, a defined build can also make sense.
+Who acts between sessions or beyond their mandate?
+A fractional leader needs a workable arrangement for decisions between sessions. Give an engineer authority to resolve ordinary questions. Agree what triggers a call, how soon the leader can respond and where the delivery team will find the decision. Watch what happens the first time a deadline moves. If the team regularly waits or proceeds on a guess, the arrangement needs more coverage.
+A senior engineer can recognise an unwise promise and still lack authority to change it, approve a budget or hire help. Tell sales which commitments require that engineer’s review. Tell the engineer what they can approve and which choices come back to you. A specialist advisor needs a named recipient for the same reason. A thoughtful review has little effect if nobody can accept its recommendations or explain why they chose another course.
+Can a development partner replace a CTO?
+A partner can deliver an agreed product. Company-wide technology strategy still needs an owner with the authority to weigh one customer, team or investment against another. Even an excellent release can leave you dependent on its builders if nobody inside the business knows how to deploy an update or investigate a failure.
+Keep the code repository, hosting, and release accounts under company control. Name an internal owner and give them time to practise a release and recovery with the partner before handover. Keep significant decisions where that owner can find them. AWS’s guidance on architectural decision records suggests recording the circumstances, the choice, and its consequences. For the integration, one paragraph on why you promised daily updates could save a future engineer from treating that limit as a bug. AWS guidance on decision records
+What would each option cost over the next 90 days?
+Take the inventory request as a test case. With a project partner, who on your payroll will get access to the customer’s system, review the demonstration and take the first support call? With a fractional leader, what work can continue while a decision waits? For a full-time hire, which of those hours would the hire absorb, and which would still fall to you? Put the answers beside each quote or compensation estimate so you can compare the same work.
+Compare the alternatives over the same quarter. Start with compensation or fees, then add the founder hours each option needs, time lost waiting for decisions, likely rework and the effort of handing the product over. Use your last five decisions to identify which costs you actually incurred. Where you lack an estimate, ask who bears the cost if an assumption fails.
+How Eldotz would identify the gap before proposing a build
+We’re a startup focused on B2B mobile apps and workflow automation. On Friday, we’d start with the customer’s actual words and the reply they’ve received. Is a connection a condition of purchase, or did someone simply ask whether it was possible? Who can approve a roadmap change? What can the existing team maintain? Which assumption would we have to test before anyone could give sales a defensible estimate?
+If you’ve decided that a daily inventory update earns its place on the roadmap, the open question might be whether the customer’s system exposes the changes you need. We could help scope a feasibility test using representative records and agreed access. We’d aim to demonstrate one update from end to end, including what the operator sees when a record fails. The output would include the demonstrated workflow, documented constraints, an effort estimate with its assumptions and a named handover owner. You could use that evidence to commission a defined implementation or narrow the promise.
+Figure 2. Illustrative ownership of a customer request, from priority to support.
+If three customers are asking for different update schedules and two teams are already designing separate connectors, another build would leave the hardest decision open. We’d ask who can choose a common support policy and fund it across teams. Recurring exceptions, conflicting estimates and commitments made before engineering review would point us toward ongoing internal or fractional technical leadership first. How quickly those decisions need an answer would help you choose between them.
+Write the responsibility before the job title
+Complete this sentence before you open a role or commission a project. “Over the next 90 days, this person must own ___, have authority to ___, and be available when ___.” Read it to the person who was waiting on Friday. Would that arrangement have got them a decision in time? Does the work need a full-time executive, a different hire or a clearly scoped project?
+Revisit the sentence when another team starts making related choices, a customer needs stronger support commitments or decisions routinely wait longer than the business can afford. If you’d like to talk it through with Eldotz, share what you’re trying to build, which decision is holding it up and who will own the software after launch. A few sentences are enough to enquire.

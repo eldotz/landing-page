@@ -1,0 +1,12 @@
+Software Rebuilding vs Refactoring: How to Make the Right Decision.
+Your team needs two weeks to change one report. Is that a reason to rebuild the system? Imagine a distributor whose billing and inventory still work well. Finding out where those two weeks went could help you decide how much of the application needs attention.
+Key factors
+Refactor when the report produces the right figures but developers must update the same calculation in several places. Each copy takes time to check, and missing one can leave totals out of step. Refactoring improves the code’s internal structure while preserving its observable behaviour.
+Replace the reporting component when it can no longer answer questions the business needs answered and the rest of the application still serves its users.
+Assess a broader rebuild when the same constraint affects several essential workflows and tests show that local changes cannot meet future requirements.
+Limitations
+Refactoring needs reliable checks on existing behaviour so a change in totals gets noticed. Partial replacement requires agreement on which system owns shared data, including who can update invoice records. A rebuild can overlook rules that staff rely on, such as how a credit issued this month appears against last month’s invoice. Include migration, training and the cost of running both systems in your comparison.
+How Eldotz would handle it
+We’d ask your team to walk us through the last report change and show us where those two weeks went. We’d capture representative outputs, including the credit adjustment, and test a limited change to one duplicated calculation.
+We’d then ask finance to reconcile the figures and a developer to make a comparable rule change. You could judge whether the totals still agree, whether the second change takes less effort and which constraints remain. We’d use those findings to recommend further refactoring, replacement of the reporting component or an assessment of a broader rebuild.
+Before you approve the next development budget, ask your team one question. What could we test in one component before funding a rebuild?

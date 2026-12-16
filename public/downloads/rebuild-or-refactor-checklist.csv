@@ -1,0 +1,13 @@
+﻿Assessment question,Yes,No,Unknown,Evidence or notes
+Does the software still meet core business requirements?,☐,☐,☐,
+Are problems concentrated in a few components?,☐,☐,☐,
+Is the underlying technology still supported?,☐,☐,☐,
+Can important functionality be tested reliably?,☐,☐,☐,
+Are existing business rules documented?,☐,☐,☐,
+Can performance issues be resolved independently?,☐,☐,☐,
+Is data migration necessary?,☐,☐,☐,
+Can the architecture accommodate planned growth?,☐,☐,☐,
+Can we maintain two systems during transition?,☐,☐,☐,
+Is the expected investment financially justified?,☐,☐,☐,
+Have daily operations staff been consulted?,☐,☐,☐,
+Have we evaluated incremental modernization?,☐,☐,☐,

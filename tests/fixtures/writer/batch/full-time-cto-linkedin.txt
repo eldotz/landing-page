@@ -1,0 +1,14 @@
+Not Every Startup Needs a Full-Time CTO
+A customer asks for a new integration. Your developer can estimate the work. Who decides whether sales should promise it? Imagine you’re the founder taking that call. You have enough people to build the feature, yet nobody has clear authority to decide whether supporting it for years is worth delaying another release.
+Key factors
+Look at your last five delayed decisions and ask three questions.
+What was waiting? A backlog of well-defined features may call for a hands-on engineer or delivery partner. Repeated trade-offs across products and teams may need technical leadership.
+How often does this happen? Occasional roadmap decisions may suit a fractional chief technology officer (CTO). Daily decisions affecting customers, hiring and engineering investment can justify a full-time CTO.
+Who has authority? Name who can recommend a course of action, who can approve it and who owns the consequences after launch.
+Limitations
+A full-time executive who spends little time writing or reviewing code can leave your delivery backlog untouched. A fractional leader’s Thursday review may come too late if urgent decisions land every morning. A development partner can deliver the integration while you still own the decision to promise it and the responsibility for keeping it running.
+How Eldotz would handle it
+We’d ask what sales has already promised, which technical assumption needs testing and who will maintain the integration. If you’ve decided the feature belongs on the roadmap, we could scope a feasibility test around one question: can your mobile app reliably receive an inventory update from the customer’s system? The result would help us define the build for that workflow automation.
+If similar commitments keep getting stuck across teams, we’d suggest agreeing who can approve them before commissioning more development.
+Try writing this sentence: “Over the next 90 days, this person must own ___ and have authority to ___.”
+If a decision is holding up your project, contact Eldotz and tell us what you’re trying to build.

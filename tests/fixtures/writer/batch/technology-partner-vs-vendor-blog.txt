@@ -1,0 +1,94 @@
+Technology Partner vs Software Vendor: What's the Difference?
+Introduction — What changes when you hire a technology partner?
+Imagine two suppliers quoting for a field-service app. Both say technicians can attach photos to a completed job. Someone asks, “What happens if the technician taps Submit in a basement with no signal?” One supplier priced an approved specification. The other allowed time to observe technicians and test the connectivity assumption.
+Businesses often use “software vendor” for a supplier providing a product or defined deliverables, and “technology partner” for one involved in discovery, technical decisions and ongoing planning. The labels overlap. Scope, authority, deliverables and support commitments give you firmer evidence of what you’re buying.
+In the basement, the technician needs to know whether it’s safe to leave. Upstairs, the office needs to know whether it can invoice. The same Submit button could mean “saved on this phone” to one person and “received at the office” to the other. Before comparing prices, find out who has allowed for that conversation and what each estimate assumes the answer will be.
+A vendor may also license an existing product. Here, both suppliers are competing for the same custom development work. Either could offer a tightly specified build or help shape the requirements. Start by deciding which questions your own team can already answer.
+Bring the original brief to the meeting and underline what it actually says about photos. Ask both suppliers to finish the sentence “We have assumed that the technician can leave when …”. Read their answers to the office manager. A disagreement at this point costs a conversation. After the team has designed the screens, written training materials and agreed an invoicing process, the same disagreement could reopen all three pieces of work.
+Which engagement fits this project?
+Start at the top and follow each answer. After discovery, return to the choice with the evidence you gained.
+Key factors — What should you expect each supplier to own?
+Ask each supplier to follow one requirement from the first conversation through handover. Where will they investigate, where will they wait for your approval, and what evidence will your staff receive? The two arrangements below are examples you could negotiate. Use the last column to find the corresponding commitment in each proposal.
+Buying decision
+Defined delivery engagement
+Ongoing technology partnership
+What to verify
+Requirements discovery
+Buyer supplies tested requirements
+Supplier observes staff and tests assumptions
+Sample discovery output
+Scope changes
+Quote a variation against the brief
+Review options at each planning meeting
+Written change request
+Commercial approval
+Named buyer approves extras
+Budget owner authorises each phase
+Decision owner and spending limit
+Acceptance testing
+Run agreed checks at handover
+Demonstrate each usable increment
+Sample acceptance check
+Post-launch support
+Specify cover after handover
+Agree continuing cover and exclusions
+Written hours and incident contact
+Handover
+Transfer agreed items at milestone
+Maintain a handover record as work evolves
+Inventory and exit terms
+How clear is the work?
+A capable vendor can quote a defined build when you can show what success looks like. Suppose you need a new export from an existing application. Give the supplier example records, the required columns and an output file the receiving system already accepts. Your analyst can run the finished export against those examples. If the format and volume are settled, the supplier has something concrete to estimate.
+An offline mobile workflow calls for a different conversation. Staff may close the app between visits or share a device at the end of a shift. Ask a technician to show what actually happens on an ordinary round. Watching people work with their usual equipment can reveal constraints a meeting misses. Either supplier could use a short discovery phase to investigate the most expensive assumption before pricing the build. GOV.UK guidance on observing users
+Who has the authority to decide?
+Give the supplier authority to investigate technical options and name a business owner for the operating rule. A developer can establish whether a phone can save photos and send them later. The operations manager must decide whether a technician may mark a job complete before the office receives those photos. That decision determines what customers and colleagues can safely infer from the word “complete”.
+If departure is allowed, the interface could say “Visit finished — photos pending”. Acceptance would include closing the app, reopening it and confirming receipt after reconnection. The estimate needs to cover that pending state and the office view. If receipt is compulsory before completion, a technician instead needs a clear blocked status and instructions for leaving a site without signal. Ask for the revised estimate against whichever rule the manager approves.
+For an agency buying on a client’s behalf, separate authority over spend from authority over staff policy. An agency producer may approve another day of design while only the client’s operations lead can authorise a change to job completion. Put both names in the decision record, with the latest date each can respond without holding up the next demonstration.
+Who decides when a requirement changes?
+Illustrative arrangement. Read from left to right. Name the people who can approve the spend and accept the work.
+What does each price actually include?
+Compare the cost of reaching the same acceptance point. On a single sheet, line up discovery fees, build costs, staff time, change approval and support coverage. Ask each supplier to mark what is included, excluded or still an estimate. A fixed fee or a time-and-materials rate can be used in either relationship. Neither tells you who will spend an afternoon observing technicians.
+One proposal might include a prototype and two office reviews. The other might price implementation on the assumption that your team supplies an approved offline rule. Add your team’s time to prepare that rule and run acceptance. For support, check covered hours, who acknowledges a failure and whether investigation or fixes cost extra. A promise to acknowledge a ticket answers a different budget question from a commitment to fix it.
+Give Both Suppliers the Same Five Questions
+Take this worksheet to the review. Give each supplier the same scenario and record their answer in their own words. Ask them to identify where the commitment appears in the proposal or what they would add before you sign.
+Question
+Supplier A
+Supplier B
+Evidence to request
+Which assumption would you test before committing to the estimate?
+Assumption and proposed test
+If that assumption proves wrong, what happens before we incur additional cost?
+Change approval and cost limit
+Which decision needs someone from our business, and when?
+Named owner and decision date
+What will our staff be able to demonstrate before we accept the work?
+Sample check and pass condition
+If we change suppliers after launch, what will our next team receive?
+Handover inventory and exit terms
+Limitations — Where can either working arrangement fall short?
+When the specification misses a working condition
+A defined build can pass every agreed check while a technician still has to type the report twice. The warning sign is a demonstration that starts and finishes on office Wi-Fi while staff keep paper copies for the journey back. Invite a frontline employee to run acceptance on a representative device. Ask them to finish a visit under the conditions they normally face and show the office what arrived. If the written check passes but the employee still needs paper, record the gap and decide who will price the change.
+When discovery keeps spending without settling a decision
+An ongoing partnership needs an end point for each investigation. Read the last two sets of meeting notes. If both ask whether jobs can close offline and neither names the person who can decide, another workshop has little to work with. Agree a time limit, cost ceiling, demonstration and written recommendation. The budget owner should decide on a named date whether to fund implementation, narrow the work or stop. Discovery has value even if its evidence persuades you to stop. GOV.UK discovery guidance
+When one person holds the release instructions
+Either arrangement can leave you waiting on one person when a release fails. A warning sign is a support plan that names a developer without identifying a deputy or an incident contact. Ask an authorised colleague to locate the release instructions, confirm they can access the relevant accounts and identify who would own a reported failure. Have them explain how the office would receive the next update. Record missing access or instructions while the usual developer is available to correct them.
+Which purchase would you make today?
+For the export, buy defined delivery if the receiving system accepts the sample and your analyst can test the result. One fact could reverse that recommendation: different customers require incompatible formats. Investigating their needs could change the design enough to justify a separate discovery fee.
+For the field app, fund ongoing technical involvement if changes to dispatch, field reporting and invoicing repeatedly affect each other. You need someone to revisit the consequences with the people doing the work. An approved offline workflow already tested across all three teams would reverse that recommendation. With the policy settled, you could buy implementation against the agreed check.
+How Eldotz would handle it — What the client would see before committing
+We’re a startup focused on custom software, mobile applications and workflow automation. For the field-service app, we’d ask a technician to show us an ordinary submission and one made with unreliable connectivity. Then we’d sit with someone in the office and ask them to point to the evidence that lets them close the job. If they wait for an image, which image is it, and how do they know it belongs to that visit?
+We’d map the steps from saving the report to receiving it in the office. Beside the step where the two accounts diverge, we’d write the unresolved assumption, name the operations manager responsible for deciding it and propose an acceptance check. The client could correct the map or the decision owner before either became an estimating assumption.
+What would a technician and the office demonstrate?
+A technician can save a report offline, see that it is pending, reconnect and confirm that the office received exactly one report with its photos. We’d ask an office colleague to open that same report, count the attachments and confirm the job status. That last step gives the buyer a way to distinguish a successful upload message on the phone from a usable record in the office.
+If the behaviour is already understood and approved, we could scope a defined build. The client would see the agreed workflow, what the estimate covers and the evidence due at acceptance. A later request to change when invoicing begins would go back to the named owner with its cost and timing implications before additional work starts.
+If operating conditions or business rules remain uncertain, we could propose a limited discovery phase with an agreed cost boundary, a demonstration and a decision date. We’d state what the demonstration can establish and which conditions it leaves untested. At the review, the client could use the results and revised estimate to approve a build, restrict the first release to one team or pause until an office policy is settled.
+We’d also agree what the client can take away if they pause. For instance, a dated workflow map, the technician’s observations and the accepted wording for each job status could help an internal team resume the discussion later. The client could ask another supplier to estimate against those findings where the agreement permits. That makes the discovery proposal easier to judge on its own merits.
+Frequently asked questions
+Can a vendor become a technology partner? Yes. Start with the next decision you need help making. Agree who the supplier can speak to, what advice you expect and what you will pay for it. Record the change in scope so a successful first build doesn’t become an open-ended commitment by default.
+Does a small project need ongoing collaboration? A small project with a known output and an available buyer to test it can suit defined delivery. If one unresolved rule affects several teams, buy enough investigation to settle that rule, then revisit the case for continuing.
+Who owns the software? Check the agreement and applicable law. Identify the rights you receive in custom code, the supplier’s existing components and third-party software. For example, UK guidance explains that commissioning work does not automatically make the commissioner its copyright owner. Ask about the rights needed for a replacement team to maintain your application. UK Intellectual Property Office guidance
+How can we switch suppliers? Check exit terms, licences and applicable law, then agree what can be transferred, when and at whose cost. Ask a replacement maintainer to locate the source, access the approved environment and follow the release instructions. Record any dependency that still requires the outgoing supplier’s permission or help.
+Conclusion — Ask both suppliers what happens next
+Back in the proposal meeting, the basement question now has an owner. If the buyer’s operations lead can supply a tested offline rule, the defined build may be the better purchase. If the technician and the office still disagree about what closes a job, paying the second supplier to investigate may be money well spent. Either choice becomes defensible once the proposal identifies who tests offline behaviour, what the buyer must see at acceptance and who approves extra work.
+Take one question to your next supplier meeting: “If a user shows us tomorrow that the brief is wrong, what would you do next, what would it cost, and which decision would still be ours?”
+If you’d like to discuss the choice, contact Eldotz. Share the workflow you want to improve, what you have already decided and the part where you would value technical input.

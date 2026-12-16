@@ -146,10 +146,10 @@ function ArticleImage({ image }) {
   );
 }
 
-function SourceContent({ blocks }) {
+function SourceContent({ blocks, heading: Heading = "h3" }) {
   return blocks.map((block, index) => {
-    if (block.type === "text") return <p key={index}>{block.text}{block.link && <> <a className="article-inline-link" href={block.link.url} download={block.link.download}>{block.link.text}</a></>}</p>;
-    if (block.type === "heading") return <h3 className="article-source-heading" key={index}>{block.text}</h3>;
+    if (block.type === "text") return <p className="article-source-text" key={index}>{block.runs ? block.runs.map((run, i) => run.url ? <a className="article-inline-link" href={run.url} key={i}>{run.text}</a> : run.text) : block.text}{block.link && <> <a className="article-inline-link" href={block.link.url} download={block.link.download}>{block.link.text}</a></>}</p>;
+    if (block.type === "heading") return <Heading className="article-source-heading" key={index}>{block.text}</Heading>;
     if (block.type === "list") return <ul key={index}>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>;
     if (block.type === "image") return <ArticleImage key={index} image={block.image} />;
     if (block.type === "table") {
@@ -200,13 +200,13 @@ function Article({ post }) {
           </div>
         </header>
         <div className="container article-layout">
-          <aside className="article-aside"><div className="article-aside-sticky"><span className="section-label"><span className="label-square" /> IN THIS NOTE</span><ol>{post.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index + 1}`}>{String(index + 1).padStart(2, "0")} <span>{section.heading}</span></a></li>)}</ol><a className="article-contact" href="/#contact">Talk through a challenge <Arrow /></a></div></aside>
+          <aside className="article-aside"><div className="article-aside-sticky"><span className="section-label"><span className="label-square" /> IN THIS NOTE</span><ol>{post.sections.map((section, index) => <li key={index}><a href={`#section-${index + 1}`}>{String(index + 1).padStart(2, "0")} <span>{section.heading}</span></a></li>)}</ol><a className="article-contact" href="/#contact">Talk through a challenge <Arrow /></a></div></aside>
           <div className="article-body">
             <p className="article-intro">{post.intro}</p>
             {post.introBlocks?.length > 0 && <div className="article-lead"><SourceContent blocks={post.introBlocks} /></div>}
             {post.flow && <FlowChart flow={post.flow} />}
             {post.sections.map((section, index) => (
-              <section className="article-section" id={`section-${index + 1}`} key={section.heading}>
+              <section className="article-section" id={`section-${index + 1}`} key={index}>
                 <span className="article-section-number">{String(index + 1).padStart(2, "0")}</span>
                 <h2>{section.heading}</h2>
                 <SectionContent section={section} />
@@ -229,6 +229,24 @@ function Article({ post }) {
                     <div className="article-subsection" key={section.heading}>
                       <h3>{section.heading}</h3>
                       <SectionContent section={section} />
+                    </div>
+                  ))}
+                </div>
+              </details>
+            )}
+            {post.alternateGuide && (
+              <details className="article-short-version article-alternate-guide">
+                <summary>Read the alternate buyer’s guide</summary>
+                <div className="article-section">
+                  <h2 id="alternate-guide">{post.alternateGuide.title}</h2>
+                  <p>{post.alternateGuide.excerpt}</p>
+                  <ArticleImage image={post.alternateGuide.image} />
+                  <p>{post.alternateGuide.intro}</p>
+                  <SourceContent blocks={post.alternateGuide.introBlocks} heading="h4" />
+                  {post.alternateGuide.sections.map((section) => (
+                    <div className="article-subsection" key={section.heading}>
+                      <h3>{section.heading}</h3>
+                      <SourceContent blocks={section.blocks} heading="h4" />
                     </div>
                   ))}
                 </div>

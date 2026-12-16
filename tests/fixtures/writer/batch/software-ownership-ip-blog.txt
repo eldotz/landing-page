@@ -1,0 +1,402 @@
+Software Ownership and Intellectual Property: What Founders Should Know
+You paid for every feature. Could you hire someone else to release the next update?
+Who owns software developed by a freelancer or software development company? Applicable law, the contract, each contributor’s employment or contractor status and the rights attached to each component determine ownership. Payment alone may leave rights with the developer. The UK Intellectual Property Office explains one example of how these rules work.
+Imagine a booking startup switching agencies. The outgoing agency controls the repository and cloud billing. The contract says “delivery” but says nothing about copyright. Nobody can find the deployment notes, and the calendar requires a separate licence. A pricing error is costing the startup money every day, yet the founder cannot arrange a release.
+For founders, software ownership and intellectual property affect everyday decisions. A stalled fix can interrupt sales. During fundraising or an acquisition, uncertainty over replacement costs can slow negotiations and influence how a buyer values the product.
+If your development partner stopped working with you tomorrow, could your business legally and technically continue operating, maintaining and improving its software?
+This guide provides general information. Ask qualified counsel to review your agreements and the laws that apply to your company and contributors.
+What is software intellectual property?
+Software intellectual property (IP) covers rights in parts of a product, from the code that calculates a fare to the artwork passengers see. Different people can hold different rights in the same application.
+Where does the idea end and the implementation begin?
+Consider a service that matches passengers travelling in the same direction. Copyright protects original expression, such as the particular code a developer writes. It does not give the author a monopoly over the idea of sharing a ride. A competitor might write different code to solve the same problem.
+IP Category
+What It May Protect
+Business Example
+What Founders Should Verify
+Copyright
+Original code, manuals, artwork and interface designs
+A fare calculator and its illustrated guide
+Who created each item and which rights were transferred?
+Patents
+Qualifying inventions where local eligibility and other requirements are met
+A new technical method of processing sensor signals
+Has counsel assessed eligibility and the countries covered?
+Trade marks
+Distinctive signs identifying commercial origin
+The app’s name and logo
+Who holds registrations, for which markets and services?
+Trade secrets
+Valuable confidential information kept secret through reasonable measures
+Unpublished dispatch rules
+Who can read, copy or disclose the rules?
+Licensing rights
+Permission to use someone else’s work within agreed limits
+A map embedded in the app
+Does the licence cover paid trips and every launch region?
+Three questions about one map
+The business may own the route display it commissioned, license the underlying map and let an agency administer the map account. Each relationship needs different evidence. Look for a signed transfer, the provider’s terms and an account recovery test.
+A licence is a permission, not a separate form of IP protection. Owning new code does not expand your rights in the mapping technology that existed before the project.
+Who owns the software you pay to develop?
+Start with the person who created each deliverable. Trace how the rights your business needs passed from that person to the company named in your agreement. This record is often called the chain of title.
+Under UK guidance, an employer generally owns copyright in work an employee creates in the course of employment, subject to contrary agreement. A commissioned creator generally starts as owner. Check local rules before applying either conclusion elsewhere.
+Development Model
+Potential Ownership Arrangement
+Key Risk
+What to Confirm
+In-house team
+Employer may hold rights in work within job duties.
+A side project enters the product.
+Check employment terms, duties and earlier work.
+Freelancer
+Creator may retain copyright and license use.
+A replacement cannot adapt the code.
+Review the services contract and signed transfer or licence.
+Agency
+Agency assigns agreed work and retains its toolkit.
+A subcontractor’s work is missing from the transfer.
+Check supplier terms and contributor records.
+Offshore team
+Local rights may pass through several entities.
+Transfer formalities differ.
+Review local contributor agreements with counsel.
+White-label partner
+Supplier owns the platform. Agency gets branding rights.
+Client resale exceeds permission.
+Check reseller terms for sublicensing and client support.
+Co-founder
+Founder may hold prototype rights personally.
+The company cannot transfer its core asset.
+List earlier code in a founder assignment.
+SaaS subscription
+Provider retains software. Customer buys service access.
+Cancellation cuts off records.
+Read export, retention and termination terms.
+Custom framework build
+Company may own additions. Framework stays licensed.
+Deployment exceeds licence scope.
+Check framework terms against planned distribution.
+Who wrote the first version?
+If two founders and a contractor built a prototype before incorporation, match their contributions to dated releases. Ask counsel to document any missing transfers to the new company. A signature from one founder may leave the others’ contributions unresolved.
+Which assets should your business control?
+Give the company a reliable way to recover every account that could halt sales, releases or customer support. A supplier can operate a managed service if the agreement explains how you retrieve your work and resume operations elsewhere.
+Figure 1. Use each label as a planning choice. Check the actual rights and account roles for your product.
+Follow one transaction from screen to settlement
+Ask your team to trace a booking through the mobile app, web interface, backend service, custom API and payment gateway. Include the business rules that calculate a refund and the automation that emails a receipt. Who can change each step?
+For a mobile release, identify who can publish through Apple Developer and Google Play Console. Apple’s transfer process involves both Account Holders. Google Play requires active, registered accounts on both sides. Review linked services before fixing a transfer date.
+Asset ownership inventory
+Replace the prompts with names, account roles and evidence links. Use one row per service. Record where access is managed and keep passwords out of this document.
+Asset
+Current Rights Holder
+Account Administrator
+Required Access or Rights
+Verification Evidence
+Source repository
+Code owner
+Organisation owners
+Read, maintain and recover branches and history
+Role list and release tags
+Mobile, web and backend code
+Authors or assignee
+Engineering lead
+Build clients, APIs and workflows
+Build from a tagged release
+Design system and brand
+Designer or company
+Workspace owner
+Edit layouts, illustrations and logos
+Editable files and font licences
+Cloud and hosting
+Subscriber
+Billing and technical leads
+Renew, deploy and restore environments
+Invoice and restore log
+Domain and DNS
+Registrant
+Registrar admin
+Renew and change routing
+Renewal and recovery test
+Customer and transaction records
+Record contractual rights
+Database lead
+Export, restore and delete as permitted
+Sample export and retention plan
+App stores
+Publisher
+Account holders
+Publish updates and request transfer
+Role and eligibility check
+Technical records
+Author or assignee
+Docs owner
+Share and update architecture, API and database notes
+Dated deployment guide
+Payments, messaging, email and analytics
+Provider or licensee
+Service admins
+Change integrations and billing
+Subscription and API register
+Backup storage
+Subscriber
+Recovery lead
+Retrieve and restore copies
+Last tested recovery date
+Who can act if the administrator leaves?
+GitHub recommends at least two organisation owners. Test recovery with a second authorised person. For managed hosting, record who can request an export, how long it takes and what the supplier charges.
+Code ownership does not settle rights over customer records. Agree permitted uses, retention, deletion and export formats. Where the EU GDPR applies, review controller and processor duties, including end-of-service arrangements under Article 28.
+Software ownership vs software licensing
+An assignment transfers specified rights. It can cover all transferable rights in a deliverable or only some of them. A licence lets someone exercise defined rights while ownership stays with the rights holder. The UK copyright guide describes local writing and signature requirements for a copyright transfer.
+An exclusive licence can reserve a particular use to one licensee. A non-exclusive licence allows others to receive similar permission. “Perpetual” addresses duration. Check termination provisions separately. A subscription typically ties access to an active paid term.
+Evaluation Factor
+Assigned Ownership
+Licensed Software
+Modification rights
+Check that adaptation rights passed.
+Check permitted changes and who can make them.
+Distribution rights
+Limited to rights acquired in each part.
+Check channels, territories and notices.
+Commercial use
+Subject to retained and third-party rights.
+Check resale, hosting and usage limits.
+Transferability
+Review prior grants and restrictions.
+Consent or a new licence may be needed.
+Source code availability
+Specify delivery separately.
+May include source or only a hosted service.
+Maintenance
+Budget for staff or contracted support.
+Check updates, exclusions and response times.
+Ongoing payments
+Hosting and support costs can continue.
+Fees may be recurring, one-off or absent.
+Termination
+Check the effect on completed transfers.
+Check expiry, breach and survival terms.
+Vendor dependency
+Can persist through tools and know-how.
+Depends on alternatives and migration rights.
+Example: selling the booking product
+Suppose the startup owns its scheduling code, uses an open-source web framework and rents a commercial calendar for one website. A hotel chain now wants a branded copy for each property. Before quoting, check whether the calendar permits redistribution and whether each hotel needs a subscription. That answer changes the price of every sale.
+12 software ownership mistakes founders can prevent
+Use a project milestone to test each assumption. A specific request for evidence makes a gap easier to resolve while the people who did the work are still available.
+1.  Treating an invoice as a transfer  An invoice can prove payment while leaving resale rights uncertain. Ask for the document granting those rights.
+2.  Starting on a handshake  A verbal brief can leave the admin dashboard outside scope. Agree a written deliverables list before the first sprint.
+3.  Accepting vague IP wording  “Client owns the solution” may leave reusable modules disputed. Identify the files covered and when rights pass.
+4.  Using personal accounts  A departed developer’s phone may receive every recovery prompt. Test a company recovery route before launch.
+5.  Taking only the finished app  An installer gives the next team little to edit. Require a build from the delivered source.
+6.  Missing paid dependencies  A trial account can expire during a campaign. Record each service, renewal date, cost and billing owner.
+7.  Skipping open-source checks  A release may omit required notices. Review the exact versions and inspect the distribution package.
+8.  Deferring documentation  An undocumented setup step can delay a repair. Ask someone unfamiliar with the project to follow the guide.
+9.  Overlooking subcontractors  The agency may lack rights to artwork it outsourced. Match each contribution to a grant covering your intended use.
+10.  Leaving exit costs open  Migration may require unbudgeted supplier time. Agree rates, export formats and deadlines before work starts.
+11.  Forgetting the prototype  A founder’s original code may sit outside company records. Review dated commits and arrange any necessary transfer.
+12.  Trusting a demonstration  The original developer may rely on local settings. Have a second team ship a small change in a test environment.
+What should the development agreement cover?
+Use these questions in commercial discussions. Add answers and document references in the last column. Have local counsel check the transfer mechanism, legal formalities and dispute provisions.
+Agreement Provision
+Why It Matters
+Question to Ask the Development Partner
+Scope of work
+Defines what the price buys.
+Which features, files and environments are included?
+IP ownership
+Identifies retained rights.
+Which parts will our company own?
+Assignment
+Documents the transfer.
+Who will sign for each deliverable?
+Timing and conditions
+Links rights to events.
+When do rights pass if one invoice is disputed?
+Pre-existing IP
+Protects future maintenance.
+Can our next team modify your toolkit?
+Third-party licences
+Exposes recurring costs.
+Which components stay licensed and at what cost?
+Open source
+Affects release obligations.
+Who prepares notices and any source offer?
+Confidentiality
+Limits disclosure.
+Who may see our code and business rules?
+Source delivery
+Enables further work.
+When will we receive history and build scripts?
+Subcontractors
+Closes contributor gaps.
+How will you evidence the rights you pass on?
+Data processing
+Clarifies permitted access.
+Who exports, returns or deletes personal data?
+Payment milestones
+Makes progress measurable.
+What can we inspect before each payment?
+Change requests
+Controls extra work.
+Who approves cost, timing and rights in additions?
+Acceptance criteria
+Defines completion.
+Can we test a build and inspect editable designs and documentation?
+Maintenance
+Avoids support gaps.
+What support remains after final payment?
+Account administration
+Enables recovery.
+Who controls production and billing?
+Termination
+Protects unfinished work.
+What happens to completed work if we stop early?
+Exit assistance
+Funds the transition.
+What will you hand over, by when and at what fee?
+Law and disputes
+Affects enforcement costs.
+Which law and dispute process would apply?
+What do open-source licences require?
+Developers use existing frameworks and libraries to avoid rebuilding routine features. A licence review starts with the version actually shipped and how customers use it. A web service and a downloadable product can raise different questions even when they share code.
+Permissive licences still carry conditions
+The MIT License generally permits commercial use, changes and resale. Include the copyright and permission notices in copies or substantial portions of the software.
+When redistributing under the Apache License 2.0, provide the licence, mark modified files and retain applicable notices. If an upstream NOTICE file exists, check which attributions must accompany the derivative work. The licence also includes a contributor patent grant with limits.
+When does copyleft matter?
+Copyleft can require recipients to receive specified freedoms over covered work. Under GNU GPL version 3, conveying covered object code generally requires a compliant way to provide corresponding source. If you distribute a combined work, establish whether the licence covers the whole work or the parts remain separate.
+Under GNU AGPL version 3, section 13, if you modify the program and it supports remote network interaction, your version must prominently offer those remote users access to its corresponding source at no charge. Identify exactly what was modified before deciding what to provide.
+Ask for a release record your team can use
+Request a dependency inventory listing component, version, origin, licence, modifications and where it runs. For complex builds, ask for a software bill of materials (SBOM), a structured list of included components. Keep a copy with the release and its attribution notices.
+Track subscriptions separately. A commercial software development kit may require a developer seat, a template may cover one site and a cloud API may charge per request. Record who renews each service and whether a successor can use the proprietary tools needed to rebuild.
+Before changing distribution, ask the team to revisit the inventory. Shipping a customer-hosted edition of a SaaS product is a good reason to repeat the review with counsel.
+Why ownership matters during fundraising and acquisitions
+An investor or buyer may ask whether the company can keep earning revenue from its product after a deal. A useful response connects the rights in a feature to the people, systems and agreements needed to keep it running.
+Hypothetical scenario: the missing first developer
+A logistics startup preparing for investment lists its routing engine as company IP. The first version came from a contractor hired by a founder personally. The finance folder contains twelve invoices. The only signed agreement covers confidentiality.
+The team compares early repository history with the current release. One original module still calculates delivery windows for every customer. The founder contacts the contractor and asks counsel to establish what rights already exist and whether a further assignment or licence is needed.
+Meanwhile, engineering estimates the cost of replacing that module and identifies the tests needed to preserve delivery promises. That gives the founders a credible fallback if negotiations take longer than expected.
+A buyer might ask for clarification before signing, make completion conditional on resolving the gap or revisit the price in light of replacement costs. The outcome depends on the importance of the feature and the available remedies.
+Investor-readiness checklist
+Evidence to prepare
+What a reviewer should be able to establish
+Founder and contributor records
+Every material contribution, including early code, connects to an agreement or documented legal basis.
+Agency and contractor agreements
+Transfers, exclusions and outstanding payment conditions are visible.
+Licence and service register
+Distribution, renewal and change-of-control restrictions have been checked.
+Architecture and release records
+Another team can identify the live version, build it and maintain integrations.
+Access and recovery results
+An authorised company representative can recover critical accounts and restore service.
+Open issues and decisions
+Each unresolved item has an owner, deadline and fallback plan.
+Limitations and challenges of software ownership
+A company can own every custom line of code and still need a supplier to run it. Estimate switching costs by asking a replacement team to price the work between receiving the files and supporting the first live release.
+Challenge
+Business impact
+Practical response
+Multiple jurisdictions
+A transfer may be incomplete locally.
+Have counsel check formalities wherever contributors worked.
+Agency technology
+A private build tool can block releases.
+Secure continued use or cost a replacement.
+Shared components
+An update may require changes across clients.
+Agree version support and who can fix defects.
+Commercial licences
+Transfer restrictions can delay a sale.
+Seek consent or price a fresh licence early.
+Proprietary infrastructure
+Moving hosts may require rewriting services.
+Test data exports and map provider-specific functions.
+Incomplete instructions
+A new engineer spends days guessing settings.
+Run a clean build and document each missing step.
+Unknown subcontractors
+Unclear permissions can stall reuse.
+Reconcile contributor lists with rights records.
+Service interruption
+An unavailable API can halt checkout.
+Define a fallback and test how queued orders recover.
+Maintenance gaps
+Updates and renewals get missed.
+Name a lead and budget for routine work.
+Transition costs
+Two teams may bill during overlap.
+Price training, parallel hosting and rollback support.
+Can Your Business Continue Without Its Current Development Partner?
+Give an authorised team the documentation and a clean test environment. Ask them to explain the architecture, build the tagged release, change a refund rule, run tests, deploy and roll back. Then have them restore a backup and diagnose a failed integration.
+Log every intervention by the original developer. Turn each into a documented step, an access request or a training task. Repeat the failed steps before accepting the handover.
+Is your software ready for a handover?
+Start at the top and follow each “yes” down. For a “no” or an unknown answer, follow the branch to the right and assign someone to resolve the issue.
+Figure 2. A complete route leads to a verification exercise. It does not establish legal ownership.
+What if the deployment fails?
+Keep the error record and ask the team to identify the cause. Update the instructions if a step was missing. If the build needs a private tool or permission, reopen the licensing or account review. Retest from a clean environment and record who completed the release.
+How Eldotz would help you maintain software ownership and control
+We would start with a decision you expect to face. Will you hire an internal team, offer a white-label edition or change hosting providers? Each plan calls for different rights and different handover materials.
+1. Ownership and requirement discussions
+We would map your business goals, current assets and operational needs. You could review a list of critical dependencies and decide which activities your staff must be able to perform independently.
+2. Defining project deliverables
+We would separate custom work from existing tools, licensed designs and external services. You could review a proposed schedule of files, documentation and handover items alongside the agreement, then decide which exclusions are acceptable.
+3. Repository and account planning
+We would discuss billing, permissions and backup administrators. A proposed access register would let you choose company-managed accounts and identify where a managed service needs an exit route.
+4. Transparent software development
+We would review milestones, working features, new dependencies and unresolved issues with you. A decision log could help you approve or challenge a proprietary integration before other features depend on it.
+5. Technical documentation
+We would discuss who will operate the product and what they need to know. You could review architecture diagrams, integration notes and deployment instructions as work progresses, then choose who keeps them current.
+6. Software handover and verification
+We would compare delivery with the agreed list, check authorised access and demonstrate deployment. You could use a test record to decide whether to accept the release or request corrections while the team is available.
+7. Post-launch support and client independence
+We would discuss maintenance, incident response and future changes. A responsibility schedule could show what your staff, Eldotz or a future partner would handle. You could select support that fits your plans and retain the agreed access.
+For a first conversation, bring one feature you cannot afford to lose and the name of the person who could release a fix today.
+Do You Have Control Over Your Software?
+Mark one column per row. Record the evidence or add an action, owner and due date. Review before hiring, at final acceptance and ahead of investment or acquisition discussions.
+Assessment Question
+Yes
+No
+Unknown
+Evidence or Action Required
+Do we have a signed development agreement?
+Are our IP rights and exclusions documented?
+Have all relevant contributors granted the necessary rights?
+Do we know when ownership transfers?
+Can we access the current source code?
+Can we administer or recover the repositories?
+Can we edit the original design files?
+Are cloud and hosting duties documented?
+Can our company renew and recover the domain?
+Can we access app publishing accounts?
+Can we export and read our business data?
+Do we understand third-party licence duties?
+Is technical documentation available and current?
+Can another authorised team maintain the app?
+Has that team deployed from the instructions?
+Are maintenance responsibilities clear?
+Is the vendor transition process documented?
+Are backup and recovery duties agreed and tested?
+Prioritise gaps that could interrupt service, block lawful use or prevent data recovery. Test unknowns before treating them as resolved. Schedule lower-impact improvements for the next release.
+Frequently asked questions
+Do I own the software I paid for?
+Payment may satisfy a transfer condition if your contract says so. Check what actually transfers, which company receives it and what the supplier excludes. Applicable law and the status of each creator matter. Keep evidence of payment together with the signed agreement and delivery record.
+Who owns source code created by a freelancer?
+A freelancer may retain copyright even after delivering the source files. The result depends on the governing law, working relationship and agreement. Ask whether your company can modify the code, hire another maintainer and distribute the product to customers in its intended markets.
+What is an intellectual property assignment agreement?
+An IP assignment agreement records a transfer of specified intellectual property rights from one party to another. Check the parties, covered work, effective date and any conditions. A qualified adviser can confirm local signature requirements and whether further documents are needed for particular rights.
+Can a software development company reuse my source code?
+Reuse depends on who holds the relevant rights, any licence back to the developer and confidentiality restrictions. An agency may retain a reusable framework while assigning your bespoke features. Ask it to identify shared modules and explain how it separates your confidential business rules from those modules.
+Does an NDA protect software ownership?
+A non-disclosure agreement usually restricts how recipients use or reveal confidential information. A confidentiality obligation alone does not establish a copyright transfer. Review the ownership provisions separately and check whether subcontractors who see sensitive material are subject to suitable confidentiality duties.
+Frequently asked questions
+Should my company own its GitHub repository?
+For a core product, a company-controlled organisation usually makes it easier to manage access and change suppliers. Appoint backup owners and verify recovery. If the agency hosts the repository, agree how you can obtain current history and release records. Repository administration alone does not prove copyright ownership.
+Can I change development agencies after completion?
+Check the contract for notice periods, exit fees and permission to share code with a successor. Before removing existing access, ask the incoming team to demonstrate a test release and confirm who will handle incidents during the change. Review any supplier-specific accounts that need replacement.
+Can I own software that uses open-source libraries?
+You can own original contributions while using libraries under their respective licences. Your rights in the additions depend on their authorship and any transfers. Before distribution, review how the components interact and whether notices, source access or particular licensing terms apply to the combined work.
+What should I receive after development?
+Request the agreed source history, editable designs, build instructions, dependency register, account roles, architecture notes and support contacts. Include a tested export and recovery record where data is involved. Match the package to a named release so the next team knows which version customers use.
+Why does software ownership matter for startup funding?
+An investor may need to assess whether the startup can keep selling, adapting and supporting its product. Clear contributor records and transferable licences can help answer those questions. If a right is uncertain, explain which feature depends on it and how the company plans to resolve the issue.
+Plan your next release with Eldotz
+Keep the rights record, account access and working instructions together. A second team’s successful release is the practical test of whether the handover works.
+If your development partner changed tomorrow, would your business still have everything it needs to move forward?
+Building a product or changing agencies? Share your requirements and ownership concerns through the Eldotz website enquiry page. We can help you define deliverables and plan a handover your team can verify.

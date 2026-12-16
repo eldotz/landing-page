@@ -1,0 +1,14 @@
+Technology Partner vs Software Vendor: What's the Difference?
+Two suppliers quote for the same field-service app. Who checks whether it works in a basement with no signal? A software vendor may be hired to deliver a defined scope. A technology partner may also investigate assumptions and help plan what to build. Each proposal should spell out who does what.
+Key factors
+What will you investigate before we approve the estimate? If your team has tested the requirement and can show what a successful result looks like, a delivery vendor could be a good fit.
+Which decisions still belong to us? The supplier can assess how to save photos offline. Your operations manager decides whether a job counts as complete before the office receives them.
+If the requirement changes, what will we see before approving more spend? Ask how the change affects cost, timing and what staff must demonstrate before you accept the work.
+Limitations
+A supplier can deliver every agreed screen while overlooking a condition field staff face daily. A demo on office Wi-Fi won’t tell you whether a technician can leave the basement. An ongoing partnership can also consume budget unless you agree what discovery must produce and when you’ll decide whether to proceed.
+How Eldotz would handle it
+We’d ask a technician to show us a submission with unreliable connectivity, then ask the office what counts as a completed job.
+We’d propose a check both teams could run together. The technician saves a report offline, sees it marked as pending, reconnects and confirms with an office colleague that exactly one report arrived with its photos.
+If that behaviour is agreed and tested, we’d scope the build. If uncertainty remains, we’d propose a short discovery phase with an agreed spending limit and a demonstration.
+At your next proposal review, ask: “If a user shows us tomorrow that the brief is wrong, what happens before we spend more?”
+If you’d like a second view, contact Eldotz. Tell us which workflow you want to improve and which assumption you’re still trying to test.

@@ -1,0 +1,13 @@
+Technology Partner vs Software Vendor: Which Does Your Business Need?
+Two teams quote the same field-reporting app. What happens when someone asks, ‘Will it work offline?’ Imagine both proposals list identical screens. One includes time to test how field staff use the app when the signal drops. The other assumes you’ve already agreed what should happen.
+Key factors
+• What are we asking you to deliver? A defined build makes sense when you have tested requirements and clear acceptance criteria your staff can use to sign off.
+• Which assumptions will you investigate? Discovery is worth paying for when the answer could change the design. Ongoing technical input can help if similar decisions will recur as more teams use the app.
+• Who can approve a change? Ask the supplier to explain the options, cost and timing. Name the person in your business who can approve a change to scope or budget.
+Limitations
+A vendor could deliver every specified screen while field staff still lose work when disconnected. An open-ended partnership could spend the budget on meetings that produce no decisions or anything staff can test. Neither label settles who investigates or who decides. Look for written responsibilities, a spending limit and a review date when you can decide whether to continue.
+How Eldotz would handle it
+We’d ask a field worker to demonstrate one report where connectivity is unreliable. We’d agree on a check the worker and office could run together. The worker saves the report offline and reconnects. The office receives exactly one copy with its attachments.
+If that behaviour were understood and agreed, we’d scope a defined build. If questions remained, we’d suggest a short discovery phase with an agreed cost limit. We might test whether retrying an interrupted upload creates a duplicate. You could use the result to approve the build, narrow it or stop.
+Send both bidders the same question: “If this assumption proves wrong, what happens before we spend more?”
+Contact Eldotz to discuss your workflow, what you’ve already decided and where you’d like technical input.

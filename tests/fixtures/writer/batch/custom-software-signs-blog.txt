@@ -1,0 +1,184 @@
+7 Signs Your Business Needs Custom Software
+How many spreadsheets, emails and follow-ups does it take to confirm one customer order?
+Custom software is worth evaluating when recurring problems and limits in existing applications cost enough in manual work, mistakes or lost business to justify building and maintaining a tailored solution.
+Affordable tools often work well at first. Then a second branch opens. Sales keeps a separate stock list. A supervisor checks every promise by phone. Labour costs rise, customers wait and managers make purchasing decisions using yesterday’s figures. A competitor who can confirm availability immediately has an advantage.
+How many of these seven signs your business needs custom software can you spot in one order’s journey?
+Figure 1. Match each warning sign to a measure you can check this week.
+What is custom software development?
+Custom software development means building an application around your users, rules and existing systems. A custom customer relationship management (CRM) system might assign leads by territory. An employee management tool might route leave requests by shift. A field service mobile app might let technicians record repairs offline.
+Ready-made software provides a standard process. Low-code platforms let teams assemble forms and workflows visually. Integrations pass information between tools. A custom project can start with one approval screen, inventory check or reporting dashboard inside your existing business management system.
+Seven signs to investigate
+The scenarios below are hypothetical. For each, follow a normal case and one exception from start to finish. Record both hands-on work and time spent waiting.
+1. Your team keeps repeating the same manual tasks
+At a wholesaler, sales enters a confirmed order. A coordinator copies it into a picking list, prepares an invoice and emails the warehouse. Each copy gives someone another chance to transpose a quantity. The daily report takes longer because staff check all three records.
+The missing step is a clear handover. Let confirmation trigger a fulfilment task using the original order lines. Generate the invoice draft and schedule follow-ups automatically. Send missing addresses to sales for correction before releasing the pick list.
+Compare minutes of staff effort per order and corrections per hundred orders. Include time spent clearing exceptions.
+How many hours does your team spend each week performing tasks that follow the same predictable rules?
+2. Your business has outgrown spreadsheets
+Two shop managers sell the last unit from different copies of a workbook. Only one employee knows which formula excludes reserved stock. A refund and an urgent transfer wipe out the margin on the sale.
+For one editor and occasional updates, try a shared file, protected formulas and a named backup owner. When people reserve stock simultaneously, a central inventory application can check availability and record the reservation in one operation. Restrict adjustments by role and log who approved each correction.
+Track oversold lines per thousand sales alongside time spent reconciling stock.
+If your most important spreadsheet became unavailable tomorrow, how much of your business would be affected?
+Where do handovers break down?
+3. Your business tools don’t communicate
+An agency approves an order in its CRM. Finance retypes it into accounting under a slightly different customer name. The invoice waits while someone reconciles the two accounts. Similar gaps arise between online shops and stock systems, payroll and HR, or support desks and order platforms.
+Agree which application owns each field. A scheduled transfer might suit payroll. For invoicing, an application programming interface (API) could let approval create a draft for finance review immediately. Match by order ID and check for an existing draft before retrying a failed transfer.
+Test available connectors against refunds, missing fields and licence limits first. Track duplicate drafts and elapsed time from approval to invoice.
+Microsoft’s connector overview     •     How Stripe handles repeat requests
+How many times does the same customer or transaction information get entered into different systems?
+4. Your software forces important decisions into email
+A manufacturer needs a department head to approve equipment purchases and a director to review spending above budget. Its purchasing tool allows one approver. Staff forward screenshots, and a revised quote can slip through under the original approval.
+First remove redundant reviews. If both checks matter, an approval tool can route requests by amount and department, record decisions and reopen approval when prices change. Test unusual pricing, special service commitments and reporting needs against the same rules. Measure approval time and purchases released without proper authorisation.
+How many manual workarounds has your team created because your existing software cannot support an important business requirement?
+5. Growth brings longer queues and higher licence bills
+A repair business expands from one branch to four. More employees need subscriptions, new services need different schedules and bookings stall at lunchtime. Adding customers now risks missed appointments.
+Time each step at peak demand. If screens load quickly but requests wait for one dispatcher, change assignments. If every screen slows, test network and server capacity. If branches cannot book independently, consider a separate scheduling module with configurable local rules. Test it at twice today’s volume before expanding infrastructure. Compare peak booking time and cost per appointment.
+If your business doubled its transaction volume, which operational process would struggle first?
+What do managers and customers see?
+6. Management can’t see today’s outstanding work
+Sales counts an order as complete when packed. Dispatch counts it when collected. By the time managers reconcile Friday’s reports, the carrier has left and urgent orders need premium freight.
+Define “late” against the promised dispatch time. Connect packing and collection records in a dashboard showing the last update, current owner and next action. Flag missing scans separately. A weekly report suits staffing decisions. A live alert matters when someone can still catch the van. Track overdue orders without an owner at cut-off.
+GOV.UK guidance on defining meaningful performance measures
+How long would it take your management team to obtain an accurate picture of today’s business operations?
+7. Customers keep chasing updates
+A repair customer calls twice, repeats a serial number and gets conflicting answers. The technician’s mobile notes never reach support. Each call takes staff away from resolving open requests.
+Connect job updates to a customer portal. Confirm receipt automatically, show the next promised update and alert a person if approval stalls. Compare first response and completion times, repeat enquiries per job and unresolved requests. An instant acknowledgement can hide a growing repair backlog.
+Are your customers regularly contacting your team for information they could access themselves?
+How much does inefficient work cost?
+Count retyping, corrections and time maintaining disconnected systems. Check invoices for redundant subscriptions. For slow approvals or service delays, document lost orders and their contribution margin. Avoid counting the same staff minutes twice.
+Hypothetical pilot • 10 employees, 22 working days a month
+Daily effort is 10 × 45 minutes = 450 minutes, or 7.5 hours. That gives 7.5 × 22 = 165 hours monthly and 165 × 12 = 1,980 hours annually.
+A 60% reduction would recover 99 hours monthly or 1,188 annually. The remaining 40% takes 66 hours monthly or 792 annually.
+Multiply recovered hours by your hourly employment cost, including benefits. At ₹500 per hour, annual capacity is worth ₹594,000. Payroll may stay unchanged. Count cash savings only where spending falls, such as overtime avoided. Deduct implementation, migration, training, hosting and maintenance when assessing returns. These assumptions illustrate the maths and imply no Eldotz results or guarantees.
+Custom software vs off-the-shelf software
+Buy when a standard product handles your important exceptions. Integrate when the gap lies between tools. Evaluate a build when a valuable rule still has no reliable home.
+Evaluation Factor
+Off-the-Shelf Software
+Custom Software
+Initial investment
+Licence, setup and import costs depend on plan.
+Budget for discovery, design, development and testing.
+Implementation time
+Setup can be quick with clean data and standard rules.
+Timing depends on scope, feedback and connections.
+Customisation
+Limited to supported settings and extensions.
+Changes can reach core rules but require testing.
+Business process compatibility
+Trial unusual cases before adapting operations.
+Model essential exceptions with staff input.
+Integration capabilities
+Check connector coverage and plan restrictions.
+Tailor data transfers within each provider’s API limits.
+Scalability
+Check volume caps and prices at the next tier.
+Test peak loads and budget for infrastructure growth.
+Subscription expenses
+Seat or usage charges can grow with hiring.
+Hosting and third-party services may still recur.
+Data management
+Verify export formats, access and retention options.
+Define ownership, access, backups and recovery.
+Reporting flexibility
+Check available filters and export schedules.
+Build agreed measures if source records support them.
+Maintenance responsibilities
+Vendor updates the product. Your team checks settings.
+Assign support, patches and monitoring by contract.
+Vendor dependency
+Switching depends on data portability and terms.
+Secure code access, documentation and handover rights.
+Long-term cost of ownership
+Model renewals, add-ons, manual effort and exit costs.
+Include upgrades, support, infrastructure and future changes.
+Three businesses, three decisions
+Keep the current tool. A studio sends a handful of quotes weekly. A saved template removes the typing and a calendar reminder covers follow-up.
+Connect existing applications. A retailer likes its storefront and accounting package. Test a connector on partial refunds before paying for software integration services.
+Evaluate custom development. A rental company promises equipment by date, location and inspection status. If trial products allow unsafe overlaps, prototype the reservation rule using historical bookings and compare rejected requests with actual availability.
+Limitations and challenges of custom software development
+When custom software may be an unnecessary investment
+Low volumes, changing routines and unclear requirements make future benefits hard to estimate. A responsible partner should test available products first and defer development if the budget cannot cover support.
+What should founders check before committing?
+Investment and timing. Hidden dependencies delay launches and tie up cash. Ask which estimates rely on assumptions. Fund a short feasibility test before agreeing to milestones.
+Requirements and scope. Conflicting rules cause rework. Ask staff to demonstrate exceptions, approve examples and price each proposed addition separately.
+Integrations and migration. Missing fields and duplicate IDs can corrupt balances. Check API access, rehearse an import and reconcile totals before switching.
+Training and adoption. Unfamiliar screens slow busy teams. Observe a shift, appoint a trainer and practise difficult cases before rollout.
+Maintenance and security. Dependencies age and staff roles change. Identify who patches software, reviews access and tests restores. Budget for those duties.
+NIST Secure Software Development Framework
+Partner selection. Poor documentation makes switching costly. Ask another developer to follow the proposed setup instructions and agree handover terms in writing.
+When should a business invest in custom software?
+Use the decision tree for one workflow at a time. Take a right turn when the answer matches the side arrow. Otherwise, continue down. If a fix solves only part of the problem, repeat the exercise for the work that remains.
+Figure 2. Follow each answer to the right or down. Reassess after trying the simplest viable fix.
+Try it with a real transaction
+Choose a completed order and ask two people to reconstruct it independently. Where their accounts differ, check the timestamps. Did the order wait for information, permission or someone with time to act?
+For example, an unsigned order might need a deputy approver during holidays. Check whether the current system supports delegation before requesting an approval application. If delegation works, review the next holiday period for missed deadlines.
+How Eldotz would help your business
+We would start with one request your team found difficult to complete. The details of who waited, what changed and where the record ended up help us decide what deserves investment.
+1. Understanding your business
+We would interview employees, review current tools and map the customer journey against your goals. You would choose the first workflow from that map, keeping the discussion focused on a business outcome.
+2. Identifying bottlenecks
+We would separate waiting from hands-on effort and document repeated tasks, exceptions and informal rules. You would validate a baseline and identify essential controls so automation preserves them.
+3. Evaluating the right solution
+We would compare process improvements and configuration with workflow automation, API integrations, a web or mobile app and a full custom build. You would receive a shortlist with costs, dependencies and trade-offs to weigh against your budget and priorities.
+4. Planning the minimum useful solution
+We would propose a pilot brief with essential features, exclusions and measurable acceptance criteria. You would choose a target and spending limit before optional features enter the plan.
+5. Designing and developing the software
+We would share screen prototypes and working increments. Your team would test everyday tasks, business rules, data permissions and integration failures. You could correct misunderstandings while changes are still small.
+6. Deployment and employee adoption
+We would prepare a migration rehearsal, training guide and rollback plan. Pilot users would report difficulties. You would review reconciled records and staff feedback before deciding whether to expand.
+7. Measuring results and future improvements
+We would compare processing time, staff effort, accuracy, customer response time, operating costs and completion rates against the baseline. You would receive a review showing where to expand, revise or stop.
+Hypothetical example • A distributor with three warning signs
+Sales retypes orders, dispatch tracks shortages in a spreadsheet and customers chase delivery dates. We would trace one late shipment. If the delay begins when stock changes after confirmation, a new customer app could simply display the wrong promise faster.
+We would first test a stock check at confirmation and give one employee ownership of shortages. Compare repeat calls and missed dates for similar orders. Only investigate custom reservation logic if existing tools still permit conflicting commitments.
+Custom Software Readiness Checklist
+Type an X in one column per row. Under Business Impact, record a frequency, cost, delay or recent example. Use “Unsure” to flag evidence you need to collect.
+Assessment Question
+Yes
+No
+Unsure
+Business Impact
+Do employees enter the same details repeatedly?
+Do critical operations depend on spreadsheets?
+Do departments use disconnected systems?
+Have employees invented manual workarounds?
+Do routine approvals frequently stall?
+Does growth sharply increase administrative work?
+Do managers struggle to get accurate reports?
+Do customers experience preventable delays?
+Are subscriptions becoming hard to justify?
+Do essential requirements exceed standard software capabilities?
+Can we measure a specific operational problem?
+Can someone own the proposed project?
+Which process should you improve first?
+Group related answers by workflow. Multiply monthly occurrences by minutes lost per case and divide by 60. Add verified direct expenses separately. Compare the busiest workflow with the most disruptive one. A rare missed deadline may matter more than frequent typing.
+Check urgency, available fixes and ownership. The final two questions indicate readiness. A missing owner or baseline calls for preparation. No total of Yes answers justifies a purchase.
+First workflow __________________________    Owner __________________
+Baseline __________________    Target __________________    Review __________
+Simplest fix to test __________________________________________________
+Frequently asked questions
+How do I know if my business needs custom software?
+Consider custom software when a recurring operational problem has a measurable cost and persists after reasonable process or configuration changes. Document one example, measure how often it happens and ask a vendor to demonstrate the exact exception. Compare the remaining cost with development and ongoing support.
+What businesses benefit most from custom software development?
+Businesses with stable, distinctive rules and repeated transactions have a useful starting point. Examples include distributors allocating scarce stock, service teams coordinating field visits and manufacturers quoting made-to-order products. The strongest cases connect a specific software limitation to lost margin, avoidable delays or limited capacity.
+Is custom software suitable for small businesses?
+Custom software for small businesses can make sense when a narrow tool removes a costly constraint. A quotation calculator for unusual jobs might be enough. Check whether a configurable form can handle the rules and whether someone on staff can maintain prices and review exceptions.
+How much does custom software development cost?
+Development cost depends on the number of workflows, user roles, integrations, data quality and testing requirements. Give each prospective supplier the same sample records and acceptance criteria. Request separate estimates for discovery, delivery, migration, training and ongoing operations so you can compare offers fairly.
+How long does it take to build custom software?
+A useful estimate requires a defined first release. A single internal form has fewer dependencies than a mobile application that must work offline and synchronise records across branches. Ask for a schedule that includes access approvals, staff reviews, migration rehearsals and a pilot before full deployment.
+Frequently asked questions, continued
+Can custom software replace spreadsheets?
+A central application can replace a spreadsheet that coordinates transactions, controls approvals or tracks shared stock. Preserve formulas as documented rules and compare outputs against known cases before switching. Keep exports available for exploratory analysis where staff benefit from the freedom to model different assumptions.
+Can custom software integrate with existing business tools?
+Integration is possible when the tools offer suitable APIs, connectors or file exchanges. Verify permission to read and update the required fields. Test a cancellation and a failed transfer as well as a successful order, then agree who investigates records that fail to match.
+Is custom software cheaper in the long term?
+Custom software may cost less when avoided fees and measurable operating savings outweigh development and support. Compare both options over the same period at realistic user volumes. Include upgrades, hosting, downtime, administration and exit costs, then repeat the comparison assuming slower growth.
+How do I calculate the ROI of custom software?
+Subtract total project and operating costs from realised benefits, divide by those costs and multiply by 100. Use one consistent period. For a cash return calculation, include verified spending reductions and additional contribution earned. Report unused staff capacity separately to avoid overstating the result.
+How do I choose a custom software development company?
+Ask each company to explain one difficult workflow in your terms and demonstrate how it would test exceptions. Compare proposals for scope, ownership, ongoing support and access to documentation. Ask what evidence would lead the company to recommend configuring an existing tool instead.
+Which workflow would you change first?
+Repeated work, fragile spreadsheets, disconnected tools, workarounds, growing queues, stale reports and customer delays can all trace back to one missed handover. Follow it before deciding what to build.
+If you could eliminate one repetitive, time-consuming process from your business tomorrow, which one would you choose?
+Tell Eldotz what slows your team down, which tools you use and what a better result would look like. We can explore whether automation, a mobile application or custom software fits your business.

@@ -1,0 +1,14 @@
+Software Ownership and Intellectual Property: What Founders Should Know
+You’ve paid the final invoice. Could a different developer ship your next update?
+Imagine a founder who has a copy of the source code but discovers that only the original agency can publish the app. Payment alone doesn’t settle ownership. The answer depends on the agreements, contributors, components and applicable law.
+Key factors
+Before accepting a handover, ask for evidence on three points.
+• Rights: Ask for the signed agreement showing which custom work is assigned to your company, when the transfer takes effect and whether it covers work from every relevant contributor.
+• Licences: Request a component inventory with the terms for libraries, designs and commercial tools. Check whether your next team can keep using and maintaining them.
+• Control: Confirm who administers the repository, hosting and publishing accounts. Have a company administrator demonstrate access and show you where the release instructions live.
+Limitations
+Repository access lets a developer inspect the code. Whether they may modify a particular component can still depend on its licence and local law. Equally, a signed assignment may cover the custom code while the only working release process sits in an agency-controlled account. Either gap could delay a vendor change or surface during investment discussions.
+How Eldotz would handle it
+We’d identify which components are custom and which are licensed, then agree with you on deliverables and who should administer each account. We’d document how to build the app and release an update.
+At handover, we’d ask an authorised developer to use those records and account permissions to build the app and deploy it to a test environment. That exercise shows whether someone else can follow the instructions and where they still need help. Qualified legal advisers should review whether the assignments cover all contributors and whether the licences permit your intended use.
+Ask your development partner to walk you through tomorrow’s release and identify anything only their team can do.

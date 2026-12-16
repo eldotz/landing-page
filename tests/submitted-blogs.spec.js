@@ -2,38 +2,50 @@ import { readFile } from "node:fs/promises";
 import { test, expect } from "@playwright/test";
 import { getPost } from "../src/data/blog.js";
 
-const batches = await Promise.all(["05-10", "11-17", "18-21"].map(async (range) =>
+const batches = await Promise.all(["05-10", "11-17", "18-21", "22-29"].map(async (range) =>
   JSON.parse(await readFile(new URL(`../docs/social/batch-${range}.json`, import.meta.url), "utf8")),
 ));
 const topics = batches.flat();
-const normalize = (text) => text.replace(/^[•*]\s*/gmu, "").replace(/\s+/gu, " ").trim();
+const normalize = (text) => text.normalize("NFKC").replace(/^[•*]\s*/gmu, "").replace(/\s+/gu, " ").trim();
+const alternate = ".article-alternate-guide";
+const shortVersion = ".article-short-version:not(.article-alternate-guide)";
+const articleBlocks = (post) => [
+  ...post.introBlocks,
+  ...post.sections.flatMap((section) => section.blocks),
+];
 const source = async (key, version) => readFile(new URL(`./fixtures/writer/batch/${key}-${version}.txt`, import.meta.url), "utf8");
 const lines = (text) => text.split(/\r?\n/u).map(normalize).filter(Boolean);
 
 for (const topic of topics) {
   const post = getPost(topic.slug);
-  const hasShortVersion = topic.source.blogAvailable && topic.source.blog !== topic.source.linkedin;
+  const hasShortVersion = !topic.alternateGuide && topic.source.blogAvailable && topic.source.blog !== topic.source.linkedin;
+  const path = `/blog/${topic.slug}${topic.alternateGuide ? "#alternate-guide" : ""}`;
 
   test(`${topic.key}: every original paragraph and table cell survives without JavaScript`, async ({ browser, baseURL }) => {
     const context = await browser.newContext({ javaScriptEnabled: false });
     try {
       const page = await context.newPage();
-      const response = await page.goto(`${baseURL}/blog/${topic.slug}`);
+      const response = await page.goto(`${baseURL}${path}`);
       expect(response.status()).toBe(200);
-      await expect(page.getByRole("heading", { level: 1 })).toHaveText(topic.title);
-      const mainText = normalize(await page.locator("article").innerText());
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(post.title);
+      const body = page.locator(topic.alternateGuide ? alternate : "article");
+      if (topic.alternateGuide) {
+        await expect(body).toHaveAttribute("open", "");
+        await expect(body.locator("#alternate-guide")).toHaveText(topic.title);
+      }
+      const mainText = normalize(await body.innerText());
       const primaryVersion = topic.source.blogAvailable ? "blog" : "linkedin";
       for (const line of lines(await source(topic.key, primaryVersion))) {
         expect(mainText, `Missing original ${primaryVersion} text: ${line}`).toContain(line);
       }
       if (hasShortVersion) {
         await page.getByText("Read the short version", { exact: true }).click();
-        const shortText = normalize(await page.locator(".article-short-version").innerText());
+        const shortText = normalize(await page.locator(shortVersion).innerText());
         for (const line of lines(await source(topic.key, "linkedin"))) {
           expect(shortText, `Missing original LinkedIn text: ${line}`).toContain(line);
         }
-      } else {
-        await expect(page.locator(".article-short-version")).toHaveCount(0);
+      } else if (!topic.alternateGuide) {
+        await expect(page.locator(shortVersion)).toHaveCount(0);
       }
     } finally {
       await context.close();
@@ -44,14 +56,15 @@ for (const topic of topics) {
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
     page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });
-    await page.goto(`/blog/${topic.slug}`, { waitUntil: "networkidle" });
+    await page.goto(path, { waitUntil: "networkidle" });
     const blocks = [
-      ...post.introBlocks,
-      ...post.sections.flatMap((section) => section.blocks),
+      ...articleBlocks(post),
       ...(post.shortVersion?.blocks ?? []),
       ...(post.shortVersion?.sections ?? []).flatMap((section) => section.blocks),
+      ...(post.alternateGuide ? articleBlocks(post.alternateGuide) : []),
     ];
-    const expectedImages = [post.image, ...blocks.filter((block) => block.type === "image").map((block) => block.image)];
+    if (post.alternateGuide && !topic.alternateGuide) await page.locator(`${alternate} summary`).click();
+    const expectedImages = [post.image, post.alternateGuide?.image, ...blocks.filter((block) => block.type === "image").map((block) => block.image)].filter(Boolean);
     const images = page.locator(".article-image img, .article-visual img");
     await expect(images).toHaveCount(expectedImages.length);
     for (const image of expectedImages) {
@@ -74,8 +87,15 @@ for (const topic of topics) {
     for (const href of await page.locator(".article-aside ol a").evaluateAll((links) => links.map((link) => link.getAttribute("href")))) {
       await expect(page.locator(href)).toHaveCount(1);
     }
-    for (const { link } of blocks.filter((block) => block.link)) {
-      await expect(page.locator("article").getByRole("link", { name: link.text, exact: true })).toHaveAttribute("href", link.url);
+    for (const link of blocks.flatMap((block) => [block.link, ...(block.runs ?? [])]).filter((link) => link?.url)) {
+      const matches = page.locator("article").getByRole("link", { name: link.text, exact: true }).filter({ visible: true });
+      const hrefs = await matches.evaluateAll((elements) => elements.map((element) => element.getAttribute("href")));
+      expect(hrefs).toContain(link.url);
+      if (link.download) {
+        const response = await request.get(link.url);
+        expect(response.ok()).toBe(true);
+        expect(response.headers()["content-type"]).toContain("text/csv");
+      }
     }
     expect(errors).toEqual([]);
   });
@@ -83,11 +103,11 @@ for (const topic of topics) {
   test(`${topic.key}: tables, images, and expanded short copy fit mobile and desktop`, async ({ page }) => {
     for (const width of [320, 390, 768, 1024, 1440]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(`/blog/${topic.slug}`);
+      await page.goto(path);
       await page.evaluate(() => document.fonts.ready);
       if (hasShortVersion) {
         await page.getByText("Read the short version", { exact: true }).click();
-        await expect(page.locator(".article-short-version")).toHaveAttribute("open", "");
+        await expect(page.locator(shortVersion)).toHaveAttribute("open", "");
       }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Page overflows at ${width}px`).toBe(true);
     }
@@ -107,7 +127,10 @@ test("the editable requirements checklist downloads from the article", async ({ 
 });
 
 test("social packs use writer copy and stay within LinkedIn and X limits", async () => {
-  expect(batches.map((batch) => batch.length)).toEqual([6, 7, 4]);
+  expect(batches.map((batch) => batch.length)).toEqual([6, 7, 4, 8]);
+  const latest = batches.at(-1);
+  expect(new Set(latest.map(({ slug }) => slug)).size).toBe(7);
+  expect(latest.filter((topic) => topic.alternateGuide)).toHaveLength(1);
   for (const topic of topics) {
     const post = getPost(topic.slug);
     const version = topic.source.blog === topic.source.linkedin ? "blog" : "linkedin";

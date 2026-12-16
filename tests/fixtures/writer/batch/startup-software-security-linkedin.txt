@@ -1,0 +1,13 @@
+Software Security Best Practices for Startups and Growing Businesses
+Who can publish an update to your app today? Imagine a founder onboarding a larger customer. She can name the developer handling Friday’s release, but she needs to check whether a former contractor can still publish. A current permissions list gives her a reliable answer.
+Key factors
+Who can change or release the software? Ask to see who can edit code, approve a release and publish it. Check that each publisher uses an individual account with multi-factor authentication.
+Can each customer see only their own records? Ask for a demonstration using authorised test accounts and synthetic data. Check what a user can see after their access is revoked.
+Could the team recover after a failed release? Ask who receives the alert and when the team last restored the application and completed a representative customer task.
+Limitations
+A former contractor may still have publishing rights even if their account uses multi-factor authentication. Check whether everyone on the publisher list still needs that permission.
+A successful backup notification confirms the job ran. Only a restoration exercise can show whether the team has the access, instructions and usable data it needs to get customers working again.
+How Eldotz would handle it
+We’d trace one important customer workflow, such as approving a quote. We’d compare the permissions the client intended with actual access and agree on who can approve changes.
+After an improvement, the client could verify that the former contractor’s publishing rights had been removed and watch an authorised employee release through the agreed process. In a restored test environment, they could confirm that a customer can still approve a quote. For each unresolved gap, we’d record an owner, a next action and the evidence the client should expect when the work is complete.
+This week, ask your release owner to show you the current publisher list and the latest restore result. If either leaves you with a question, contact Eldotz to discuss it.

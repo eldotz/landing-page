@@ -1,0 +1,11 @@
+﻿Asset,Current Rights Holder,Account Administrator,Required Access or Rights,Verification Evidence
+Source repository,Code owner,Organisation owners,"Read, maintain and recover branches and history",Role list and release tags
+"Mobile, web and backend code",Authors or assignee,Engineering lead,"Build clients, APIs and workflows",Build from a tagged release
+Design system and brand,Designer or company,Workspace owner,"Edit layouts, illustrations and logos",Editable files and font licences
+Cloud and hosting,Subscriber,Billing and technical leads,"Renew, deploy and restore environments",Invoice and restore log
+Domain and DNS,Registrant,Registrar admin,Renew and change routing,Renewal and recovery test
+Customer and transaction records,Record contractual rights,Database lead,"Export, restore and delete as permitted",Sample export and retention plan
+App stores,Publisher,Account holders,Publish updates and request transfer,Role and eligibility check
+Technical records,Author or assignee,Docs owner,"Share and update architecture, API and database notes",Dated deployment guide
+"Payments, messaging, email and analytics",Provider or licensee,Service admins,Change integrations and billing,Subscription and API register
+Backup storage,Subscriber,Recovery lead,Retrieve and restore copies,Last tested recovery date
